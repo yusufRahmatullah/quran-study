@@ -1,0 +1,66 @@
+{
+  "source": {
+    "name": "gadingnst/hadith-api",
+    "url": "https://github.com/gadingnst/hadith-api",
+    "branch": "master",
+    "license": "MIT",
+    "fetched": "2026-08-07"
+  },
+  "books": [
+    {
+      "slug": "bukhari",
+      "name": "Shahih Bukhari",
+      "name_short": "Bukhari",
+      "count": 6638
+    },
+    {
+      "slug": "muslim",
+      "name": "Shahih Muslim",
+      "name_short": "Muslim",
+      "count": 4930
+    },
+    {
+      "slug": "abu-daud",
+      "name": "Sunan Abu Dawud",
+      "name_short": "Abu Dawud",
+      "count": 4419
+    },
+    {
+      "slug": "tirmidzi",
+      "name": "Sunan At-Tirmidzi",
+      "name_short": "Tirmidzi",
+      "count": 3625
+    },
+    {
+      "slug": "nasai",
+      "name": "Sunan An-Nasa'i",
+      "name_short": "Nasa'i",
+      "count": 5364
+    },
+    {
+      "slug": "ibnu-majah",
+      "name": "Sunan Ibnu Majah",
+      "name_short": "Ibnu Majah",
+      "count": 4285
+    },
+    {
+      "slug": "ahmad",
+      "name": "Musnad Ahmad",
+      "name_short": "Ahmad",
+      "count": 4305
+    },
+    {
+      "slug": "darimi",
+      "name": "Sunan Ad-Darimi",
+      "name_short": "Darimi",
+      "count": 2949
+    },
+    {
+      "slug": "malik",
+      "name": "Muwatta Malik",
+      "name_short": "Malik",
+      "count": 1587
+    }
+  ],
+  "total": 38102
+}

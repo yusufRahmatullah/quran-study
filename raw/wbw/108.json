@@ -1,0 +1,131 @@
+{
+  "chapter": 108,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "108:1",
+      "surah": 108,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّآ",
+          "transliteration": "innā",
+          "id": "sesungguhnya",
+          "en": "Indeed, We"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَعْطَيْنَـٰكَ",
+          "transliteration": "aʿṭaynāka",
+          "id": "Aku telah memberikan",
+          "en": "We have given you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْكَوْثَرَ",
+          "transliteration": "l-kawthara",
+          "id": "nikmat yang banyak",
+          "en": "Al-Kauthar"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "108:2",
+      "surah": 108,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَصَلِّ",
+          "transliteration": "faṣalli",
+          "id": "maka dirikanlah sholat",
+          "en": "So pray"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِرَبِّكَ",
+          "transliteration": "lirabbika",
+          "id": "karena Tuhanmu",
+          "en": "to your Lord"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱنْحَرْ",
+          "transliteration": "wa-in'ḥar",
+          "id": "dan berkurbanlah",
+          "en": "and sacrifice"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "108:3",
+      "surah": 108,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "شَانِئَكَ",
+          "transliteration": "shāni-aka",
+          "id": "orang yang membencimu",
+          "en": "your enemy "
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "هُوَ",
+          "transliteration": "huwa",
+          "id": "dia",
+          "en": "he (is)"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْأَبْتَرُ",
+          "transliteration": "l-abtaru",
+          "id": "terputus",
+          "en": "the one cut off"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    }
+  ]
+}

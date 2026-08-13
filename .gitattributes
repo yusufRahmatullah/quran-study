@@ -1,0 +1,3 @@
+processed/** linguist-generated
+raw/** linguist-vendored
+*.json linguist-generated

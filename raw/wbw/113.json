@@ -1,0 +1,265 @@
+{
+  "chapter": 113,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "113:1",
+      "surah": 113,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "قُلْ",
+          "transliteration": "qul",
+          "id": "katakanlah",
+          "en": "Say"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَعُوذُ",
+          "transliteration": "aʿūdhu",
+          "id": "aku berlindung",
+          "en": "I seek refuge"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِرَبِّ",
+          "transliteration": "birabbi",
+          "id": "Tuhan/Pemelihara",
+          "en": "in (the) Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْفَلَقِ",
+          "transliteration": "l-falaqi",
+          "id": "subuh",
+          "en": "(of) the dawn"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "113:2",
+      "surah": 113,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "From"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "شَرِّ",
+          "transliteration": "sharri",
+          "id": "kejahatan",
+          "en": "(the) evil"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "(of) what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "id": "Dia ciptakan",
+          "en": "He created"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "113:3",
+      "surah": 113,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمِن",
+          "transliteration": "wamin",
+          "id": "dan dari",
+          "en": "And from"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "شَرِّ",
+          "transliteration": "sharri",
+          "id": "kejahatan",
+          "en": "(the) evil"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "غَاسِقٍ",
+          "transliteration": "ghāsiqin",
+          "id": "malam yang gelap",
+          "en": "(of) darkness"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَقَبَ",
+          "transliteration": "waqaba",
+          "id": "telah gelap/kelam",
+          "en": "it spreads"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "113:4",
+      "surah": 113,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمِن",
+          "transliteration": "wamin",
+          "id": "dan dari",
+          "en": "And from"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "شَرِّ",
+          "transliteration": "sharri",
+          "id": "kejahatan",
+          "en": "(the) evil"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلنَّفَّـٰثَـٰتِ",
+          "transliteration": "l-nafāthāti",
+          "id": "orang yang meniup-niup",
+          "en": "(of) the blowers"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "in"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْعُقَدِ",
+          "transliteration": "l-ʿuqadi",
+          "id": "ikatan/simpul",
+          "en": "the knots"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "113:5",
+      "surah": 113,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمِن",
+          "transliteration": "wamin",
+          "id": "dan dari",
+          "en": "And from"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "شَرِّ",
+          "transliteration": "sharri",
+          "id": "kejahatan",
+          "en": "(the) evil"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "حَاسِدٍ",
+          "transliteration": "ḥāsidin",
+          "id": "orang yang dengki",
+          "en": "(of) an envier"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "حَسَدَ",
+          "transliteration": "ḥasada",
+          "id": "ia dengki",
+          "en": "he envies"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    }
+  ]
+}

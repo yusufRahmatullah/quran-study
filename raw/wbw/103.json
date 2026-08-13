@@ -1,0 +1,163 @@
+{
+  "chapter": 103,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "103:1",
+      "surah": 103,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْعَصْرِ",
+          "transliteration": "wal-ʿaṣri",
+          "id": "demi waktu",
+          "en": "By the time"
+        },
+        {
+          "position": 2,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "103:2",
+      "surah": 103,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "mankind"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَفِى",
+          "transliteration": "lafī",
+          "id": "benar-benar dalam",
+          "en": "(is) surely, in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "خُسْرٍ",
+          "transliteration": "khus'rin",
+          "id": "kerugian",
+          "en": "loss"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "103:3",
+      "surah": 103,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "Except"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believe"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَعَمِلُوا۟",
+          "transliteration": "waʿamilū",
+          "id": "dan mereka berbuat/beramal",
+          "en": "and do"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلصَّـٰلِحَـٰتِ",
+          "transliteration": "l-ṣāliḥāti",
+          "id": "kebajikan/sholeh",
+          "en": "righteous deeds"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَتَوَاصَوْا۟",
+          "transliteration": "watawāṣaw",
+          "id": "dan mereka saling berwasiat/menasehati",
+          "en": "and enjoin (each other)"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "بِٱلْحَقِّ",
+          "transliteration": "bil-ḥaqi",
+          "id": "dengan kebenaran",
+          "en": "to the truth"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَتَوَاصَوْا۟",
+          "transliteration": "watawāṣaw",
+          "id": "dan mereka saling berwasiat/menasehati",
+          "en": "and enjoin (each other)"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "بِٱلصَّبْرِ",
+          "transliteration": "bil-ṣabri",
+          "id": "dengan kesabaran",
+          "en": "to [the] patience"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    }
+  ]
+}

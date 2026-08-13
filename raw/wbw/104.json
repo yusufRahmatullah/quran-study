@@ -1,0 +1,405 @@
+{
+  "chapter": 104,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "104:1",
+      "surah": 104,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَيْلٌۭ",
+          "transliteration": "waylun",
+          "id": "kecelakaan",
+          "en": "Woe"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِّكُلِّ",
+          "transliteration": "likulli",
+          "id": "bagi setiap",
+          "en": "to every"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "هُمَزَةٍۢ",
+          "transliteration": "humazatin",
+          "id": "pengumpat",
+          "en": "slanderer"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لُّمَزَةٍ",
+          "transliteration": "lumazatin",
+          "id": "pencela",
+          "en": "backbiter"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:2",
+      "surah": 104,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "The one who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "جَمَعَ",
+          "transliteration": "jamaʿa",
+          "id": "mengumpulkan",
+          "en": "collects"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَالًۭا",
+          "transliteration": "mālan",
+          "id": "harta",
+          "en": "wealth"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَعَدَّدَهُۥ",
+          "transliteration": "waʿaddadahu",
+          "id": "dan dia menghitungnya",
+          "en": "and counts it"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:3",
+      "surah": 104,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَحْسَبُ",
+          "transliteration": "yaḥsabu",
+          "id": "dia mengira",
+          "en": "Thinking"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَنَّ",
+          "transliteration": "anna",
+          "id": "bahwasanya",
+          "en": "that"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَالَهُۥٓ",
+          "transliteration": "mālahu",
+          "id": "hartanya",
+          "en": "his wealth"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "أَخْلَدَهُۥ",
+          "transliteration": "akhladahu",
+          "id": "mengekalkannya",
+          "en": "will make him immortal"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:4",
+      "surah": 104,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَلَّا ۖ",
+          "transliteration": "kallā",
+          "id": "sekali-kali tidak",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَيُنۢبَذَنَّ",
+          "transliteration": "layunbadhanna",
+          "id": "sungguh dia akan dilemparkan",
+          "en": "Surely he will be thrown"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْحُطَمَةِ",
+          "transliteration": "l-ḥuṭamati",
+          "id": "Hutamah",
+          "en": "the Crusher"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:5",
+      "surah": 104,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan apakah",
+          "en": "And what"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَدْرَىٰكَ",
+          "transliteration": "adrāka",
+          "id": "kamu tahu",
+          "en": "will make you know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْحُطَمَةُ",
+          "transliteration": "l-ḥuṭamatu",
+          "id": "Hutamah",
+          "en": "the Crusher (is)"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:6",
+      "surah": 104,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "نَارُ",
+          "transliteration": "nāru",
+          "id": "api",
+          "en": "A Fire"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْمُوقَدَةُ",
+          "transliteration": "l-mūqadatu",
+          "id": "dinyalakan",
+          "en": "kindled"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:7",
+      "surah": 104,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّتِى",
+          "transliteration": "allatī",
+          "id": "yang",
+          "en": "Which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "تَطَّلِعُ",
+          "transliteration": "taṭṭaliʿu",
+          "id": "naik",
+          "en": "mounts up"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَلَى",
+          "transliteration": "ʿalā",
+          "id": "ke atas/sampai",
+          "en": "to"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْأَفْـِٔدَةِ",
+          "transliteration": "l-afidati",
+          "id": "hati",
+          "en": "the hearts"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:8",
+      "surah": 104,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّهَا",
+          "transliteration": "innahā",
+          "id": "sesungguhnya ia (api)",
+          "en": "Indeed, it"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَيْهِم",
+          "transliteration": "ʿalayhim",
+          "id": "atas mereka",
+          "en": "(will be) upon them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مُّؤْصَدَةٌۭ",
+          "transliteration": "mu'ṣadatun",
+          "id": "terikat/ditutup rapat",
+          "en": "closed over"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "104:9",
+      "surah": 104,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam/pada",
+          "en": "In"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَمَدٍۢ",
+          "transliteration": "ʿamadin",
+          "id": "tiang",
+          "en": "columns"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مُّمَدَّدَةٍۭ",
+          "transliteration": "mumaddadatin",
+          "id": "panjang",
+          "en": "extended"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    }
+  ]
+}

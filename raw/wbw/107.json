@@ -1,0 +1,311 @@
+{
+  "chapter": 107,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "107:1",
+      "surah": 107,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَرَءَيْتَ",
+          "transliteration": "ara-ayta",
+          "id": "tahukah kamu",
+          "en": "Have you seen"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "the one who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُكَذِّبُ",
+          "transliteration": "yukadhibu",
+          "id": "dia mendustakan",
+          "en": "denies"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "بِٱلدِّينِ",
+          "transliteration": "bil-dīni",
+          "id": "dengan agama",
+          "en": "the Judgment"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "107:2",
+      "surah": 107,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَذَٰلِكَ",
+          "transliteration": "fadhālika",
+          "id": "maka itulah",
+          "en": "Then that"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "(is) the one who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَدُعُّ",
+          "transliteration": "yaduʿʿu",
+          "id": "dia menghardik",
+          "en": "repulses"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْيَتِيمَ",
+          "transliteration": "l-yatīma",
+          "id": "anak yatim",
+          "en": "the orphan"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "107:3",
+      "surah": 107,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "And (does) not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَحُضُّ",
+          "transliteration": "yaḥuḍḍu",
+          "id": "menganjurkan",
+          "en": "feel the urge"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "to"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "طَعَامِ",
+          "transliteration": "ṭaʿāmi",
+          "id": "memberi makan",
+          "en": "feed"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْمِسْكِينِ",
+          "transliteration": "l-mis'kīni",
+          "id": "orang miskin",
+          "en": "the poor"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "107:4",
+      "surah": 107,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَوَيْلٌۭ",
+          "transliteration": "fawaylun",
+          "id": "maka celakalah",
+          "en": "So woe"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِّلْمُصَلِّينَ",
+          "transliteration": "lil'muṣallīna",
+          "id": "orang yang sholat",
+          "en": "to those who pray"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "107:5",
+      "surah": 107,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "Those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "هُمْ",
+          "transliteration": "hum",
+          "id": "mereka",
+          "en": "[they]"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَن",
+          "transliteration": "ʿan",
+          "id": "dar",
+          "en": "about"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "صَلَاتِهِمْ",
+          "transliteration": "ṣalātihim",
+          "id": "sholat mereka",
+          "en": "their prayers"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "سَاهُونَ",
+          "transliteration": "sāhūna",
+          "id": "lalai",
+          "en": "(are) neglectful"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "107:6",
+      "surah": 107,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "Those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "هُمْ",
+          "transliteration": "hum",
+          "id": "mereka",
+          "en": "[they]"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُرَآءُونَ",
+          "transliteration": "yurāūna",
+          "id": "mereka berbuat ria",
+          "en": "make show"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "107:7",
+      "surah": 107,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَيَمْنَعُونَ",
+          "transliteration": "wayamnaʿūna",
+          "id": "dan mereka mencegah/enggan",
+          "en": "And they deny"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْمَاعُونَ",
+          "transliteration": "l-māʿūna",
+          "id": "pertolongan",
+          "en": "[the] small kindnesses"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    }
+  ]
+}

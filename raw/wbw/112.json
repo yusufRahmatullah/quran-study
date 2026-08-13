@@ -1,0 +1,186 @@
+{
+  "chapter": 112,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "112:1",
+      "surah": 112,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "قُلْ",
+          "transliteration": "qul",
+          "id": "katakanlah",
+          "en": "Say"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "هُوَ",
+          "transliteration": "huwa",
+          "id": "Dia",
+          "en": "He"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "(is) Allah"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "أَحَدٌ",
+          "transliteration": "aḥadun",
+          "id": "Esa",
+          "en": "the One"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "112:2",
+      "surah": 112,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "al-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلصَّمَدُ",
+          "transliteration": "l-ṣamadu",
+          "id": "tempat bergantung",
+          "en": "the Eternal, the Absolute"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "112:3",
+      "surah": 112,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَمْ",
+          "transliteration": "lam",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَلِدْ",
+          "transliteration": "yalid",
+          "id": "beranak",
+          "en": "He begets"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَلَمْ",
+          "transliteration": "walam",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يُولَدْ",
+          "transliteration": "yūlad",
+          "id": "diperanakkan",
+          "en": "He is begotten"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "112:4",
+      "surah": 112,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَمْ",
+          "transliteration": "walam",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَكُن",
+          "transliteration": "yakun",
+          "id": "ada",
+          "en": "is"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَّهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "for Him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "كُفُوًا",
+          "transliteration": "kufuwan",
+          "id": "menyamai/setara",
+          "en": "equivalent"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَحَدٌۢ",
+          "transliteration": "aḥadun",
+          "id": "seorang",
+          "en": "any [one]"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    }
+  ]
+}

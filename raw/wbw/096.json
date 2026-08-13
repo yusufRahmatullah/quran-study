@@ -1,0 +1,867 @@
+{
+  "chapter": 96,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "96:1",
+      "surah": 96,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱقْرَأْ",
+          "transliteration": "iq'ra",
+          "id": "bacalah",
+          "en": "Read"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِٱسْمِ",
+          "transliteration": "bi-is'mi",
+          "id": "dengan nama",
+          "en": "in (the) name"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "the One Who"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "id": "menciptakan",
+          "en": "created "
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:2",
+      "surah": 96,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "id": "menciptakan",
+          "en": "He created"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "man"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَلَقٍ",
+          "transliteration": "ʿalaqin",
+          "id": "segumpal darah",
+          "en": "a clinging substance"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:3",
+      "surah": 96,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱقْرَأْ",
+          "transliteration": "iq'ra",
+          "id": "bacalah",
+          "en": "Read"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَرَبُّكَ",
+          "transliteration": "warabbuka",
+          "id": "dan Tuhanmu",
+          "en": "and your Lord"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْأَكْرَمُ",
+          "transliteration": "l-akramu",
+          "id": "amat mulia",
+          "en": "(is) the Most Generous"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:4",
+      "surah": 96,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "The One Who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَّمَ",
+          "transliteration": "ʿallama",
+          "id": "Dia mengajar",
+          "en": "taught"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِٱلْقَلَمِ",
+          "transliteration": "bil-qalami",
+          "id": "dengan kalam",
+          "en": "by the pen"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:5",
+      "surah": 96,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "عَلَّمَ",
+          "transliteration": "ʿallama",
+          "id": "Dia mengajarkan",
+          "en": "Taught"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "man"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَمْ",
+          "transliteration": "lam",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يَعْلَمْ",
+          "transliteration": "yaʿlam",
+          "id": "dia ketahui",
+          "en": "he knew"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:6",
+      "surah": 96,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَلَّآ",
+          "transliteration": "kallā",
+          "id": "sekali-kali tidak",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "man"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَيَطْغَىٰٓ",
+          "transliteration": "layaṭghā",
+          "id": "benar-benar melampui batas",
+          "en": "surely transgresses"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:7",
+      "surah": 96,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَن",
+          "transliteration": "an",
+          "id": "bahwa",
+          "en": "That"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَّءَاهُ",
+          "transliteration": "raāhu",
+          "id": "ia melihatnya",
+          "en": "he sees himself"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱسْتَغْنَىٰٓ",
+          "transliteration": "is'taghnā",
+          "id": "dia serba cukup",
+          "en": "self-sufficient"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:8",
+      "surah": 96,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِلَىٰ",
+          "transliteration": "ilā",
+          "id": "kepada",
+          "en": "to"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلرُّجْعَىٰٓ",
+          "transliteration": "l-ruj'ʿā",
+          "id": "tempat kembali",
+          "en": "(is) the return"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:9",
+      "surah": 96,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَرَءَيْتَ",
+          "transliteration": "ara-ayta",
+          "id": "apakah kamu lihat/pendapatmu",
+          "en": "Have you seen"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang/orang-orang",
+          "en": "the one who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَنْهَىٰ",
+          "transliteration": "yanhā",
+          "id": "ia melarang",
+          "en": "forbids"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:10",
+      "surah": 96,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "عَبْدًا",
+          "transliteration": "ʿabdan",
+          "id": "hamba",
+          "en": "A slave"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "صَلَّىٰٓ",
+          "transliteration": "ṣallā",
+          "id": "sholat",
+          "en": "he prays"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:11",
+      "surah": 96,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَرَءَيْتَ",
+          "transliteration": "ara-ayta",
+          "id": "apakah kamu lihat/pendapatmu",
+          "en": "Have you seen"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِن",
+          "transliteration": "in",
+          "id": "jika",
+          "en": "if"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كَانَ",
+          "transliteration": "kāna",
+          "id": "adalah",
+          "en": "he is"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَلَى",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "upon"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْهُدَىٰٓ",
+          "transliteration": "l-hudā",
+          "id": "petunjuk",
+          "en": "[the] guidance"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:12",
+      "surah": 96,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَوْ",
+          "transliteration": "aw",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَمَرَ",
+          "transliteration": "amara",
+          "id": "dia menyuruh",
+          "en": "he enjoins"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِٱلتَّقْوَىٰٓ",
+          "transliteration": "bil-taqwā",
+          "id": "dengan taqwa",
+          "en": "[of the] righteousness"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:13",
+      "surah": 96,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَرَءَيْتَ",
+          "transliteration": "ara-ayta",
+          "id": "apakah kamu lihat/pendapatmu",
+          "en": "Have you seen"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِن",
+          "transliteration": "in",
+          "id": "jika",
+          "en": "if"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كَذَّبَ",
+          "transliteration": "kadhaba",
+          "id": "mendustakan",
+          "en": "he denies"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَتَوَلَّىٰٓ",
+          "transliteration": "watawallā",
+          "id": "dan dia berpaling",
+          "en": "and turns away"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:14",
+      "surah": 96,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَمْ",
+          "transliteration": "alam",
+          "id": "apakah tidak/tidaklah",
+          "en": "Does not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَعْلَم",
+          "transliteration": "yaʿlam",
+          "id": "dia mengetahui",
+          "en": "he know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِأَنَّ",
+          "transliteration": "bi-anna",
+          "id": "bahwa sesungguhnya",
+          "en": "that"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱللَّهَ",
+          "transliteration": "l-laha",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يَرَىٰ",
+          "transliteration": "yarā",
+          "id": "Dia melihat",
+          "en": "sees"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:15",
+      "surah": 96,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَلَّا",
+          "transliteration": "kallā",
+          "id": "sekali-kali tidak",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَئِن",
+          "transliteration": "la-in",
+          "id": "sungguh jika",
+          "en": "If"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَّمْ",
+          "transliteration": "lam",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَنتَهِ",
+          "transliteration": "yantahi",
+          "id": "dia berhenti",
+          "en": "he desists"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "لَنَسْفَعًۢا",
+          "transliteration": "lanasfaʿan",
+          "id": "niscaya kami pegang/tarik",
+          "en": "surely We will drag him"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "بِٱلنَّاصِيَةِ",
+          "transliteration": "bil-nāṣiyati",
+          "id": "dengan umbun-umbun",
+          "en": "by the forelock"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:16",
+      "surah": 96,
+      "ayah": 16,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "نَاصِيَةٍۢ",
+          "transliteration": "nāṣiyatin",
+          "id": "umbun-umbun",
+          "en": "A forelock"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَـٰذِبَةٍ",
+          "transliteration": "kādhibatin",
+          "id": "pendusta",
+          "en": "lying"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "خَاطِئَةٍۢ",
+          "transliteration": "khāṭi-atin",
+          "id": "salah/durhaka",
+          "en": "sinful"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٦",
+          "transliteration": null,
+          "id": "(16)",
+          "en": "(16)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:17",
+      "surah": 96,
+      "ayah": 17,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَلْيَدْعُ",
+          "transliteration": "falyadʿu",
+          "id": "maka hendaklah dia memanggil",
+          "en": "Then let him call"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "نَادِيَهُۥ",
+          "transliteration": "nādiyahu",
+          "id": "kaum/golongannya",
+          "en": "his associates"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١٧",
+          "transliteration": null,
+          "id": "(17)",
+          "en": "(17)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:18",
+      "surah": 96,
+      "ayah": 18,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "سَنَدْعُ",
+          "transliteration": "sanadʿu",
+          "id": "kelak Kami memanggil",
+          "en": "We will call"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلزَّبَانِيَةَ",
+          "transliteration": "l-zabāniyata",
+          "id": "Zabaniyah",
+          "en": "the Angels of Hell"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١٨",
+          "transliteration": null,
+          "id": "(18)",
+          "en": "(18)"
+        }
+      ]
+    },
+    {
+      "verse_key": "96:19",
+      "surah": 96,
+      "ayah": 19,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَلَّا",
+          "transliteration": "kallā",
+          "id": "sekali-kali",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "jangan",
+          "en": "(Do) not"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تُطِعْهُ",
+          "transliteration": "tuṭiʿ'hu",
+          "id": "kamu patuh kepadanya",
+          "en": "obey him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱسْجُدْ",
+          "transliteration": "wa-us'jud",
+          "id": "dan sujudlah",
+          "en": "But prostrate"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَٱقْتَرِب ۩",
+          "transliteration": "wa-iq'tarib",
+          "id": "dan dekatkanlah",
+          "en": "and draw near (to Allah)"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١٩",
+          "transliteration": "",
+          "id": "(19)",
+          "en": "(19)"
+        }
+      ]
+    }
+  ]
+}

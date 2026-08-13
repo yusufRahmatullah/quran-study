@@ -1,0 +1,6 @@
+{
+  "source": "Quranic Arabic Corpus morphology segments (local)",
+  "syntax_note": "Segment trees from morphology; full dependency syntax on corpus.quran.com",
+  "ayah_count": 6236,
+  "attribution": "https://corpus.quran.com"
+}

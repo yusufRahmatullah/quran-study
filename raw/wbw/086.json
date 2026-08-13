@@ -1,0 +1,749 @@
+{
+  "chapter": 86,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "86:1",
+      "surah": 86,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلسَّمَآءِ",
+          "transliteration": "wal-samāi",
+          "id": "dan langit",
+          "en": "By the sky"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَٱلطَّارِقِ",
+          "transliteration": "wal-ṭāriqi",
+          "id": "dan yang datang di malam hari",
+          "en": "and the night comer"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:2",
+      "surah": 86,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "And what"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَدْرَىٰكَ",
+          "transliteration": "adrāka",
+          "id": "kamu tahu",
+          "en": "can make you know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلطَّارِقُ",
+          "transliteration": "l-ṭāriqu",
+          "id": "yang datang dimalam hari",
+          "en": "the night comer (is)"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:3",
+      "surah": 86,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلنَّجْمُ",
+          "transliteration": "al-najmu",
+          "id": "bintang",
+          "en": "(It is) the star"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلثَّاقِبُ",
+          "transliteration": "l-thāqibu",
+          "id": "cemerlang/menembus",
+          "en": "the piercing"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:4",
+      "surah": 86,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِن",
+          "transliteration": "in",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كُلُّ",
+          "transliteration": "kullu",
+          "id": "setiap",
+          "en": "(is) every"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "نَفْسٍۢ",
+          "transliteration": "nafsin",
+          "id": "jiwa/diri",
+          "en": "soul"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَّمَّا",
+          "transliteration": "lammā",
+          "id": "melainkan",
+          "en": "but"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "عَلَيْهَا",
+          "transliteration": "ʿalayhā",
+          "id": "atasnya",
+          "en": "over it"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "حَافِظٌۭ",
+          "transliteration": "ḥāfiẓun",
+          "id": "penjaga",
+          "en": "(is) a protector"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:5",
+      "surah": 86,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَلْيَنظُرِ",
+          "transliteration": "falyanẓuri",
+          "id": "maka hendaklah memperhatikan",
+          "en": "So let see"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنُ",
+          "transliteration": "l-insānu",
+          "id": "manusia",
+          "en": "man"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِمَّ",
+          "transliteration": "mimma",
+          "id": "dari apa",
+          "en": "from what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "خُلِقَ",
+          "transliteration": "khuliqa",
+          "id": "ia diciptakan",
+          "en": "he is created"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:6",
+      "surah": 86,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "خُلِقَ",
+          "transliteration": "khuliqa",
+          "id": "ia diciptakan",
+          "en": "He is created"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَّآءٍۢ",
+          "transliteration": "māin",
+          "id": "air",
+          "en": "a water"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "دَافِقٍۢ",
+          "transliteration": "dāfiqin",
+          "id": "terpancar",
+          "en": "ejected"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:7",
+      "surah": 86,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَخْرُجُ",
+          "transliteration": "yakhruju",
+          "id": "ia keluar",
+          "en": "Coming forth"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مِنۢ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بَيْنِ",
+          "transliteration": "bayni",
+          "id": "antara",
+          "en": "between"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلصُّلْبِ",
+          "transliteration": "l-ṣul'bi",
+          "id": "tulang belakang",
+          "en": "the backbone"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَٱلتَّرَآئِبِ",
+          "transliteration": "wal-tarāibi",
+          "id": "dan tulang dada",
+          "en": "and the ribs"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:8",
+      "surah": 86,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "to"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَجْعِهِۦ",
+          "transliteration": "rajʿihi",
+          "id": "mengembalikanya",
+          "en": "return him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَقَادِرٌۭ",
+          "transliteration": "laqādirun",
+          "id": "benar-benar berkuasa",
+          "en": "(is) Able"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:9",
+      "surah": 86,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَوْمَ",
+          "transliteration": "yawma",
+          "id": "hari",
+          "en": "(The) Day"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "تُبْلَى",
+          "transliteration": "tub'lā",
+          "id": "dibuka/dinampakkan",
+          "en": "will be tested"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلسَّرَآئِرُ",
+          "transliteration": "l-sarāiru",
+          "id": "rahasia-rahasia",
+          "en": "the secrets"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:10",
+      "surah": 86,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَمَا",
+          "transliteration": "famā",
+          "id": "maka tidak",
+          "en": "Then not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "(is) for him"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "قُوَّةٍۢ",
+          "transliteration": "quwwatin",
+          "id": "kekuatan",
+          "en": "power"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "نَاصِرٍۢ",
+          "transliteration": "nāṣirin",
+          "id": "seorang penolong",
+          "en": "any helper"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:11",
+      "surah": 86,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلسَّمَآءِ",
+          "transliteration": "wal-samāi",
+          "id": "dan langit",
+          "en": "By the sky"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ذَاتِ",
+          "transliteration": "dhāti",
+          "id": "mempunyai/mengandung",
+          "en": "which"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلرَّجْعِ",
+          "transliteration": "l-rajʿi",
+          "id": "air/hujan",
+          "en": "returns"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:12",
+      "surah": 86,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "And the earth"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ذَاتِ",
+          "transliteration": "dhāti",
+          "id": "mempunyai",
+          "en": "which"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلصَّدْعِ",
+          "transliteration": "l-ṣadʿi",
+          "id": "tumbuh-tumbuhan",
+          "en": "cracks open"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:13",
+      "surah": 86,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya ia (Al Qur'an)",
+          "en": "Indeed, it"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَقَوْلٌۭ",
+          "transliteration": "laqawlun",
+          "id": "perkataan/firman",
+          "en": "(is) surely a Word"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَصْلٌۭ",
+          "transliteration": "faṣlun",
+          "id": "terpisah",
+          "en": "decisive"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:14",
+      "surah": 86,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "هُوَ",
+          "transliteration": "huwa",
+          "id": "ia (Al Qur'an)",
+          "en": "it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِٱلْهَزْلِ",
+          "transliteration": "bil-hazli",
+          "id": "dengan sia-sia/senda gurau",
+          "en": "(is) for amusement"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:15",
+      "surah": 86,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّهُمْ",
+          "transliteration": "innahum",
+          "id": "sesungguhnya mereka",
+          "en": "Indeed, they"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَكِيدُونَ",
+          "transliteration": "yakīdūna",
+          "id": "mereka membuat tipu daya",
+          "en": "are plotting"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كَيْدًۭا",
+          "transliteration": "kaydan",
+          "id": "tipu daya",
+          "en": "a plot"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:16",
+      "surah": 86,
+      "ayah": 16,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَكِيدُ",
+          "transliteration": "wa-akīdu",
+          "id": "dan AKu membuat tipu daya",
+          "en": "But I am planning"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَيْدًۭا",
+          "transliteration": "kaydan",
+          "id": "tipu daya",
+          "en": "a plan"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١٦",
+          "transliteration": null,
+          "id": "(16)",
+          "en": "(16)"
+        }
+      ]
+    },
+    {
+      "verse_key": "86:17",
+      "surah": 86,
+      "ayah": 17,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَمَهِّلِ",
+          "transliteration": "famahhili",
+          "id": "maka beri tangguhlah",
+          "en": "So give respite"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْكَـٰفِرِينَ",
+          "transliteration": "l-kāfirīna",
+          "id": "orang-orang kafir",
+          "en": "(to) the disbelievers"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَمْهِلْهُمْ",
+          "transliteration": "amhil'hum",
+          "id": "beritangguhlah mereka",
+          "en": "Give respite to them "
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "رُوَيْدًۢا",
+          "transliteration": "ruwaydan",
+          "id": "sedikit/sebentar",
+          "en": "little"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٧",
+          "transliteration": null,
+          "id": "(17)",
+          "en": "(17)"
+        }
+      ]
+    }
+  ]
+}

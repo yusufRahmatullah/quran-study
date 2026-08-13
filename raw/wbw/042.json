@@ -1,0 +1,7681 @@
+{
+  "chapter": 42,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "42:1",
+      "surah": 42,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "حمٓ",
+          "transliteration": "hha-meem",
+          "id": "Haa Miim",
+          "en": "Ha Meem"
+        },
+        {
+          "position": 2,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:2",
+      "surah": 42,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "عٓسٓقٓ",
+          "transliteration": "ain-seen-qaf",
+          "id": "'Ain Siin Qaaf",
+          "en": "Ayn Seen Qaaf"
+        },
+        {
+          "position": 2,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:3",
+      "surah": 42,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَذَٰلِكَ",
+          "transliteration": "kadhālika",
+          "id": "demikianlah",
+          "en": "Thus"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُوحِىٓ",
+          "transliteration": "yūḥī",
+          "id": "Dia mewahyukan",
+          "en": "reveals"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "إِلَيْكَ",
+          "transliteration": "ilayka",
+          "id": "kepadamu",
+          "en": "to you"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَإِلَى",
+          "transliteration": "wa-ilā",
+          "id": "dan kepada",
+          "en": "and to"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "before you "
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "قَبْلِكَ",
+          "transliteration": "qablika",
+          "id": "sebelum kamu",
+          "en": "before you "
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱلْعَزِيزُ",
+          "transliteration": "l-ʿazīzu",
+          "id": "Maha Perkasa",
+          "en": "the All-Mighty"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱلْحَكِيمُ",
+          "transliteration": "l-ḥakīmu",
+          "id": "Maha Bijaksana",
+          "en": "the All-Wise"
+        },
+        {
+          "position": 11,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:4",
+      "surah": 42,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "kepunyaan-Nya",
+          "en": "To Him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "(belong) whatever"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "(is) in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "the heavens"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and whatever"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "(is) in"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضِ ۖ",
+          "transliteration": "l-arḍi",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "and He"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱلْعَلِىُّ",
+          "transliteration": "l-ʿaliyu",
+          "id": "Maha Tinggi",
+          "en": "(is) the Most High"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱلْعَظِيمُ",
+          "transliteration": "l-ʿaẓīmu",
+          "id": "Maha Besar",
+          "en": "the Most Great"
+        },
+        {
+          "position": 11,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:5",
+      "surah": 42,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "تَكَادُ",
+          "transliteration": "takādu",
+          "id": "hampir",
+          "en": "Almost"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتُ",
+          "transliteration": "l-samāwātu",
+          "id": "langit(jamak)",
+          "en": "the heavens"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَتَفَطَّرْنَ",
+          "transliteration": "yatafaṭṭarna",
+          "id": "pecah/terbelah",
+          "en": "break up"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "فَوْقِهِنَّ ۚ",
+          "transliteration": "fawqihinna",
+          "id": "atasnya",
+          "en": "above them"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَٱلْمَلَـٰٓئِكَةُ",
+          "transliteration": "wal-malāikatu",
+          "id": "dan malaikat",
+          "en": "and the Angels"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "يُسَبِّحُونَ",
+          "transliteration": "yusabbiḥūna",
+          "id": "mereka bertasbih",
+          "en": "glorify"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "بِحَمْدِ",
+          "transliteration": "biḥamdi",
+          "id": "dengan memuji",
+          "en": "(the) praise"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "رَبِّهِمْ",
+          "transliteration": "rabbihim",
+          "id": "Tuhan mereka",
+          "en": "(of) their Lord"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "وَيَسْتَغْفِرُونَ",
+          "transliteration": "wayastaghfirūna",
+          "id": "dan mereka memohonkan ampun",
+          "en": "and ask for forgiveness"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "لِمَن",
+          "transliteration": "liman",
+          "id": "bagi orang",
+          "en": "for those"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "on"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضِ ۗ",
+          "transliteration": "l-arḍi",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "أَلَآ",
+          "transliteration": "alā",
+          "id": "ingatlah",
+          "en": "Unquestionably"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "indeed"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "ٱللَّهَ",
+          "transliteration": "l-laha",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "هُوَ",
+          "transliteration": "huwa",
+          "id": "Dia",
+          "en": "He"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "ٱلْغَفُورُ",
+          "transliteration": "l-ghafūru",
+          "id": "Maha Pengampun",
+          "en": "(is) the Oft-Forgiving"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "ٱلرَّحِيمُ",
+          "transliteration": "l-raḥīmu",
+          "id": "Maha penyayang",
+          "en": "the Most Merciful"
+        },
+        {
+          "position": 20,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:6",
+      "surah": 42,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "And those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱتَّخَذُوا۟",
+          "transliteration": "ittakhadhū",
+          "id": "mengambil",
+          "en": "take"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "besides"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "دُونِهِۦٓ",
+          "transliteration": "dūnihi",
+          "id": "selain Dia",
+          "en": "besides"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَوْلِيَآءَ",
+          "transliteration": "awliyāa",
+          "id": "pelindung-pelindung",
+          "en": "protectors"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "حَفِيظٌ",
+          "transliteration": "ḥafīẓun",
+          "id": "Penjaga",
+          "en": "(is) a Guardian"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "id": "atas mereka",
+          "en": "over them"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan tidaklah",
+          "en": "and not"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "أَنتَ",
+          "transliteration": "anta",
+          "id": "kamu",
+          "en": "you"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "عَلَيْهِم",
+          "transliteration": "ʿalayhim",
+          "id": "atas mereka",
+          "en": "(are) over them"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "بِوَكِيلٍۢ",
+          "transliteration": "biwakīlin",
+          "id": "pengawal/pengurus",
+          "en": "a manager"
+        },
+        {
+          "position": 13,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:7",
+      "surah": 42,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَكَذَٰلِكَ",
+          "transliteration": "wakadhālika",
+          "id": "dan demikian",
+          "en": "And thus"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَوْحَيْنَآ",
+          "transliteration": "awḥaynā",
+          "id": "Kami wahyukan",
+          "en": "We have revealed"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "إِلَيْكَ",
+          "transliteration": "ilayka",
+          "id": "kepadamu",
+          "en": "to you"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "قُرْءَانًا",
+          "transliteration": "qur'ānan",
+          "id": "Al Qur'an",
+          "en": "a Quran"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "عَرَبِيًّۭا",
+          "transliteration": "ʿarabiyyan",
+          "id": "bahasa Arab",
+          "en": "(in) Arabic"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "لِّتُنذِرَ",
+          "transliteration": "litundhira",
+          "id": "supaya kamu memberi peringatan",
+          "en": "that you may warn"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "أُمَّ",
+          "transliteration": "umma",
+          "id": "ibu",
+          "en": "(the) mother"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱلْقُرَىٰ",
+          "transliteration": "l-qurā",
+          "id": "kota",
+          "en": "(of) the towns"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَمَنْ",
+          "transliteration": "waman",
+          "id": "dan orang yang",
+          "en": "and whoever"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "حَوْلَهَا",
+          "transliteration": "ḥawlahā",
+          "id": "sekelilingnya",
+          "en": "(is) around it"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَتُنذِرَ",
+          "transliteration": "watundhira",
+          "id": "dan kamu memberi peringatan",
+          "en": "and warn"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "يَوْمَ",
+          "transliteration": "yawma",
+          "id": "pada hari",
+          "en": "(of the) Day"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ٱلْجَمْعِ",
+          "transliteration": "l-jamʿi",
+          "id": "berkumpul",
+          "en": "(of) Assembly"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "tidak ada",
+          "en": "(there is) no"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "رَيْبَ",
+          "transliteration": "rayba",
+          "id": "keraguan",
+          "en": "doubt"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "فِيهِ ۚ",
+          "transliteration": "fīhi",
+          "id": "didalamnya",
+          "en": "in it"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "فَرِيقٌۭ",
+          "transliteration": "farīqun",
+          "id": "segolongan",
+          "en": "A party"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "(will be) in"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "ٱلْجَنَّةِ",
+          "transliteration": "l-janati",
+          "id": "surga",
+          "en": "Paradise"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "وَفَرِيقٌۭ",
+          "transliteration": "wafarīqun",
+          "id": "dan segolongan",
+          "en": "and a party"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "in"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "ٱلسَّعِيرِ",
+          "transliteration": "l-saʿīri",
+          "id": "neraka",
+          "en": "the Blazing Fire"
+        },
+        {
+          "position": 23,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:8",
+      "surah": 42,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَوْ",
+          "transliteration": "walaw",
+          "id": "dan jika",
+          "en": "And if"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "شَآءَ",
+          "transliteration": "shāa",
+          "id": "menghendaki",
+          "en": "Allah willed"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah willed"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَجَعَلَهُمْ",
+          "transliteration": "lajaʿalahum",
+          "id": "tentu Dia menjadikan mereka",
+          "en": "He could have made them"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أُمَّةًۭ",
+          "transliteration": "ummatan",
+          "id": "ummat",
+          "en": "a community"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَٰحِدَةًۭ",
+          "transliteration": "wāḥidatan",
+          "id": "satu",
+          "en": "one"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَلَـٰكِن",
+          "transliteration": "walākin",
+          "id": "akan tetapi",
+          "en": "but"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "يُدْخِلُ",
+          "transliteration": "yud'khilu",
+          "id": "Dia memasukkan",
+          "en": "He admits"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "orang yang",
+          "en": "whom"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "يَشَآءُ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "ke dalam",
+          "en": "in (to)"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "رَحْمَتِهِۦ ۚ",
+          "transliteration": "raḥmatihi",
+          "id": "rahmat-Nya",
+          "en": "His Mercy"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "وَٱلظَّـٰلِمُونَ",
+          "transliteration": "wal-ẓālimūna",
+          "id": "dan orang-orang yang zalim",
+          "en": "And the wrongdoers"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "tidaklah",
+          "en": "not"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "لَهُم",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "وَلِىٍّۢ",
+          "transliteration": "waliyyin",
+          "id": "seorang pelindung",
+          "en": "protector"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "نَصِيرٍ",
+          "transliteration": "naṣīrin",
+          "id": "seorang penolong",
+          "en": "any helper"
+        },
+        {
+          "position": 20,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:9",
+      "surah": 42,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَمِ",
+          "transliteration": "ami",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱتَّخَذُوا۟",
+          "transliteration": "ittakhadhū",
+          "id": "mereka mengambil",
+          "en": "have they taken"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "besides Him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "دُونِهِۦٓ",
+          "transliteration": "dūnihi",
+          "id": "selain Dia",
+          "en": "besides Him"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَوْلِيَآءَ ۖ",
+          "transliteration": "awliyāa",
+          "id": "pelindung-pelindung",
+          "en": "protectors"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "فَٱللَّهُ",
+          "transliteration": "fal-lahu",
+          "id": "maka Allah",
+          "en": "But Allah "
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "هُوَ",
+          "transliteration": "huwa",
+          "id": "Dia",
+          "en": "He"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱلْوَلِىُّ",
+          "transliteration": "l-waliyu",
+          "id": "pelindung",
+          "en": "(is) the Protector"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "and He"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "يُحْىِ",
+          "transliteration": "yuḥ'yī",
+          "id": "menghidupkan",
+          "en": "gives life"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "ٱلْمَوْتَىٰ",
+          "transliteration": "l-mawtā",
+          "id": "orang-orang yang mati",
+          "en": "(to) the dead"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "And He"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "(is) on"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "كُلِّ",
+          "transliteration": "kulli",
+          "id": "segala",
+          "en": "every"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "شَىْءٍۢ",
+          "transliteration": "shayin",
+          "id": "sesuatu",
+          "en": "thing"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "قَدِيرٌۭ",
+          "transliteration": "qadīrun",
+          "id": "Maha kuasa",
+          "en": "All-Powerful"
+        },
+        {
+          "position": 17,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:10",
+      "surah": 42,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa yang",
+          "en": "And whatever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱخْتَلَفْتُمْ",
+          "transliteration": "ikh'talaftum",
+          "id": "kamu perselisihkan",
+          "en": "you differ"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِيهِ",
+          "transliteration": "fīhi",
+          "id": "didalamnya",
+          "en": "in it"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "شَىْءٍۢ",
+          "transliteration": "shayin",
+          "id": "sesuatu",
+          "en": "a thing"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "فَحُكْمُهُۥٓ",
+          "transliteration": "faḥuk'muhu",
+          "id": "maka hukumnya",
+          "en": "then its ruling"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "إِلَى",
+          "transliteration": "ilā",
+          "id": "kepada",
+          "en": "(is) to"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱللَّهِ ۚ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ذَٰلِكُمُ",
+          "transliteration": "dhālikumu",
+          "id": "demikian itu",
+          "en": "That"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "(is) Allah"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "رَبِّى",
+          "transliteration": "rabbī",
+          "id": "Tuhanku",
+          "en": "my Lord"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "عَلَيْهِ",
+          "transliteration": "ʿalayhi",
+          "id": "atas-Nya",
+          "en": "upon Him"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "تَوَكَّلْتُ",
+          "transliteration": "tawakkaltu",
+          "id": "aku bertawakkal",
+          "en": "I put my trust"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "وَإِلَيْهِ",
+          "transliteration": "wa-ilayhi",
+          "id": "dan kepada-Nya",
+          "en": "and to Him"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "أُنِيبُ",
+          "transliteration": "unību",
+          "id": "aku kembali",
+          "en": "I turn"
+        },
+        {
+          "position": 16,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:11",
+      "surah": 42,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَاطِرُ",
+          "transliteration": "fāṭiru",
+          "id": "pencipta",
+          "en": "(The) Creator"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "(of) the heavens"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ ۚ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "and the earth"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "جَعَلَ",
+          "transliteration": "jaʿala",
+          "id": "Dia menjadikan",
+          "en": "He made"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "لَكُم",
+          "transliteration": "lakum",
+          "id": "bagi kalian",
+          "en": "for you"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مِّنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "أَنفُسِكُمْ",
+          "transliteration": "anfusikum",
+          "id": "diri kalian sendiri",
+          "en": "yourselves"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "أَزْوَٰجًۭا",
+          "transliteration": "azwājan",
+          "id": "berpasang-pasangan",
+          "en": "mates"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَمِنَ",
+          "transliteration": "wamina",
+          "id": "dan dari",
+          "en": "and among"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱلْأَنْعَـٰمِ",
+          "transliteration": "l-anʿāmi",
+          "id": "binatang ternak",
+          "en": "the cattle"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "أَزْوَٰجًۭا ۖ",
+          "transliteration": "azwājan",
+          "id": "berpasang-pasangan",
+          "en": "mates"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "يَذْرَؤُكُمْ",
+          "transliteration": "yadhra-ukum",
+          "id": "Dia menjadikan kamu berkembang",
+          "en": "He multiplies you"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "فِيهِ ۚ",
+          "transliteration": "fīhi",
+          "id": "padanya",
+          "en": "thereby"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "لَيْسَ",
+          "transliteration": "laysa",
+          "id": "tidak ada",
+          "en": "(There) is not"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "كَمِثْلِهِۦ",
+          "transliteration": "kamith'lihi",
+          "id": "serupa dengan Dia",
+          "en": "like Him"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "شَىْءٌۭ ۖ",
+          "transliteration": "shayon",
+          "id": "sesuatu",
+          "en": "anything"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "and He"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "ٱلسَّمِيعُ",
+          "transliteration": "l-samīʿu",
+          "id": "Maha Mendengar",
+          "en": "(is) the All-Hearer"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "ٱلْبَصِيرُ",
+          "transliteration": "l-baṣīru",
+          "id": "Maha Melihat",
+          "en": "the All-Seer"
+        },
+        {
+          "position": 20,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:12",
+      "surah": 42,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "bagi-Nya",
+          "en": "To Him (belongs)"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَقَالِيدُ",
+          "transliteration": "maqālīdu",
+          "id": "perbendaharaan",
+          "en": "(the) keys"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "(of) the heavens"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ ۖ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "and the earth"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يَبْسُطُ",
+          "transliteration": "yabsuṭu",
+          "id": "Dia lapangkan",
+          "en": "He extends"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلرِّزْقَ",
+          "transliteration": "l-riz'qa",
+          "id": "rezeki",
+          "en": "the provision"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "لِمَن",
+          "transliteration": "liman",
+          "id": "bagi siapa",
+          "en": "for whom"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "يَشَآءُ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَيَقْدِرُ ۚ",
+          "transliteration": "wayaqdiru",
+          "id": "dan Dia sempitkan",
+          "en": "and restricts"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "بِكُلِّ",
+          "transliteration": "bikulli",
+          "id": "dengan segala",
+          "en": "of every"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "شَىْءٍ",
+          "transliteration": "shayin",
+          "id": "sesuatu",
+          "en": "thing"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "عَلِيمٌۭ",
+          "transliteration": "ʿalīmun",
+          "id": "Maha Mengetahui",
+          "en": "(is) All-Knower"
+        },
+        {
+          "position": 14,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:13",
+      "surah": 42,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "۞ شَرَعَ",
+          "transliteration": "sharaʿa",
+          "id": "Dia mensyari'atkan",
+          "en": "He has ordained"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَكُم",
+          "transliteration": "lakum",
+          "id": "bagi kalian",
+          "en": "for you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِّنَ",
+          "transliteration": "mina",
+          "id": "dari pada",
+          "en": "of"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلدِّينِ",
+          "transliteration": "l-dīni",
+          "id": "agama",
+          "en": "the religion"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa yang",
+          "en": "what"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَصَّىٰ",
+          "transliteration": "waṣṣā",
+          "id": "diwasiatkan",
+          "en": "He enjoined"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "بِهِۦ",
+          "transliteration": "bihi",
+          "id": "dengannya",
+          "en": "upon"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "نُوحًۭا",
+          "transliteration": "nūḥan",
+          "id": "Nuh",
+          "en": "Nuh"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَٱلَّذِىٓ",
+          "transliteration": "wa-alladhī",
+          "id": "dan yang",
+          "en": "and that which"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "أَوْحَيْنَآ",
+          "transliteration": "awḥaynā",
+          "id": "Kami wahyukan",
+          "en": "We have revealed"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "إِلَيْكَ",
+          "transliteration": "ilayka",
+          "id": "kepadamu",
+          "en": "to you"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and what"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "وَصَّيْنَا",
+          "transliteration": "waṣṣaynā",
+          "id": "yang Kami wasiatkan",
+          "en": "We enjoined"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "بِهِۦٓ",
+          "transliteration": "bihi",
+          "id": "dengannya",
+          "en": "upon"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "إِبْرَٰهِيمَ",
+          "transliteration": "ib'rāhīma",
+          "id": "Ibrahim",
+          "en": "Ibrahim"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "وَمُوسَىٰ",
+          "transliteration": "wamūsā",
+          "id": "dan Musa",
+          "en": "and Musa"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "وَعِيسَىٰٓ ۖ",
+          "transliteration": "waʿīsā",
+          "id": "dan 'Isa",
+          "en": "and Isa"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "أَنْ",
+          "transliteration": "an",
+          "id": "hendaklah",
+          "en": "To"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "أَقِيمُوا۟",
+          "transliteration": "aqīmū",
+          "id": "kamu tegakkan",
+          "en": "establish"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "ٱلدِّينَ",
+          "transliteration": "l-dīna",
+          "id": "agama",
+          "en": "the religion"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan jangan",
+          "en": "and not"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "تَتَفَرَّقُوا۟",
+          "transliteration": "tatafarraqū",
+          "id": "kamu berpecah belah",
+          "en": "be divided"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "فِيهِ ۚ",
+          "transliteration": "fīhi",
+          "id": "didalamnya",
+          "en": "therein"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "كَبُرَ",
+          "transliteration": "kabura",
+          "id": "amat berat",
+          "en": "Is difficult"
+        },
+        {
+          "position": 25,
+          "char_type": "word",
+          "ar": "عَلَى",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "on"
+        },
+        {
+          "position": 26,
+          "char_type": "word",
+          "ar": "ٱلْمُشْرِكِينَ",
+          "transliteration": "l-mush'rikīna",
+          "id": "orang-orang yang musyrik",
+          "en": "the polytheists"
+        },
+        {
+          "position": 27,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa (agama) yang",
+          "en": "what"
+        },
+        {
+          "position": 28,
+          "char_type": "word",
+          "ar": "تَدْعُوهُمْ",
+          "transliteration": "tadʿūhum",
+          "id": "kamu seru mereka",
+          "en": "you call them"
+        },
+        {
+          "position": 29,
+          "char_type": "word",
+          "ar": "إِلَيْهِ ۚ",
+          "transliteration": "ilayhi",
+          "id": "kepadanya",
+          "en": "to it"
+        },
+        {
+          "position": 30,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 31,
+          "char_type": "word",
+          "ar": "يَجْتَبِىٓ",
+          "transliteration": "yajtabī",
+          "id": "Dia memilih",
+          "en": "chooses"
+        },
+        {
+          "position": 32,
+          "char_type": "word",
+          "ar": "إِلَيْهِ",
+          "transliteration": "ilayhi",
+          "id": "kepadanya",
+          "en": "for Himself"
+        },
+        {
+          "position": 33,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa yang",
+          "en": "whom"
+        },
+        {
+          "position": 34,
+          "char_type": "word",
+          "ar": "يَشَآءُ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 35,
+          "char_type": "word",
+          "ar": "وَيَهْدِىٓ",
+          "transliteration": "wayahdī",
+          "id": "dan Dia memberi petunjuk",
+          "en": "and guides"
+        },
+        {
+          "position": 36,
+          "char_type": "word",
+          "ar": "إِلَيْهِ",
+          "transliteration": "ilayhi",
+          "id": "kepadanya",
+          "en": "to Himself"
+        },
+        {
+          "position": 37,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa",
+          "en": "whoever"
+        },
+        {
+          "position": 38,
+          "char_type": "word",
+          "ar": "يُنِيبُ",
+          "transliteration": "yunību",
+          "id": "ia kembali",
+          "en": "turns"
+        },
+        {
+          "position": 39,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:14",
+      "surah": 42,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "تَفَرَّقُوٓا۟",
+          "transliteration": "tafarraqū",
+          "id": "mereka berpecah belah",
+          "en": "they became divided"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "until"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِنۢ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "after"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "بَعْدِ",
+          "transliteration": "baʿdi",
+          "id": "sesudah",
+          "en": "after"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa yang",
+          "en": "[what]"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "جَآءَهُمُ",
+          "transliteration": "jāahumu",
+          "id": "datang kepada mereka",
+          "en": "came to them"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱلْعِلْمُ",
+          "transliteration": "l-ʿil'mu",
+          "id": "pengetahuan",
+          "en": "the knowledge"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "بَغْيًۢا",
+          "transliteration": "baghyan",
+          "id": "kedengkian",
+          "en": "(out of) rivalry"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "بَيْنَهُمْ ۚ",
+          "transliteration": "baynahum",
+          "id": "diantara mereka",
+          "en": "among them"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَلَوْلَا",
+          "transliteration": "walawlā",
+          "id": "dan kalau tidak",
+          "en": "And if not"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "كَلِمَةٌۭ",
+          "transliteration": "kalimatun",
+          "id": "kalimat/ketetapan",
+          "en": "(for) a word"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "سَبَقَتْ",
+          "transliteration": "sabaqat",
+          "id": "telah lewat/lalu",
+          "en": "(that) preceded"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "رَّبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "إِلَىٰٓ",
+          "transliteration": "ilā",
+          "id": "sampai pada",
+          "en": "for"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "أَجَلٍۢ",
+          "transliteration": "ajalin",
+          "id": "waktu",
+          "en": "a term"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "مُّسَمًّۭى",
+          "transliteration": "musamman",
+          "id": "ditentukan",
+          "en": "specified"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "لَّقُضِىَ",
+          "transliteration": "laquḍiya",
+          "id": "pasti diputuskan",
+          "en": "surely, it (would have) been settled"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "بَيْنَهُمْ ۚ",
+          "transliteration": "baynahum",
+          "id": "diantara mereka",
+          "en": "between them"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "وَإِنَّ",
+          "transliteration": "wa-inna",
+          "id": "dan sesunguhnya",
+          "en": "And indeed"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "أُورِثُوا۟",
+          "transliteration": "ūrithū",
+          "id": "mereka diwarisi",
+          "en": "were made to inherit"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "ٱلْكِتَـٰبَ",
+          "transliteration": "l-kitāba",
+          "id": "kitab",
+          "en": "the Book"
+        },
+        {
+          "position": 25,
+          "char_type": "word",
+          "ar": "مِنۢ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "after them"
+        },
+        {
+          "position": 26,
+          "char_type": "word",
+          "ar": "بَعْدِهِمْ",
+          "transliteration": "baʿdihim",
+          "id": "sesudah mereka",
+          "en": "after them"
+        },
+        {
+          "position": 27,
+          "char_type": "word",
+          "ar": "لَفِى",
+          "transliteration": "lafī",
+          "id": "benar-benar dalam",
+          "en": "(are) surely in"
+        },
+        {
+          "position": 28,
+          "char_type": "word",
+          "ar": "شَكٍّۢ",
+          "transliteration": "shakkin",
+          "id": "keragu-raguan",
+          "en": "doubt"
+        },
+        {
+          "position": 29,
+          "char_type": "word",
+          "ar": "مِّنْهُ",
+          "transliteration": "min'hu",
+          "id": "daripadanya",
+          "en": "concerning it "
+        },
+        {
+          "position": 30,
+          "char_type": "word",
+          "ar": "مُرِيبٍۢ",
+          "transliteration": "murībin",
+          "id": "kebimbangan",
+          "en": "disquieting"
+        },
+        {
+          "position": 31,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:15",
+      "surah": 42,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَلِذَٰلِكَ",
+          "transliteration": "falidhālika",
+          "id": "maka karena itu",
+          "en": "So to that"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فَٱدْعُ ۖ",
+          "transliteration": "fa-ud'ʿu",
+          "id": "serulah",
+          "en": "then invite"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱسْتَقِمْ",
+          "transliteration": "wa-is'taqim",
+          "id": "dan tetaplah",
+          "en": "and stand firm"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "كَمَآ",
+          "transliteration": "kamā",
+          "id": "sebagaimana",
+          "en": "as"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أُمِرْتَ ۖ",
+          "transliteration": "umir'ta",
+          "id": "kamu diperintah",
+          "en": "you are commanded"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan janganlah",
+          "en": "and (do) not"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "تَتَّبِعْ",
+          "transliteration": "tattabiʿ",
+          "id": "kamu mengikuti",
+          "en": "follow"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "أَهْوَآءَهُمْ ۖ",
+          "transliteration": "ahwāahum",
+          "id": "hawa nafsu mereka",
+          "en": "their desires"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَقُلْ",
+          "transliteration": "waqul",
+          "id": "dan katakan",
+          "en": "but say"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ءَامَنتُ",
+          "transliteration": "āmantu",
+          "id": "aku beriman",
+          "en": "I believe"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "بِمَآ",
+          "transliteration": "bimā",
+          "id": "dengan apa yang",
+          "en": "in what"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "أَنزَلَ",
+          "transliteration": "anzala",
+          "id": "menurunkan",
+          "en": "Allah has sent down"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah has sent down"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "كِتَـٰبٍۢ ۖ",
+          "transliteration": "kitābin",
+          "id": "kitab",
+          "en": "(the) Book"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "وَأُمِرْتُ",
+          "transliteration": "wa-umir'tu",
+          "id": "dan aku diperintah",
+          "en": "and I am commanded"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "لِأَعْدِلَ",
+          "transliteration": "li-aʿdila",
+          "id": "untuk berbuat adil",
+          "en": "that I do justice"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "بَيْنَكُمُ ۖ",
+          "transliteration": "baynakumu",
+          "id": "diantara kamu",
+          "en": "between you"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "رَبُّنَا",
+          "transliteration": "rabbunā",
+          "id": "Tuhan kami",
+          "en": "(is) our Lord"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "وَرَبُّكُمْ ۖ",
+          "transliteration": "warabbukum",
+          "id": "dan Tuhan kamu",
+          "en": "and your Lord"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "لَنَآ",
+          "transliteration": "lanā",
+          "id": "bagi kami",
+          "en": "For us"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "أَعْمَـٰلُنَا",
+          "transliteration": "aʿmālunā",
+          "id": "amal-amal kami",
+          "en": "our deeds"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "وَلَكُمْ",
+          "transliteration": "walakum",
+          "id": "dan bagi kamu",
+          "en": "and for you"
+        },
+        {
+          "position": 25,
+          "char_type": "word",
+          "ar": "أَعْمَـٰلُكُمْ ۖ",
+          "transliteration": "aʿmālukum",
+          "id": "amal-pamal kamu",
+          "en": "your deeds"
+        },
+        {
+          "position": 26,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "tidak ada",
+          "en": "(There is) no"
+        },
+        {
+          "position": 27,
+          "char_type": "word",
+          "ar": "حُجَّةَ",
+          "transliteration": "ḥujjata",
+          "id": "pertengkaran",
+          "en": "argument"
+        },
+        {
+          "position": 28,
+          "char_type": "word",
+          "ar": "بَيْنَنَا",
+          "transliteration": "baynanā",
+          "id": "diantara kami",
+          "en": "between us"
+        },
+        {
+          "position": 29,
+          "char_type": "word",
+          "ar": "وَبَيْنَكُمُ ۖ",
+          "transliteration": "wabaynakumu",
+          "id": "dan diantara kamu",
+          "en": "and between you"
+        },
+        {
+          "position": 30,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 31,
+          "char_type": "word",
+          "ar": "يَجْمَعُ",
+          "transliteration": "yajmaʿu",
+          "id": "Dia akan mengumpulkan",
+          "en": "will assemble"
+        },
+        {
+          "position": 32,
+          "char_type": "word",
+          "ar": "بَيْنَنَا ۖ",
+          "transliteration": "baynanā",
+          "id": "diantara kami",
+          "en": "[between] us"
+        },
+        {
+          "position": 33,
+          "char_type": "word",
+          "ar": "وَإِلَيْهِ",
+          "transliteration": "wa-ilayhi",
+          "id": "dan kepada-Nya",
+          "en": "and to Him"
+        },
+        {
+          "position": 34,
+          "char_type": "word",
+          "ar": "ٱلْمَصِيرُ",
+          "transliteration": "l-maṣīru",
+          "id": "tempat kembali",
+          "en": "(is) the final return"
+        },
+        {
+          "position": 35,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:16",
+      "surah": 42,
+      "ayah": 16,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "And those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُحَآجُّونَ",
+          "transliteration": "yuḥājjūna",
+          "id": "mereka membantah",
+          "en": "argue"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "concerning"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مِنۢ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "after"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "بَعْدِ",
+          "transliteration": "baʿdi",
+          "id": "sesudah",
+          "en": "after"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa(agama)",
+          "en": "[what]"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱسْتُجِيبَ",
+          "transliteration": "us'tujība",
+          "id": "diterima",
+          "en": "response has been made to Him"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "padanya",
+          "en": "response has been made to Him"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "حُجَّتُهُمْ",
+          "transliteration": "ḥujjatuhum",
+          "id": "bantahan mereka",
+          "en": "their argument"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "دَاحِضَةٌ",
+          "transliteration": "dāḥiḍatun",
+          "id": "batil/sia-sia",
+          "en": "(is) invalid"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "عِندَ",
+          "transliteration": "ʿinda",
+          "id": "di sisi",
+          "en": "with"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "رَبِّهِمْ",
+          "transliteration": "rabbihim",
+          "id": "Tuhan mereka",
+          "en": "their Lord"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "وَعَلَيْهِمْ",
+          "transliteration": "waʿalayhim",
+          "id": "dan atas mereka",
+          "en": "and upon them"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "غَضَبٌۭ",
+          "transliteration": "ghaḍabun",
+          "id": "kemurkaan",
+          "en": "(is) wrath"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "وَلَهُمْ",
+          "transliteration": "walahum",
+          "id": "dan bagi mereka",
+          "en": "and for them"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "عَذَابٌۭ",
+          "transliteration": "ʿadhābun",
+          "id": "azab",
+          "en": "(is) a punishment"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "شَدِيدٌ",
+          "transliteration": "shadīdun",
+          "id": "sangat keras",
+          "en": "severe"
+        },
+        {
+          "position": 19,
+          "char_type": "end",
+          "ar": "١٦",
+          "transliteration": null,
+          "id": "(16)",
+          "en": "(16)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:17",
+      "surah": 42,
+      "ayah": 17,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "al-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِىٓ",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "(is) the One Who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَنزَلَ",
+          "transliteration": "anzala",
+          "id": "menurunkan",
+          "en": "(has) sent down"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْكِتَـٰبَ",
+          "transliteration": "l-kitāba",
+          "id": "kitab",
+          "en": "the Book"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "بِٱلْحَقِّ",
+          "transliteration": "bil-ḥaqi",
+          "id": "dengan kebenaran",
+          "en": "in truth"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَٱلْمِيزَانَ ۗ",
+          "transliteration": "wal-mīzāna",
+          "id": "dan neraca",
+          "en": "and the Balance"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidaklah",
+          "en": "And what"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "يُدْرِيكَ",
+          "transliteration": "yud'rīka",
+          "id": "kamu mengetahui",
+          "en": "will make you know"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "لَعَلَّ",
+          "transliteration": "laʿalla",
+          "id": "barangkali",
+          "en": "Perhaps"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱلسَّاعَةَ",
+          "transliteration": "l-sāʿata",
+          "id": "kiamat",
+          "en": "the Hour"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "قَرِيبٌۭ",
+          "transliteration": "qarībun",
+          "id": "dekat",
+          "en": "(is) near"
+        },
+        {
+          "position": 12,
+          "char_type": "end",
+          "ar": "١٧",
+          "transliteration": null,
+          "id": "(17)",
+          "en": "(17)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:18",
+      "surah": 42,
+      "ayah": 18,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَسْتَعْجِلُ",
+          "transliteration": "yastaʿjilu",
+          "id": "minta disegerakan",
+          "en": "Seek to hasten"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِهَا",
+          "transliteration": "bihā",
+          "id": "dengannya(kiamat)",
+          "en": "[of] it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "(do) not"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يُؤْمِنُونَ",
+          "transliteration": "yu'minūna",
+          "id": "mereka beriman",
+          "en": "believe"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "بِهَا ۖ",
+          "transliteration": "bihā",
+          "id": "dengannya",
+          "en": "in it"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "and those who"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "mereka beriman",
+          "en": "believe"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "مُشْفِقُونَ",
+          "transliteration": "mush'fiqūna",
+          "id": "merasa takut",
+          "en": "(are) fearful"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "مِنْهَا",
+          "transliteration": "min'hā",
+          "id": "daripadanya",
+          "en": "of it"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَيَعْلَمُونَ",
+          "transliteration": "wayaʿlamūna",
+          "id": "dan mereka mengetahui",
+          "en": "and know"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "أَنَّهَا",
+          "transliteration": "annahā",
+          "id": "bahwasanya ia(kiamat)",
+          "en": "that it"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ٱلْحَقُّ ۗ",
+          "transliteration": "l-ḥaqu",
+          "id": "benar",
+          "en": "(is) the truth"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "أَلَآ",
+          "transliteration": "alā",
+          "id": "ingatlah",
+          "en": "Unquestionably"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "indeed"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "يُمَارُونَ",
+          "transliteration": "yumārūna",
+          "id": "mereka membantah",
+          "en": "dispute"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "concerning"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "ٱلسَّاعَةِ",
+          "transliteration": "l-sāʿati",
+          "id": "hari kiamat",
+          "en": "the Hour"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "لَفِى",
+          "transliteration": "lafī",
+          "id": "benar-benar dalam",
+          "en": "(are) certainly in"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "ضَلَـٰلٍۭ",
+          "transliteration": "ḍalālin",
+          "id": "kesesatan",
+          "en": "error"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "بَعِيدٍ",
+          "transliteration": "baʿīdin",
+          "id": "jauh",
+          "en": "far"
+        },
+        {
+          "position": 23,
+          "char_type": "end",
+          "ar": "١٨",
+          "transliteration": null,
+          "id": "(18)",
+          "en": "(18)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:19",
+      "surah": 42,
+      "ayah": 19,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "al-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَطِيفٌۢ",
+          "transliteration": "laṭīfun",
+          "id": "Maha Lembut",
+          "en": "(is) Subtle"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِعِبَادِهِۦ",
+          "transliteration": "biʿibādihi",
+          "id": "terhadap hamba-hamba-Nya",
+          "en": "with His slaves"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَرْزُقُ",
+          "transliteration": "yarzuqu",
+          "id": "Dia memberi rezeki",
+          "en": "He gives provision"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa",
+          "en": "(to) whom"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَشَآءُ ۖ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "And He"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱلْقَوِىُّ",
+          "transliteration": "l-qawiyu",
+          "id": "Maha Kuat",
+          "en": "(is) the All-Strong"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱلْعَزِيزُ",
+          "transliteration": "l-ʿazīzu",
+          "id": "Maha Perkasa",
+          "en": "the All-Mighty"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "١٩",
+          "transliteration": null,
+          "id": "(19)",
+          "en": "(19)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:20",
+      "surah": 42,
+      "ayah": 20,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "barang siapa",
+          "en": "Whoever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَانَ",
+          "transliteration": "kāna",
+          "id": "adalah",
+          "en": "is"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُرِيدُ",
+          "transliteration": "yurīdu",
+          "id": "menghendaki",
+          "en": "desiring"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "حَرْثَ",
+          "transliteration": "ḥartha",
+          "id": "keuntungan",
+          "en": "(the) harvest"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْـَٔاخِرَةِ",
+          "transliteration": "l-ākhirati",
+          "id": "akhirat",
+          "en": "(of) the Hereafter "
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "نَزِدْ",
+          "transliteration": "nazid",
+          "id": "Kami tambahkan",
+          "en": "We increase"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "for him"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "in"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "حَرْثِهِۦ ۖ",
+          "transliteration": "ḥarthihi",
+          "id": "keuntungan itu",
+          "en": "his harvest"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "وَمَن",
+          "transliteration": "waman",
+          "id": "dan barang siapa",
+          "en": "And whoever"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "كَانَ",
+          "transliteration": "kāna",
+          "id": "adalah",
+          "en": "is"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "يُرِيدُ",
+          "transliteration": "yurīdu",
+          "id": "menghendaki",
+          "en": "desiring"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "حَرْثَ",
+          "transliteration": "ḥartha",
+          "id": "keuntungan",
+          "en": "(the) harvest"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "ٱلدُّنْيَا",
+          "transliteration": "l-dun'yā",
+          "id": "dunia",
+          "en": "(of) the world"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "نُؤْتِهِۦ",
+          "transliteration": "nu'tihi",
+          "id": "Kami berikan kepadanya",
+          "en": "We give him"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "مِنْهَا",
+          "transliteration": "min'hā",
+          "id": "daripadanya(keuntungan itu)",
+          "en": "of it"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "tidak ada",
+          "en": "but not"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "for him"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "in"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "ٱلْـَٔاخِرَةِ",
+          "transliteration": "l-ākhirati",
+          "id": "akhirat",
+          "en": "the Hereafter"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "نَّصِيبٍ",
+          "transliteration": "naṣībin",
+          "id": "bahagian",
+          "en": "share"
+        },
+        {
+          "position": 23,
+          "char_type": "end",
+          "ar": "٢٠",
+          "transliteration": null,
+          "id": "(20)",
+          "en": "(20)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:21",
+      "surah": 42,
+      "ayah": 21,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَمْ",
+          "transliteration": "am",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَهُمْ",
+          "transliteration": "lahum",
+          "id": "mereka mempunyai",
+          "en": "for them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "شُرَكَـٰٓؤُا۟",
+          "transliteration": "shurakāu",
+          "id": "sekutu-sekutu",
+          "en": "(are) partners"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "شَرَعُوا۟",
+          "transliteration": "sharaʿū",
+          "id": "mereka mensyari'atkan",
+          "en": "who have ordained"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "لَهُم",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مِّنَ",
+          "transliteration": "mina",
+          "id": "daripada",
+          "en": "of"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ٱلدِّينِ",
+          "transliteration": "l-dīni",
+          "id": "agama",
+          "en": "the religion"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa-apa",
+          "en": "what"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "لَمْ",
+          "transliteration": "lam",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "يَأْذَنۢ",
+          "transliteration": "yadhan",
+          "id": "mengizinkan",
+          "en": "Allah has given permission of it"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "بِهِ",
+          "transliteration": "bihi",
+          "id": "dengannya",
+          "en": "Allah has given permission of it"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "ٱللَّهُ ۚ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah has given permission of it"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "وَلَوْلَا",
+          "transliteration": "walawlā",
+          "id": "dan jika tidak",
+          "en": "And if not"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "كَلِمَةُ",
+          "transliteration": "kalimatu",
+          "id": "kalimat/ketetapan",
+          "en": "(for) a word"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "ٱلْفَصْلِ",
+          "transliteration": "l-faṣli",
+          "id": "putusan",
+          "en": "decisive"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "لَقُضِىَ",
+          "transliteration": "laquḍiya",
+          "id": "niscaya diputuskan",
+          "en": "surely, it (would have) been judged"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "بَيْنَهُمْ ۗ",
+          "transliteration": "baynahum",
+          "id": "diantara mereka",
+          "en": "between them"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "وَإِنَّ",
+          "transliteration": "wa-inna",
+          "id": "dan sesungguhnya",
+          "en": "And indeed"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "ٱلظَّـٰلِمِينَ",
+          "transliteration": "l-ẓālimīna",
+          "id": "orang-orang yang zalim",
+          "en": "the wrongdoers"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "لَهُمْ",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "عَذَابٌ",
+          "transliteration": "ʿadhābun",
+          "id": "azab",
+          "en": "(is a) punishment"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "أَلِيمٌۭ",
+          "transliteration": "alīmun",
+          "id": "pedih",
+          "en": "painful"
+        },
+        {
+          "position": 23,
+          "char_type": "end",
+          "ar": "٢١",
+          "transliteration": null,
+          "id": "(21)",
+          "en": "(21)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:22",
+      "surah": 42,
+      "ayah": 22,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "تَرَى",
+          "transliteration": "tarā",
+          "id": "kamu akan melihat",
+          "en": "You will see"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلظَّـٰلِمِينَ",
+          "transliteration": "l-ẓālimīna",
+          "id": "orang-orang yang zalim",
+          "en": "the wrongdoers"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مُشْفِقِينَ",
+          "transliteration": "mush'fiqīna",
+          "id": "mereka ketakutan",
+          "en": "fearful"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِمَّا",
+          "transliteration": "mimmā",
+          "id": "karena apa(kejahatan)",
+          "en": "of what"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "كَسَبُوا۟",
+          "transliteration": "kasabū",
+          "id": "mereka kerjakan",
+          "en": "they earned"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan ia/balasannya",
+          "en": "and it"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَاقِعٌۢ",
+          "transliteration": "wāqiʿun",
+          "id": "menimpa",
+          "en": "(will) befall"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "بِهِمْ ۗ",
+          "transliteration": "bihim",
+          "id": "pada mereka",
+          "en": "[on] them"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "And those who"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believe"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَعَمِلُوا۟",
+          "transliteration": "waʿamilū",
+          "id": "dan beramal",
+          "en": "and do"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "ٱلصَّـٰلِحَـٰتِ",
+          "transliteration": "l-ṣāliḥāti",
+          "id": "kebaikan",
+          "en": "righteous deeds"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "(will be) in"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "رَوْضَاتِ",
+          "transliteration": "rawḍāti",
+          "id": "taman-taman",
+          "en": "flowering meadows"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "ٱلْجَنَّاتِ ۖ",
+          "transliteration": "l-janāti",
+          "id": "surga",
+          "en": "(of) the Gardens"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "لَهُم",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "مَّا",
+          "transliteration": "mā",
+          "id": "apa yang",
+          "en": "(is) whatever"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "يَشَآءُونَ",
+          "transliteration": "yashāūna",
+          "id": "mereka kehendaki",
+          "en": "they wish"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "عِندَ",
+          "transliteration": "ʿinda",
+          "id": "di sisi",
+          "en": "with"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "رَبِّهِمْ ۚ",
+          "transliteration": "rabbihim",
+          "id": "Tuhan mereka",
+          "en": "their Lord"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "ذَٰلِكَ",
+          "transliteration": "dhālika",
+          "id": "demikian itu",
+          "en": "That "
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "هُوَ",
+          "transliteration": "huwa",
+          "id": "ia",
+          "en": "it"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "ٱلْفَضْلُ",
+          "transliteration": "l-faḍlu",
+          "id": "karunia",
+          "en": "(is) the Bounty"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "ٱلْكَبِيرُ",
+          "transliteration": "l-kabīru",
+          "id": "besar",
+          "en": "the Great"
+        },
+        {
+          "position": 25,
+          "char_type": "end",
+          "ar": "٢٢",
+          "transliteration": null,
+          "id": "(22)",
+          "en": "(22)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:23",
+      "surah": 42,
+      "ayah": 23,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ذَٰلِكَ",
+          "transliteration": "dhālika",
+          "id": "demikian itu",
+          "en": "That"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "(is of) which"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُبَشِّرُ",
+          "transliteration": "yubashiru",
+          "id": "menggembirakan",
+          "en": "Allah gives glad tidings"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah gives glad tidings"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "عِبَادَهُ",
+          "transliteration": "ʿibādahu",
+          "id": "hamba-hamba-Nya",
+          "en": "(to) His slaves "
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believe"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَعَمِلُوا۟",
+          "transliteration": "waʿamilū",
+          "id": "dan mereka beramal",
+          "en": "and do"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱلصَّـٰلِحَـٰتِ ۗ",
+          "transliteration": "l-ṣāliḥāti",
+          "id": "kebaikan",
+          "en": "righteous deeds"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "قُل",
+          "transliteration": "qul",
+          "id": "katakanlah",
+          "en": "Say"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "لَّآ",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "أَسْـَٔلُكُمْ",
+          "transliteration": "asalukum",
+          "id": "aku minta kepadamu",
+          "en": "I ask you"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "عَلَيْهِ",
+          "transliteration": "ʿalayhi",
+          "id": "atasnya",
+          "en": "for it"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "أَجْرًا",
+          "transliteration": "ajran",
+          "id": "upah",
+          "en": "any payment"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "except"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "ٱلْمَوَدَّةَ",
+          "transliteration": "l-mawadata",
+          "id": "kasih sayang",
+          "en": "the love"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "among"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "ٱلْقُرْبَىٰ ۗ",
+          "transliteration": "l-qur'bā",
+          "id": "kekeluargaan",
+          "en": "the relatives"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "وَمَن",
+          "transliteration": "waman",
+          "id": "dan barang siapa",
+          "en": "And whoever"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "يَقْتَرِفْ",
+          "transliteration": "yaqtarif",
+          "id": "mengerjakan",
+          "en": "earns"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "حَسَنَةًۭ",
+          "transliteration": "ḥasanatan",
+          "id": "kebaikan",
+          "en": "any good"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "نَّزِدْ",
+          "transliteration": "nazid",
+          "id": "Kami tambahkan",
+          "en": "We increase"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "for him"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "فِيهَا",
+          "transliteration": "fīhā",
+          "id": "padanya",
+          "en": "therein"
+        },
+        {
+          "position": 25,
+          "char_type": "word",
+          "ar": "حُسْنًا ۚ",
+          "transliteration": "ḥus'nan",
+          "id": "kebaikan",
+          "en": "good"
+        },
+        {
+          "position": 26,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 27,
+          "char_type": "word",
+          "ar": "ٱللَّهَ",
+          "transliteration": "l-laha",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 28,
+          "char_type": "word",
+          "ar": "غَفُورٌۭ",
+          "transliteration": "ghafūrun",
+          "id": "Maha Pengampun",
+          "en": "(is) Oft-Forgiving"
+        },
+        {
+          "position": 29,
+          "char_type": "word",
+          "ar": "شَكُورٌ",
+          "transliteration": "shakūrun",
+          "id": "Maha mensyukuri",
+          "en": "All-Appreciative"
+        },
+        {
+          "position": 30,
+          "char_type": "end",
+          "ar": "٢٣",
+          "transliteration": null,
+          "id": "(23)",
+          "en": "(23)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:24",
+      "surah": 42,
+      "ayah": 24,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَمْ",
+          "transliteration": "am",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَقُولُونَ",
+          "transliteration": "yaqūlūna",
+          "id": "mereka mengatakan",
+          "en": "(do) they say"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱفْتَرَىٰ",
+          "transliteration": "if'tarā",
+          "id": "dia mengada-adakan",
+          "en": "He has invented"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَلَى",
+          "transliteration": "ʿalā",
+          "id": "terhadap",
+          "en": "about"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كَذِبًۭا ۖ",
+          "transliteration": "kadhiban",
+          "id": "dusta",
+          "en": "a lie"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "فَإِن",
+          "transliteration": "fa-in",
+          "id": "maka jika",
+          "en": "But if"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "يَشَإِ",
+          "transliteration": "yasha-i",
+          "id": "menghendaki",
+          "en": "Allah willed"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah willed"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "يَخْتِمْ",
+          "transliteration": "yakhtim",
+          "id": "Dia menutup",
+          "en": "He would seal"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "[over]"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "قَلْبِكَ ۗ",
+          "transliteration": "qalbika",
+          "id": "hatimu",
+          "en": "your heart"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "وَيَمْحُ",
+          "transliteration": "wayamḥu",
+          "id": "dan menghapuskan",
+          "en": "And Allah eliminates"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "And Allah eliminates"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "ٱلْبَـٰطِلَ",
+          "transliteration": "l-bāṭila",
+          "id": "bathil",
+          "en": "the falsehood"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "وَيُحِقُّ",
+          "transliteration": "wayuḥiqqu",
+          "id": "dan Dia membenarkan",
+          "en": "and establishes"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "ٱلْحَقَّ",
+          "transliteration": "l-ḥaqa",
+          "id": "benar",
+          "en": "the truth"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "بِكَلِمَـٰتِهِۦٓ ۚ",
+          "transliteration": "bikalimātihi",
+          "id": "dengan kalimat-kalimat-Nya",
+          "en": "by His Words"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "عَلِيمٌۢ",
+          "transliteration": "ʿalīmun",
+          "id": "Maha Mengetahui",
+          "en": "(is) All-Knowing"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "بِذَاتِ",
+          "transliteration": "bidhāti",
+          "id": "dengan yang ada",
+          "en": "of what"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "ٱلصُّدُورِ",
+          "transliteration": "l-ṣudūri",
+          "id": "dada",
+          "en": "(is in) the breasts"
+        },
+        {
+          "position": 23,
+          "char_type": "end",
+          "ar": "٢٤",
+          "transliteration": null,
+          "id": "(24)",
+          "en": "(24)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:25",
+      "surah": 42,
+      "ayah": 25,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "And He"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "(is) the One Who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَقْبَلُ",
+          "transliteration": "yaqbalu",
+          "id": "menerima",
+          "en": "accepts"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلتَّوْبَةَ",
+          "transliteration": "l-tawbata",
+          "id": "taubat",
+          "en": "the repentance"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "عَنْ",
+          "transliteration": "ʿan",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "عِبَادِهِۦ",
+          "transliteration": "ʿibādihi",
+          "id": "hamba-hamba-Nya",
+          "en": "His slaves"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَيَعْفُوا۟",
+          "transliteration": "wayaʿfū",
+          "id": "dan Dia memaafkan",
+          "en": "and pardons"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "عَنِ",
+          "transliteration": "ʿani",
+          "id": "dari",
+          "en": "[of]"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱلسَّيِّـَٔاتِ",
+          "transliteration": "l-sayiāti",
+          "id": "kesalahan-kesalahan",
+          "en": "the evil"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "وَيَعْلَمُ",
+          "transliteration": "wayaʿlamu",
+          "id": "dan Dia mengetahui",
+          "en": "and He knows"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa yang",
+          "en": "what"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "تَفْعَلُونَ",
+          "transliteration": "tafʿalūna",
+          "id": "kamu kerjakan",
+          "en": "you do"
+        },
+        {
+          "position": 13,
+          "char_type": "end",
+          "ar": "٢٥",
+          "transliteration": null,
+          "id": "(25)",
+          "en": "(25)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:26",
+      "surah": 42,
+      "ayah": 26,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَيَسْتَجِيبُ",
+          "transliteration": "wayastajību",
+          "id": "dan Dia memperkenankan",
+          "en": "And He answers"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believe"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَعَمِلُوا۟",
+          "transliteration": "waʿamilū",
+          "id": "dan beramal",
+          "en": "and do"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلصَّـٰلِحَـٰتِ",
+          "transliteration": "l-ṣāliḥāti",
+          "id": "kebaikan",
+          "en": "righteous deeds"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَيَزِيدُهُم",
+          "transliteration": "wayazīduhum",
+          "id": "dan Dia menambah mereka",
+          "en": "and increases (for) them"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "فَضْلِهِۦ ۚ",
+          "transliteration": "faḍlihi",
+          "id": "karunia-Nya",
+          "en": "His Bounty"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَٱلْكَـٰفِرُونَ",
+          "transliteration": "wal-kāfirūna",
+          "id": "dan orang-orang kafir",
+          "en": "And the disbelievers "
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "لَهُمْ",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "عَذَابٌۭ",
+          "transliteration": "ʿadhābun",
+          "id": "azab",
+          "en": "(will be) a punishment"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "شَدِيدٌۭ",
+          "transliteration": "shadīdun",
+          "id": "sangat keras",
+          "en": "severe"
+        },
+        {
+          "position": 13,
+          "char_type": "end",
+          "ar": "٢٦",
+          "transliteration": null,
+          "id": "(26)",
+          "en": "(26)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:27",
+      "surah": 42,
+      "ayah": 27,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "۞ وَلَوْ",
+          "transliteration": "walaw",
+          "id": "dan jika",
+          "en": "And if"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بَسَطَ",
+          "transliteration": "basaṭa",
+          "id": "melapangkan",
+          "en": "Allah extends"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah extends"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلرِّزْقَ",
+          "transliteration": "l-riz'qa",
+          "id": "rezeki",
+          "en": "the provision"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "لِعِبَادِهِۦ",
+          "transliteration": "liʿibādihi",
+          "id": "bagi hamba-hamba-Nya",
+          "en": "for His slaves"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "لَبَغَوْا۟",
+          "transliteration": "labaghaw",
+          "id": "tentu mereka akan melampaui batas",
+          "en": "surely they would rebel"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di muka",
+          "en": "in"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضِ",
+          "transliteration": "l-arḍi",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَلَـٰكِن",
+          "transliteration": "walākin",
+          "id": "tetapi",
+          "en": "but"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "يُنَزِّلُ",
+          "transliteration": "yunazzilu",
+          "id": "Dia menurunkan",
+          "en": "He sends down"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "بِقَدَرٍۢ",
+          "transliteration": "biqadarin",
+          "id": "dengan ketentuan/ukuran",
+          "en": "in (due) measure"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "مَّا",
+          "transliteration": "mā",
+          "id": "apa yang",
+          "en": "what"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "يَشَآءُ ۚ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "بِعِبَادِهِۦ",
+          "transliteration": "biʿibādihi",
+          "id": "terhadap hamba-hamba-Nya",
+          "en": "of His slaves"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "خَبِيرٌۢ",
+          "transliteration": "khabīrun",
+          "id": "Maha Mengetahui",
+          "en": "(is) All-Aware"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "بَصِيرٌۭ",
+          "transliteration": "baṣīrun",
+          "id": "Maha Melihat",
+          "en": "All-Seer"
+        },
+        {
+          "position": 18,
+          "char_type": "end",
+          "ar": "٢٧",
+          "transliteration": null,
+          "id": "(27)",
+          "en": "(27)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:28",
+      "surah": 42,
+      "ayah": 28,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "And He"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "(is) the One Who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُنَزِّلُ",
+          "transliteration": "yunazzilu",
+          "id": "menurunkan",
+          "en": "sends down"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْغَيْثَ",
+          "transliteration": "l-ghaytha",
+          "id": "hujan",
+          "en": "the rain"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مِنۢ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "after"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "بَعْدِ",
+          "transliteration": "baʿdi",
+          "id": "sesudah",
+          "en": "after"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "[what]"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "قَنَطُوا۟",
+          "transliteration": "qanaṭū",
+          "id": "mereka berputus asa",
+          "en": "they have despaired"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَيَنشُرُ",
+          "transliteration": "wayanshuru",
+          "id": "dan Dia menyebarkan",
+          "en": "and spreads"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "رَحْمَتَهُۥ ۚ",
+          "transliteration": "raḥmatahu",
+          "id": "rahmat-Nya",
+          "en": "His mercy"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "And He"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "ٱلْوَلِىُّ",
+          "transliteration": "l-waliyu",
+          "id": "Maha Pelindung",
+          "en": "(is) the Protector"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ٱلْحَمِيدُ",
+          "transliteration": "l-ḥamīdu",
+          "id": "Maha Terpuji",
+          "en": "the Praiseworthy"
+        },
+        {
+          "position": 14,
+          "char_type": "end",
+          "ar": "٢٨",
+          "transliteration": null,
+          "id": "(28)",
+          "en": "(28)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:29",
+      "surah": 42,
+      "ayah": 29,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمِنْ",
+          "transliteration": "wamin",
+          "id": "dan diantara",
+          "en": "And among"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَايَـٰتِهِۦ",
+          "transliteration": "āyātihi",
+          "id": "tanda-tanda-Nya",
+          "en": "His Signs"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "خَلْقُ",
+          "transliteration": "khalqu",
+          "id": "ciptaan",
+          "en": "(is the) creation"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "(of) the heavens"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "and the earth"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa yang",
+          "en": "and whatever"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "بَثَّ",
+          "transliteration": "batha",
+          "id": "bertebaran",
+          "en": "He has dispersed"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "فِيهِمَا",
+          "transliteration": "fīhimā",
+          "id": "pada keduanya",
+          "en": "in both of them"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "دَآبَّةٍۢ ۚ",
+          "transliteration": "dābbatin",
+          "id": "makhluk melata",
+          "en": "(the) creatures"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَهُوَ",
+          "transliteration": "wahuwa",
+          "id": "dan Dia",
+          "en": "And He"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "(is) over"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "جَمْعِهِمْ",
+          "transliteration": "jamʿihim",
+          "id": "mengumpulkan mereka",
+          "en": "their gathering"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "يَشَآءُ",
+          "transliteration": "yashāu",
+          "id": "Dia menghendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "قَدِيرٌۭ",
+          "transliteration": "qadīrun",
+          "id": "Maha Kuasa",
+          "en": "All-Powerful"
+        },
+        {
+          "position": 17,
+          "char_type": "end",
+          "ar": "٢٩",
+          "transliteration": null,
+          "id": "(29)",
+          "en": "(29)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:30",
+      "surah": 42,
+      "ayah": 30,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan apa yang",
+          "en": "And whatever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَصَـٰبَكُم",
+          "transliteration": "aṣābakum",
+          "id": "menimpa kamu",
+          "en": "befalls you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari suatu",
+          "en": "of"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مُّصِيبَةٍۢ",
+          "transliteration": "muṣībatin",
+          "id": "musibah",
+          "en": "(the) misfortune"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "فَبِمَا",
+          "transliteration": "fabimā",
+          "id": "maka disebabkan",
+          "en": "(is because) of what"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كَسَبَتْ",
+          "transliteration": "kasabat",
+          "id": "perbuatan",
+          "en": "have earned"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "أَيْدِيكُمْ",
+          "transliteration": "aydīkum",
+          "id": "tangan-tanganmu",
+          "en": "your hands"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَيَعْفُوا۟",
+          "transliteration": "wayaʿfū",
+          "id": "dan Dia memaafkan",
+          "en": "But He pardons"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "عَن",
+          "transliteration": "ʿan",
+          "id": "dari",
+          "en": "[from]"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "كَثِيرٍۢ",
+          "transliteration": "kathīrin",
+          "id": "kebanyakan",
+          "en": "much"
+        },
+        {
+          "position": 11,
+          "char_type": "end",
+          "ar": "٣٠",
+          "transliteration": null,
+          "id": "(30)",
+          "en": "(30)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:31",
+      "surah": 42,
+      "ayah": 31,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan tidaklah",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَنتُم",
+          "transliteration": "antum",
+          "id": "kamu",
+          "en": "you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِمُعْجِزِينَ",
+          "transliteration": "bimuʿ'jizīna",
+          "id": "dengan melepaskan",
+          "en": "(can) escape"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "in"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضِ ۖ",
+          "transliteration": "l-arḍi",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak ada",
+          "en": "and not"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "لَكُم",
+          "transliteration": "lakum",
+          "id": "bagi kalian",
+          "en": "for you"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "besides"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "دُونِ",
+          "transliteration": "dūni",
+          "id": "selain",
+          "en": "besides"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "وَلِىٍّۢ",
+          "transliteration": "waliyyin",
+          "id": "seorang pelindung",
+          "en": "protector"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "نَصِيرٍۢ",
+          "transliteration": "naṣīrin",
+          "id": "seorang penolong",
+          "en": "any helper"
+        },
+        {
+          "position": 15,
+          "char_type": "end",
+          "ar": "٣١",
+          "transliteration": null,
+          "id": "(31)",
+          "en": "(31)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:32",
+      "surah": 42,
+      "ayah": 32,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمِنْ",
+          "transliteration": "wamin",
+          "id": "dan dari",
+          "en": "And among"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَايَـٰتِهِ",
+          "transliteration": "āyātihi",
+          "id": "tanda-tanda-Nya",
+          "en": "His Signs"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْجَوَارِ",
+          "transliteration": "l-jawāri",
+          "id": "kapal-kapal",
+          "en": "(are) the ships"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "in"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْبَحْرِ",
+          "transliteration": "l-baḥri",
+          "id": "laut",
+          "en": "the sea"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كَٱلْأَعْلَـٰمِ",
+          "transliteration": "kal-aʿlāmi",
+          "id": "seperti gunung-gunung",
+          "en": "like [the] mountains"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٣٢",
+          "transliteration": null,
+          "id": "(32)",
+          "en": "(32)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:33",
+      "surah": 42,
+      "ayah": 33,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِن",
+          "transliteration": "in",
+          "id": "jika",
+          "en": "If"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَشَأْ",
+          "transliteration": "yasha",
+          "id": "Dia menghendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُسْكِنِ",
+          "transliteration": "yus'kini",
+          "id": "Dia menenangkan",
+          "en": "He can cause the wind to become still"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلرِّيحَ",
+          "transliteration": "l-rīḥa",
+          "id": "angin",
+          "en": "He can cause the wind to become still"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "فَيَظْلَلْنَ",
+          "transliteration": "fayaẓlalna",
+          "id": "maka jadilah ia kapal-kapal)",
+          "en": "then they would remain"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "رَوَاكِدَ",
+          "transliteration": "rawākida",
+          "id": "terhenti",
+          "en": "motionless"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "on"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ظَهْرِهِۦٓ ۚ",
+          "transliteration": "ẓahrihi",
+          "id": "permukaan",
+          "en": "its back"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada yang",
+          "en": "in"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "ذَٰلِكَ",
+          "transliteration": "dhālika",
+          "id": "demikian itu",
+          "en": "that"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "لَـَٔايَـٰتٍۢ",
+          "transliteration": "laāyātin",
+          "id": "benar-benar tanda-tanda",
+          "en": "surely (are) Signs"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "لِّكُلِّ",
+          "transliteration": "likulli",
+          "id": "bagi setiap",
+          "en": "for everyone"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "صَبَّارٍۢ",
+          "transliteration": "ṣabbārin",
+          "id": "orang yang bersabar",
+          "en": "patient"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "شَكُورٍ",
+          "transliteration": "shakūrin",
+          "id": "orang yang bersyukur",
+          "en": "(and) grateful"
+        },
+        {
+          "position": 16,
+          "char_type": "end",
+          "ar": "٣٣",
+          "transliteration": null,
+          "id": "(33)",
+          "en": "(33)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:34",
+      "surah": 42,
+      "ayah": 34,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَوْ",
+          "transliteration": "aw",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُوبِقْهُنَّ",
+          "transliteration": "yūbiq'hunna",
+          "id": "Dia membinasakannya",
+          "en": "He could destroy them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِمَا",
+          "transliteration": "bimā",
+          "id": "dengan sebab",
+          "en": "for what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "كَسَبُوا۟",
+          "transliteration": "kasabū",
+          "id": "perbuatan mereka",
+          "en": "they have earned"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَيَعْفُ",
+          "transliteration": "wayaʿfu",
+          "id": "dan Dia memberi maaf",
+          "en": "but He pardons"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "عَن",
+          "transliteration": "ʿan",
+          "id": "dari",
+          "en": "[from]"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "كَثِيرٍۢ",
+          "transliteration": "kathīrin",
+          "id": "kebanyakan",
+          "en": "much"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "٣٤",
+          "transliteration": null,
+          "id": "(34)",
+          "en": "(34)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:35",
+      "surah": 42,
+      "ayah": 35,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَيَعْلَمَ",
+          "transliteration": "wayaʿlama",
+          "id": "dan mengetahui",
+          "en": "And may know"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُجَـٰدِلُونَ",
+          "transliteration": "yujādilūna",
+          "id": "mereka membantah",
+          "en": "dispute"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِىٓ",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "concerning"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ءَايَـٰتِنَا",
+          "transliteration": "āyātinā",
+          "id": "ayat-ayat Kami",
+          "en": "Our Signs"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "tidak ada",
+          "en": "(that) not"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "لَهُم",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "مَّحِيصٍۢ",
+          "transliteration": "maḥīṣin",
+          "id": "tempat lari",
+          "en": "place of refuge"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٣٥",
+          "transliteration": null,
+          "id": "(35)",
+          "en": "(35)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:36",
+      "surah": 42,
+      "ayah": 36,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَمَآ",
+          "transliteration": "famā",
+          "id": "maka apa yang",
+          "en": "So whatever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أُوتِيتُم",
+          "transliteration": "ūtītum",
+          "id": "diberikan kepadamu",
+          "en": "you are given"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "شَىْءٍۢ",
+          "transliteration": "shayin",
+          "id": "sesuatu",
+          "en": "a thing"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "فَمَتَـٰعُ",
+          "transliteration": "famatāʿu",
+          "id": "maka kesenangan",
+          "en": "(is) but a passing enjoyment"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلْحَيَوٰةِ",
+          "transliteration": "l-ḥayati",
+          "id": "kehidupan",
+          "en": "(for) the life"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ٱلدُّنْيَا ۖ",
+          "transliteration": "l-dun'yā",
+          "id": "dunia",
+          "en": "(of) the world"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa yang",
+          "en": "But what"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "عِندَ",
+          "transliteration": "ʿinda",
+          "id": "di sisi",
+          "en": "(is) with"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "خَيْرٌۭ",
+          "transliteration": "khayrun",
+          "id": "lebih baik",
+          "en": "(is) better"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "وَأَبْقَىٰ",
+          "transliteration": "wa-abqā",
+          "id": "dan lebih kekal",
+          "en": "and more lasting"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "لِلَّذِينَ",
+          "transliteration": "lilladhīna",
+          "id": "bagi orang-orang yang",
+          "en": "for those who"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believe"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "وَعَلَىٰ",
+          "transliteration": "waʿalā",
+          "id": "dan kepada",
+          "en": "and upon"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "رَبِّهِمْ",
+          "transliteration": "rabbihim",
+          "id": "Tuhan mereka",
+          "en": "their Lord"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "يَتَوَكَّلُونَ",
+          "transliteration": "yatawakkalūna",
+          "id": "mereka bertawakkal",
+          "en": "put (their) trust"
+        },
+        {
+          "position": 18,
+          "char_type": "end",
+          "ar": "٣٦",
+          "transliteration": null,
+          "id": "(36)",
+          "en": "(36)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:37",
+      "surah": 42,
+      "ayah": 37,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "And those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَجْتَنِبُونَ",
+          "transliteration": "yajtanibūna",
+          "id": "mereka menjauhi",
+          "en": "avoid"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كَبَـٰٓئِرَ",
+          "transliteration": "kabāira",
+          "id": "besar",
+          "en": "(the) greater"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْإِثْمِ",
+          "transliteration": "l-ith'mi",
+          "id": "dosa",
+          "en": "sins"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَٱلْفَوَٰحِشَ",
+          "transliteration": "wal-fawāḥisha",
+          "id": "dan perbuatan keji",
+          "en": "and the immoralities"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَإِذَا",
+          "transliteration": "wa-idhā",
+          "id": "dan apabila",
+          "en": "and when"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa-apa",
+          "en": "and when"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "غَضِبُوا۟",
+          "transliteration": "ghaḍibū",
+          "id": "marah",
+          "en": "they are angry"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "هُمْ",
+          "transliteration": "hum",
+          "id": "mereka",
+          "en": "they"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "يَغْفِرُونَ",
+          "transliteration": "yaghfirūna",
+          "id": "mereka mengampuni",
+          "en": "forgive"
+        },
+        {
+          "position": 11,
+          "char_type": "end",
+          "ar": "٣٧",
+          "transliteration": null,
+          "id": "(37)",
+          "en": "(37)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:38",
+      "surah": 42,
+      "ayah": 38,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "And those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱسْتَجَابُوا۟",
+          "transliteration": "is'tajābū",
+          "id": "mereka memperkenankan",
+          "en": "respond"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لِرَبِّهِمْ",
+          "transliteration": "lirabbihim",
+          "id": "kepada Tuhan mereka",
+          "en": "to their Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَأَقَامُوا۟",
+          "transliteration": "wa-aqāmū",
+          "id": "dan mereka mendirikan",
+          "en": "and establish"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلصَّلَوٰةَ",
+          "transliteration": "l-ṣalata",
+          "id": "sholat",
+          "en": "prayer"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَأَمْرُهُمْ",
+          "transliteration": "wa-amruhum",
+          "id": "dan urusan mereka",
+          "en": "and their affairs"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "شُورَىٰ",
+          "transliteration": "shūrā",
+          "id": "musyawarah",
+          "en": "(are conducted by) consultation"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "بَيْنَهُمْ",
+          "transliteration": "baynahum",
+          "id": "diantara mereka",
+          "en": "among them"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "وَمِمَّا",
+          "transliteration": "wamimmā",
+          "id": "dan sebagian apa",
+          "en": "and from what"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "رَزَقْنَـٰهُمْ",
+          "transliteration": "razaqnāhum",
+          "id": "Kami beri rezeki mereka",
+          "en": "We have provided them"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "يُنفِقُونَ",
+          "transliteration": "yunfiqūna",
+          "id": "mereka menafkahkan",
+          "en": "they spend"
+        },
+        {
+          "position": 12,
+          "char_type": "end",
+          "ar": "٣٨",
+          "transliteration": null,
+          "id": "(38)",
+          "en": "(38)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:39",
+      "surah": 42,
+      "ayah": 39,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "And those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَآ",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَصَابَهُمُ",
+          "transliteration": "aṣābahumu",
+          "id": "menimpa mereka",
+          "en": "strikes them"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْبَغْىُ",
+          "transliteration": "l-baghyu",
+          "id": "kezaliman",
+          "en": "tyranny"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "هُمْ",
+          "transliteration": "hum",
+          "id": "mereka",
+          "en": "they"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَنتَصِرُونَ",
+          "transliteration": "yantaṣirūna",
+          "id": "mereka membela diri",
+          "en": "defend themselves"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٣٩",
+          "transliteration": null,
+          "id": "(39)",
+          "en": "(39)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:40",
+      "surah": 42,
+      "ayah": 40,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَجَزَٰٓؤُا۟",
+          "transliteration": "wajazāu",
+          "id": "dan balasan",
+          "en": "(The) recompense"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "سَيِّئَةٍۢ",
+          "transliteration": "sayyi-atin",
+          "id": "kejahatan",
+          "en": "(of) an evil"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "سَيِّئَةٌۭ",
+          "transliteration": "sayyi-atun",
+          "id": "kejahatan",
+          "en": "(is) an evil"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِّثْلُهَا ۖ",
+          "transliteration": "mith'luhā",
+          "id": "serupa dengannya",
+          "en": "like it"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "فَمَنْ",
+          "transliteration": "faman",
+          "id": "maka barang siapa",
+          "en": "But whoever"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "عَفَا",
+          "transliteration": "ʿafā",
+          "id": "memaafkan",
+          "en": "pardons"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَأَصْلَحَ",
+          "transliteration": "wa-aṣlaḥa",
+          "id": "dan berbuat baik",
+          "en": "and makes reconciliation"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "فَأَجْرُهُۥ",
+          "transliteration": "fa-ajruhu",
+          "id": "maka pahalanya",
+          "en": "then his reward"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "عَلَى",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "(is) on"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱللَّهِ ۚ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "(does) not"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "يُحِبُّ",
+          "transliteration": "yuḥibbu",
+          "id": "menyukai",
+          "en": "like"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "ٱلظَّـٰلِمِينَ",
+          "transliteration": "l-ẓālimīna",
+          "id": "orang-orang yang zalim",
+          "en": "the wrongdoers"
+        },
+        {
+          "position": 15,
+          "char_type": "end",
+          "ar": "٤٠",
+          "transliteration": null,
+          "id": "(40)",
+          "en": "(40)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:41",
+      "surah": 42,
+      "ayah": 41,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَمَنِ",
+          "transliteration": "walamani",
+          "id": "dan sungguh orang-orang",
+          "en": "And surely whosoever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱنتَصَرَ",
+          "transliteration": "intaṣara",
+          "id": "menolong/membela diri",
+          "en": "defends himself"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بَعْدَ",
+          "transliteration": "baʿda",
+          "id": "sesudah",
+          "en": "after"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ظُلْمِهِۦ",
+          "transliteration": "ẓul'mihi",
+          "id": "teraniayanya",
+          "en": "he has been wronged"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "فَأُو۟لَـٰٓئِكَ",
+          "transliteration": "fa-ulāika",
+          "id": "maka mereka itu",
+          "en": "then those"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "tidak ada",
+          "en": "not"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "عَلَيْهِم",
+          "transliteration": "ʿalayhim",
+          "id": "atas mereka",
+          "en": "(is) against them"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "سَبِيلٍ",
+          "transliteration": "sabīlin",
+          "id": "jalan",
+          "en": "way"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٤١",
+          "transliteration": null,
+          "id": "(41)",
+          "en": "(41)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:42",
+      "surah": 42,
+      "ayah": 42,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّمَا",
+          "transliteration": "innamā",
+          "id": "sesungguhnya hanyalah",
+          "en": "Only"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلسَّبِيلُ",
+          "transliteration": "l-sabīlu",
+          "id": "jalan",
+          "en": "the way"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَلَى",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "against"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يَظْلِمُونَ",
+          "transliteration": "yaẓlimūna",
+          "id": "zalim",
+          "en": "oppress"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلنَّاسَ",
+          "transliteration": "l-nāsa",
+          "id": "manusia",
+          "en": "the people"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَيَبْغُونَ",
+          "transliteration": "wayabghūna",
+          "id": "dan mereka melampaui batas",
+          "en": "and rebel"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di muka",
+          "en": "in"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضِ",
+          "transliteration": "l-arḍi",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "بِغَيْرِ",
+          "transliteration": "bighayri",
+          "id": "dengan tanpa",
+          "en": "without"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "ٱلْحَقِّ ۚ",
+          "transliteration": "l-ḥaqi",
+          "id": "kebenaran",
+          "en": "right"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "أُو۟لَـٰٓئِكَ",
+          "transliteration": "ulāika",
+          "id": "mereka itu",
+          "en": "Those"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "لَهُمْ",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "عَذَابٌ",
+          "transliteration": "ʿadhābun",
+          "id": "azab",
+          "en": "(is) a punishment"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "أَلِيمٌۭ",
+          "transliteration": "alīmun",
+          "id": "pedih",
+          "en": "painful"
+        },
+        {
+          "position": 16,
+          "char_type": "end",
+          "ar": "٤٢",
+          "transliteration": null,
+          "id": "(42)",
+          "en": "(42)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:43",
+      "surah": 42,
+      "ayah": 43,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَمَن",
+          "transliteration": "walaman",
+          "id": "dan sungguh orang",
+          "en": "And whoever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "صَبَرَ",
+          "transliteration": "ṣabara",
+          "id": "dia sabar",
+          "en": "(is) patient"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَغَفَرَ",
+          "transliteration": "waghafara",
+          "id": "dan dia memaafkan",
+          "en": "and forgives"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "indeed"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ذَٰلِكَ",
+          "transliteration": "dhālika",
+          "id": "demikian itu",
+          "en": "that"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "لَمِنْ",
+          "transliteration": "lamin",
+          "id": "benar-benar termasuk",
+          "en": "(is) surely of"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "عَزْمِ",
+          "transliteration": "ʿazmi",
+          "id": "teguh hati",
+          "en": "matters of determination"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱلْأُمُورِ",
+          "transliteration": "l-umūri",
+          "id": "urusan",
+          "en": "matters of determination"
+        },
+        {
+          "position": 9,
+          "char_type": "end",
+          "ar": "٤٣",
+          "transliteration": null,
+          "id": "(43)",
+          "en": "(43)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:44",
+      "surah": 42,
+      "ayah": 44,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَن",
+          "transliteration": "waman",
+          "id": "dan barang siapa",
+          "en": "And whoever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُضْلِلِ",
+          "transliteration": "yuḍ'lili",
+          "id": "menyesatkan",
+          "en": "Allah lets go astray"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah lets go astray"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَمَا",
+          "transliteration": "famā",
+          "id": "maka tidak ada",
+          "en": "then not"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "for him"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَلِىٍّۢ",
+          "transliteration": "waliyyin",
+          "id": "seorang pelindung",
+          "en": "protector"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "مِّنۢ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "after Him"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "بَعْدِهِۦ ۗ",
+          "transliteration": "baʿdihi",
+          "id": "sesudah itu",
+          "en": "after Him"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "وَتَرَى",
+          "transliteration": "watarā",
+          "id": "dan kamu akan melihat",
+          "en": "And you will see"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "ٱلظَّـٰلِمِينَ",
+          "transliteration": "l-ẓālimīna",
+          "id": "orang-orang yang zalim",
+          "en": "the wrongdoers"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "لَمَّا",
+          "transliteration": "lammā",
+          "id": "ketika",
+          "en": "when"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "رَأَوُا۟",
+          "transliteration": "ra-awū",
+          "id": "mereka melihat",
+          "en": "they see"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "ٱلْعَذَابَ",
+          "transliteration": "l-ʿadhāba",
+          "id": "azab",
+          "en": "the punishment"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "يَقُولُونَ",
+          "transliteration": "yaqūlūna",
+          "id": "mereka berkata",
+          "en": "saying"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "هَلْ",
+          "transliteration": "hal",
+          "id": "apakah",
+          "en": "Is"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "إِلَىٰ",
+          "transliteration": "ilā",
+          "id": "untuk",
+          "en": "(there) for"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "مَرَدٍّۢ",
+          "transliteration": "maraddin",
+          "id": "kembali",
+          "en": "return"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "سَبِيلٍۢ",
+          "transliteration": "sabīlin",
+          "id": "jalan",
+          "en": "way"
+        },
+        {
+          "position": 21,
+          "char_type": "end",
+          "ar": "٤٤",
+          "transliteration": null,
+          "id": "(44)",
+          "en": "(44)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:45",
+      "surah": 42,
+      "ayah": 45,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَتَرَىٰهُمْ",
+          "transliteration": "watarāhum",
+          "id": "dan kamu akan melihat",
+          "en": "And you will see them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُعْرَضُونَ",
+          "transliteration": "yuʿ'raḍūna",
+          "id": "mereka dihadapkan",
+          "en": "being exposed"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَلَيْهَا",
+          "transliteration": "ʿalayhā",
+          "id": "atasnya(neraka)",
+          "en": "to it"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "خَـٰشِعِينَ",
+          "transliteration": "khāshiʿīna",
+          "id": "keadaan tunduk",
+          "en": "humbled"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مِنَ",
+          "transliteration": "mina",
+          "id": "dari pada",
+          "en": "by"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلذُّلِّ",
+          "transliteration": "l-dhuli",
+          "id": "rendah/hina",
+          "en": "disgrace"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "يَنظُرُونَ",
+          "transliteration": "yanẓurūna",
+          "id": "mereka melihat",
+          "en": "looking"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "with"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "طَرْفٍ",
+          "transliteration": "ṭarfin",
+          "id": "pandangan mata",
+          "en": "a glance"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "خَفِىٍّۢ ۗ",
+          "transliteration": "khafiyyin",
+          "id": "tersembunyi",
+          "en": "stealthy"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَقَالَ",
+          "transliteration": "waqāla",
+          "id": "dan berkata",
+          "en": "And will say"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ءَامَنُوٓا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believed"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "ٱلْخَـٰسِرِينَ",
+          "transliteration": "l-khāsirīna",
+          "id": "orang-orang yang merugi",
+          "en": "the losers"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "(are) those who"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "خَسِرُوٓا۟",
+          "transliteration": "khasirū",
+          "id": "mereka merugi",
+          "en": "lost"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "أَنفُسَهُمْ",
+          "transliteration": "anfusahum",
+          "id": "diri mereka",
+          "en": "themselves"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "وَأَهْلِيهِمْ",
+          "transliteration": "wa-ahlīhim",
+          "id": "dan keluarga mereka",
+          "en": "and their families"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "يَوْمَ",
+          "transliteration": "yawma",
+          "id": "pada hari",
+          "en": "(on the) Day"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "ٱلْقِيَـٰمَةِ ۗ",
+          "transliteration": "l-qiyāmati",
+          "id": "kiamat",
+          "en": "(of) the Resurrection"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "أَلَآ",
+          "transliteration": "alā",
+          "id": "ingatlah",
+          "en": "Unquestionably"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "ٱلظَّـٰلِمِينَ",
+          "transliteration": "l-ẓālimīna",
+          "id": "orang-orang yang zalim",
+          "en": "the wrongdoers"
+        },
+        {
+          "position": 25,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "(are) in"
+        },
+        {
+          "position": 26,
+          "char_type": "word",
+          "ar": "عَذَابٍۢ",
+          "transliteration": "ʿadhābin",
+          "id": "azab",
+          "en": "a punishment"
+        },
+        {
+          "position": 27,
+          "char_type": "word",
+          "ar": "مُّقِيمٍۢ",
+          "transliteration": "muqīmin",
+          "id": "kekal",
+          "en": "lasting"
+        },
+        {
+          "position": 28,
+          "char_type": "end",
+          "ar": "٤٥",
+          "transliteration": null,
+          "id": "(45)",
+          "en": "(45)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:46",
+      "surah": 42,
+      "ayah": 46,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَانَ",
+          "transliteration": "kāna",
+          "id": "adalah",
+          "en": "will be"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَهُم",
+          "transliteration": "lahum",
+          "id": "bagi mereka",
+          "en": "for them"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِّنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَوْلِيَآءَ",
+          "transliteration": "awliyāa",
+          "id": "pelindung-pelindung",
+          "en": "protector"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَنصُرُونَهُم",
+          "transliteration": "yanṣurūnahum",
+          "id": "menolong mereka",
+          "en": "(who) will help them"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "besides"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "دُونِ",
+          "transliteration": "dūni",
+          "id": "selain",
+          "en": "besides"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱللَّهِ ۗ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "وَمَن",
+          "transliteration": "waman",
+          "id": "dan barang siapa",
+          "en": "And whom"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "يُضْلِلِ",
+          "transliteration": "yuḍ'lili",
+          "id": "menyesatkan",
+          "en": "Allah lets go astray"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah lets go astray"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "فَمَا",
+          "transliteration": "famā",
+          "id": "maka tidak ada",
+          "en": "then not"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "for him"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "سَبِيلٍ",
+          "transliteration": "sabīlin",
+          "id": "jalan",
+          "en": "way"
+        },
+        {
+          "position": 17,
+          "char_type": "end",
+          "ar": "٤٦",
+          "transliteration": null,
+          "id": "(46)",
+          "en": "(46)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:47",
+      "surah": 42,
+      "ayah": 47,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱسْتَجِيبُوا۟",
+          "transliteration": "is'tajībū",
+          "id": "perkenankanlah",
+          "en": "Respond"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِرَبِّكُم",
+          "transliteration": "lirabbikum",
+          "id": "bagi Tuhanmu",
+          "en": "to your Lord"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "before"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "قَبْلِ",
+          "transliteration": "qabli",
+          "id": "sebelum",
+          "en": "before"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَن",
+          "transliteration": "an",
+          "id": "bahwa",
+          "en": "[that]"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَأْتِىَ",
+          "transliteration": "yatiya",
+          "id": "akan datang",
+          "en": "comes"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "يَوْمٌۭ",
+          "transliteration": "yawmun",
+          "id": "suatu hari",
+          "en": "a Day"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "لَّا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "(there is) no"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "مَرَدَّ",
+          "transliteration": "maradda",
+          "id": "di tolak",
+          "en": "averting"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "padanya",
+          "en": "for it"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "مِنَ",
+          "transliteration": "mina",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "ٱللَّهِ ۚ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "tidak ada",
+          "en": "Not"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "لَكُم",
+          "transliteration": "lakum",
+          "id": "bagi kalian",
+          "en": "(is) for you"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "مَّلْجَإٍۢ",
+          "transliteration": "malja-in",
+          "id": "tempat berlindung",
+          "en": "refuge"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "يَوْمَئِذٍۢ",
+          "transliteration": "yawma-idhin",
+          "id": "pada hari itu",
+          "en": "(on) that Day"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak ada",
+          "en": "and not"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "لَكُم",
+          "transliteration": "lakum",
+          "id": "bagi kalian",
+          "en": "for you"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "نَّكِيرٍۢ",
+          "transliteration": "nakīrin",
+          "id": "mengingkari",
+          "en": "denial"
+        },
+        {
+          "position": 22,
+          "char_type": "end",
+          "ar": "٤٧",
+          "transliteration": null,
+          "id": "(47)",
+          "en": "(47)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:48",
+      "surah": 42,
+      "ayah": 48,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَإِنْ",
+          "transliteration": "fa-in",
+          "id": "maka jika",
+          "en": "Then if"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَعْرَضُوا۟",
+          "transliteration": "aʿraḍū",
+          "id": "mereka berpaling",
+          "en": "they turn away"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَمَآ",
+          "transliteration": "famā",
+          "id": "maka tidak",
+          "en": "then not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "أَرْسَلْنَـٰكَ",
+          "transliteration": "arsalnāka",
+          "id": "Kami mengutus kamu",
+          "en": "We have sent you"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "id": "atas mereka",
+          "en": "over them"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "حَفِيظًا ۖ",
+          "transliteration": "ḥafīẓan",
+          "id": "penjaga",
+          "en": "(as) a guardian"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "إِنْ",
+          "transliteration": "in",
+          "id": "tidaklah",
+          "en": "Not"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "عَلَيْكَ",
+          "transliteration": "ʿalayka",
+          "id": "atasmu",
+          "en": "(is) on you"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "except"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱلْبَلَـٰغُ ۗ",
+          "transliteration": "l-balāghu",
+          "id": "penyampaian",
+          "en": "the conveyance"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَإِنَّآ",
+          "transliteration": "wa-innā",
+          "id": "dan sesungguhnya Kami",
+          "en": "And indeed"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "إِذَآ",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "أَذَقْنَا",
+          "transliteration": "adhaqnā",
+          "id": "Kami merasakan",
+          "en": "We cause to taste"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "[the] man"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "مِنَّا",
+          "transliteration": "minnā",
+          "id": "dari Kami",
+          "en": "from Us"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "رَحْمَةًۭ",
+          "transliteration": "raḥmatan",
+          "id": "rahmat",
+          "en": "Mercy"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "فَرِحَ",
+          "transliteration": "fariḥa",
+          "id": "dia gembira",
+          "en": "he rejoices"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "بِهَا ۖ",
+          "transliteration": "bihā",
+          "id": "karenanya",
+          "en": "in it"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "وَإِن",
+          "transliteration": "wa-in",
+          "id": "dan jika",
+          "en": "But if"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "تُصِبْهُمْ",
+          "transliteration": "tuṣib'hum",
+          "id": "menimpa mereka",
+          "en": "befalls them"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "سَيِّئَةٌۢ",
+          "transliteration": "sayyi-atun",
+          "id": "kesusahan",
+          "en": "evil"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "بِمَا",
+          "transliteration": "bimā",
+          "id": "dengan sebab",
+          "en": "for what"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "قَدَّمَتْ",
+          "transliteration": "qaddamat",
+          "id": "perbuatan",
+          "en": "have sent forth"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "أَيْدِيهِمْ",
+          "transliteration": "aydīhim",
+          "id": "tangan-tangan mereka",
+          "en": "their hands"
+        },
+        {
+          "position": 25,
+          "char_type": "word",
+          "ar": "فَإِنَّ",
+          "transliteration": "fa-inna",
+          "id": "maka sesungguhnya",
+          "en": "then indeed"
+        },
+        {
+          "position": 26,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "[the] man"
+        },
+        {
+          "position": 27,
+          "char_type": "word",
+          "ar": "كَفُورٌۭ",
+          "transliteration": "kafūrun",
+          "id": "sangat ingkar",
+          "en": "(is) ungrateful"
+        },
+        {
+          "position": 28,
+          "char_type": "end",
+          "ar": "٤٨",
+          "transliteration": null,
+          "id": "(48)",
+          "en": "(48)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:49",
+      "surah": 42,
+      "ayah": 49,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لِّلَّهِ",
+          "transliteration": "lillahi",
+          "id": "bagi Allah",
+          "en": "To Allah"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مُلْكُ",
+          "transliteration": "mul'ku",
+          "id": "kerajaan",
+          "en": "(belongs the) dominion"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "(of) the heavens"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ ۚ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "and the earth"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يَخْلُقُ",
+          "transliteration": "yakhluqu",
+          "id": "Dia menciptakan",
+          "en": "He creates"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa yang",
+          "en": "what"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "يَشَآءُ ۚ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "يَهَبُ",
+          "transliteration": "yahabu",
+          "id": "Dia memberi",
+          "en": "He grants"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "لِمَن",
+          "transliteration": "liman",
+          "id": "kepada siapa",
+          "en": "to whom"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "يَشَآءُ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "إِنَـٰثًۭا",
+          "transliteration": "ināthan",
+          "id": "anak perempuan",
+          "en": "females"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "وَيَهَبُ",
+          "transliteration": "wayahabu",
+          "id": "dan Dia memberi",
+          "en": "and He grants"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "لِمَن",
+          "transliteration": "liman",
+          "id": "kepada siapa",
+          "en": "to whom"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "يَشَآءُ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "ٱلذُّكُورَ",
+          "transliteration": "l-dhukūra",
+          "id": "anak laki-laki",
+          "en": "[the] males"
+        },
+        {
+          "position": 16,
+          "char_type": "end",
+          "ar": "٤٩",
+          "transliteration": null,
+          "id": "(49)",
+          "en": "(49)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:50",
+      "surah": 42,
+      "ayah": 50,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَوْ",
+          "transliteration": "aw",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُزَوِّجُهُمْ",
+          "transliteration": "yuzawwijuhum",
+          "id": "Dia menjodohkan mereka",
+          "en": "He grants them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ذُكْرَانًۭا",
+          "transliteration": "dhuk'rānan",
+          "id": "laki-laki",
+          "en": "males"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَإِنَـٰثًۭا ۖ",
+          "transliteration": "wa-ināthan",
+          "id": "dan perempuan",
+          "en": "and females"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَيَجْعَلُ",
+          "transliteration": "wayajʿalu",
+          "id": "dan Dia menjadikan",
+          "en": "and He makes"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa",
+          "en": "whom"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "يَشَآءُ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "عَقِيمًا ۚ",
+          "transliteration": "ʿaqīman",
+          "id": "mandul",
+          "en": "barren"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "عَلِيمٌۭ",
+          "transliteration": "ʿalīmun",
+          "id": "Maha Mengetahui",
+          "en": "(is) All-Knower"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "قَدِيرٌۭ",
+          "transliteration": "qadīrun",
+          "id": "Maha Kuasa",
+          "en": "All-Powerful"
+        },
+        {
+          "position": 12,
+          "char_type": "end",
+          "ar": "٥٠",
+          "transliteration": null,
+          "id": "(50)",
+          "en": "(50)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:51",
+      "surah": 42,
+      "ayah": 51,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "۞ وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَانَ",
+          "transliteration": "kāna",
+          "id": "ada",
+          "en": "is"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لِبَشَرٍ",
+          "transliteration": "libasharin",
+          "id": "bagi seorang manusia",
+          "en": "for any human"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "أَن",
+          "transliteration": "an",
+          "id": "bahwa",
+          "en": "that"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يُكَلِّمَهُ",
+          "transliteration": "yukallimahu",
+          "id": "berkata dengannya",
+          "en": "Allah should speak to him"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah should speak to him"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "except"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَحْيًا",
+          "transliteration": "waḥyan",
+          "id": "wahyu",
+          "en": "(by) revelation"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "أَوْ",
+          "transliteration": "aw",
+          "id": "atau",
+          "en": "or"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَرَآئِ",
+          "transliteration": "warāi",
+          "id": "belakang",
+          "en": "behind"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "حِجَابٍ",
+          "transliteration": "ḥijābin",
+          "id": "tabir",
+          "en": "a veil"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "أَوْ",
+          "transliteration": "aw",
+          "id": "atau",
+          "en": "or"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "يُرْسِلَ",
+          "transliteration": "yur'sila",
+          "id": "mengutus",
+          "en": "(by) sending"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "رَسُولًۭا",
+          "transliteration": "rasūlan",
+          "id": "utusan",
+          "en": "a messenger"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "فَيُوحِىَ",
+          "transliteration": "fayūḥiya",
+          "id": "lalu diwahyukan",
+          "en": "then he reveals"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "بِإِذْنِهِۦ",
+          "transliteration": "bi-idh'nihi",
+          "id": "dengan idzin-Nya",
+          "en": "by His permission"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa yang",
+          "en": "what"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "يَشَآءُ ۚ",
+          "transliteration": "yashāu",
+          "id": "Dia kehendaki",
+          "en": "He wills"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "عَلِىٌّ",
+          "transliteration": "ʿaliyyun",
+          "id": "Maha Tinggi",
+          "en": "(is) Most High"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "حَكِيمٌۭ",
+          "transliteration": "ḥakīmun",
+          "id": "Maha Bijaksana",
+          "en": "Most Wise"
+        },
+        {
+          "position": 23,
+          "char_type": "end",
+          "ar": "٥١",
+          "transliteration": null,
+          "id": "(51)",
+          "en": "(51)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:52",
+      "surah": 42,
+      "ayah": 52,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَكَذَٰلِكَ",
+          "transliteration": "wakadhālika",
+          "id": "dan demikianlah",
+          "en": "And thus"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَوْحَيْنَآ",
+          "transliteration": "awḥaynā",
+          "id": "Kami wahyukan",
+          "en": "We have revealed"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "إِلَيْكَ",
+          "transliteration": "ilayka",
+          "id": "kepadamu",
+          "en": "to you"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "رُوحًۭا",
+          "transliteration": "rūḥan",
+          "id": "roh/Al Qur'an",
+          "en": "an inspiration"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مِّنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "by"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "أَمْرِنَا ۚ",
+          "transliteration": "amrinā",
+          "id": "urusan Kami",
+          "en": "Our Command"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "tidaklah",
+          "en": "Not"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "كُنتَ",
+          "transliteration": "kunta",
+          "id": "kamu adalah",
+          "en": "(did) you"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "تَدْرِى",
+          "transliteration": "tadrī",
+          "id": "kamu mengetahui",
+          "en": "know"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apakah",
+          "en": "what"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "ٱلْكِتَـٰبُ",
+          "transliteration": "l-kitābu",
+          "id": "Al kitab",
+          "en": "the Book (is)"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ٱلْإِيمَـٰنُ",
+          "transliteration": "l-īmānu",
+          "id": "iman",
+          "en": "the faith"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "وَلَـٰكِن",
+          "transliteration": "walākin",
+          "id": "akan tetapi",
+          "en": "But"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "جَعَلْنَـٰهُ",
+          "transliteration": "jaʿalnāhu",
+          "id": "Kami jadikannya",
+          "en": "We have made it"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "نُورًۭا",
+          "transliteration": "nūran",
+          "id": "cahaya",
+          "en": "a light"
+        },
+        {
+          "position": 17,
+          "char_type": "word",
+          "ar": "نَّهْدِى",
+          "transliteration": "nahdī",
+          "id": "Kami beri petunjuk",
+          "en": "We guide"
+        },
+        {
+          "position": 18,
+          "char_type": "word",
+          "ar": "بِهِۦ",
+          "transliteration": "bihi",
+          "id": "dengannya",
+          "en": "with it"
+        },
+        {
+          "position": 19,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa",
+          "en": "whom"
+        },
+        {
+          "position": 20,
+          "char_type": "word",
+          "ar": "نَّشَآءُ",
+          "transliteration": "nashāu",
+          "id": "Kami kehendaki",
+          "en": "We will"
+        },
+        {
+          "position": 21,
+          "char_type": "word",
+          "ar": "مِنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 22,
+          "char_type": "word",
+          "ar": "عِبَادِنَا ۚ",
+          "transliteration": "ʿibādinā",
+          "id": "hamba-hamba Kami",
+          "en": "Our slaves"
+        },
+        {
+          "position": 23,
+          "char_type": "word",
+          "ar": "وَإِنَّكَ",
+          "transliteration": "wa-innaka",
+          "id": "dan sesungguhnya kamu",
+          "en": "And indeed, you"
+        },
+        {
+          "position": 24,
+          "char_type": "word",
+          "ar": "لَتَهْدِىٓ",
+          "transliteration": "latahdī",
+          "id": "benar-benar kamu memberi petunjuk",
+          "en": "surely guide"
+        },
+        {
+          "position": 25,
+          "char_type": "word",
+          "ar": "إِلَىٰ",
+          "transliteration": "ilā",
+          "id": "kepada",
+          "en": "to"
+        },
+        {
+          "position": 26,
+          "char_type": "word",
+          "ar": "صِرَٰطٍۢ",
+          "transliteration": "ṣirāṭin",
+          "id": "jalan",
+          "en": "(the) Path"
+        },
+        {
+          "position": 27,
+          "char_type": "word",
+          "ar": "مُّسْتَقِيمٍۢ",
+          "transliteration": "mus'taqīmin",
+          "id": "yang lurus",
+          "en": "Straight"
+        },
+        {
+          "position": 28,
+          "char_type": "end",
+          "ar": "٥٢",
+          "transliteration": null,
+          "id": "(52)",
+          "en": "(52)"
+        }
+      ]
+    },
+    {
+      "verse_key": "42:53",
+      "surah": 42,
+      "ayah": 53,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "صِرَٰطِ",
+          "transliteration": "ṣirāṭi",
+          "id": "jalan",
+          "en": "(The) path"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "(of) Allah"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "the One"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَهُۥ",
+          "transliteration": "lahu",
+          "id": "kepunyaan-Nya",
+          "en": "to Whom"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "segala apa yang",
+          "en": "(belongs) whatever"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "(is) in"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "the heavens"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan segala apa yang",
+          "en": "and whatever"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "di",
+          "en": "(is) in"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضِ ۗ",
+          "transliteration": "l-arḍi",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "أَلَآ",
+          "transliteration": "alā",
+          "id": "ingatlah",
+          "en": "Unquestionably"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "إِلَى",
+          "transliteration": "ilā",
+          "id": "kepada",
+          "en": "To"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "تَصِيرُ",
+          "transliteration": "taṣīru",
+          "id": "kembali",
+          "en": "reach"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "ٱلْأُمُورُ",
+          "transliteration": "l-umūru",
+          "id": "segala urusan",
+          "en": "all affairs"
+        },
+        {
+          "position": 16,
+          "char_type": "end",
+          "ar": "٥٣",
+          "transliteration": null,
+          "id": "(53)",
+          "en": "(53)"
+        }
+      ]
+    }
+  ]
+}

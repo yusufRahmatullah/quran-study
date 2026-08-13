@@ -1,0 +1,491 @@
+{
+  "chapter": 93,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "93:1",
+      "surah": 93,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلضُّحَىٰ",
+          "transliteration": "wal-ḍuḥā",
+          "id": "demi matahari naik",
+          "en": "By the morning brightness"
+        },
+        {
+          "position": 2,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:2",
+      "surah": 93,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّيْلِ",
+          "transliteration": "wa-al-layli",
+          "id": "dan malam",
+          "en": "And the night"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "سَجَىٰ",
+          "transliteration": "sajā",
+          "id": "telah sunyi",
+          "en": "it covers with darkness"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:3",
+      "surah": 93,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَدَّعَكَ",
+          "transliteration": "waddaʿaka",
+          "id": "meninggalkan kamu",
+          "en": "has forsaken you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبُّكَ",
+          "transliteration": "rabbuka",
+          "id": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "قَلَىٰ",
+          "transliteration": "qalā",
+          "id": "marah/benci",
+          "en": "He is displeased"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:4",
+      "surah": 93,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَلْـَٔاخِرَةُ",
+          "transliteration": "walalākhiratu",
+          "id": "dan sungguh kesudahan/akhirat",
+          "en": "And surely the Hereafter"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَيْرٌۭ",
+          "transliteration": "khayrun",
+          "id": "lebih baik",
+          "en": "(is) better"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَّكَ",
+          "transliteration": "laka",
+          "id": "bagimu",
+          "en": "for you"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِنَ",
+          "transliteration": "mina",
+          "id": "dari pada",
+          "en": "than"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْأُولَىٰ",
+          "transliteration": "l-ūlā",
+          "id": "permulaan/dunia",
+          "en": "the first"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:5",
+      "surah": 93,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَسَوْفَ",
+          "transliteration": "walasawfa",
+          "id": "dan sungguh kelak",
+          "en": "And soon"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُعْطِيكَ",
+          "transliteration": "yuʿ'ṭīka",
+          "id": "memberikan kepadamu",
+          "en": "will give you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبُّكَ",
+          "transliteration": "rabbuka",
+          "id": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَتَرْضَىٰٓ",
+          "transliteration": "fatarḍā",
+          "id": "maka kamu jadi puas",
+          "en": "then you will be satisfied"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:6",
+      "surah": 93,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَمْ",
+          "transliteration": "alam",
+          "id": "apakah tidak/bukanlah",
+          "en": "Did not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَجِدْكَ",
+          "transliteration": "yajid'ka",
+          "id": "Dia mendapatimu",
+          "en": "He find you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَتِيمًۭا",
+          "transliteration": "yatīman",
+          "id": "seorang yatim",
+          "en": "an orphan"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَـَٔاوَىٰ",
+          "transliteration": "faāwā",
+          "id": "lalu Dia melindungi",
+          "en": "and give shelter"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:7",
+      "surah": 93,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَوَجَدَكَ",
+          "transliteration": "wawajadaka",
+          "id": "dan Dia mendapatimu",
+          "en": "And He found you"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ضَآلًّۭا",
+          "transliteration": "ḍāllan",
+          "id": "sesat/bingung",
+          "en": "lost"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَهَدَىٰ",
+          "transliteration": "fahadā",
+          "id": "lalu Dia memberi petunjuk",
+          "en": "so He guided"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:8",
+      "surah": 93,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَوَجَدَكَ",
+          "transliteration": "wawajadaka",
+          "id": "dan Dia mendapatimu",
+          "en": "And He found you"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَآئِلًۭا",
+          "transliteration": "ʿāilan",
+          "id": "miskin/kekurangan",
+          "en": "in need"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَأَغْنَىٰ",
+          "transliteration": "fa-aghnā",
+          "id": "lalu Dia memberi kecukupan",
+          "en": "so He made self-sufficient"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:9",
+      "surah": 93,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَأَمَّا",
+          "transliteration": "fa-ammā",
+          "id": "maka adapun",
+          "en": "So as for"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْيَتِيمَ",
+          "transliteration": "l-yatīma",
+          "id": "anak yatim",
+          "en": "the orphan"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَلَا",
+          "transliteration": "falā",
+          "id": "maka jangan",
+          "en": "then (do) not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تَقْهَرْ",
+          "transliteration": "taqhar",
+          "id": "kamu paksa/bersikap bengis",
+          "en": "oppress"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:10",
+      "surah": 93,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَمَّا",
+          "transliteration": "wa-ammā",
+          "id": "dan adapun",
+          "en": "And as for"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلسَّآئِلَ",
+          "transliteration": "l-sāila",
+          "id": "orang minta-minta",
+          "en": "one who asks"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَلَا",
+          "transliteration": "falā",
+          "id": "maka jangan",
+          "en": "then (do) not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تَنْهَرْ",
+          "transliteration": "tanhar",
+          "id": "kamu menghardik",
+          "en": "repel"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "93:11",
+      "surah": 93,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَمَّا",
+          "transliteration": "wa-ammā",
+          "id": "dan adapun",
+          "en": "But as for"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِنِعْمَةِ",
+          "transliteration": "biniʿ'mati",
+          "id": "dengan/terhadap nikmat",
+          "en": "(the) Favor"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَحَدِّثْ",
+          "transliteration": "faḥaddith",
+          "id": "maka hendaklah kamu ceritakan",
+          "en": "narrate"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    }
+  ]
+}

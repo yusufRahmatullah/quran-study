@@ -1,0 +1,3984 @@
+{
+  "chapter": 55,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "55:1",
+      "surah": 55,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلرَّحْمَـٰنُ",
+          "transliteration": "al-raḥmānu",
+          "id": "Yang Maha Pengasih",
+          "en": "The Most Gracious"
+        },
+        {
+          "position": 2,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:2",
+      "surah": 55,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "عَلَّمَ",
+          "transliteration": "ʿallama",
+          "id": "Dia telah mengajarkan",
+          "en": "He taught"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْقُرْءَانَ",
+          "transliteration": "l-qur'āna",
+          "id": "Al Quran",
+          "en": "the Quran"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:3",
+      "surah": 55,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "id": "Dia telah menciptakan",
+          "en": "He created"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "[the] man"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:4",
+      "surah": 55,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "عَلَّمَهُ",
+          "transliteration": "ʿallamahu",
+          "id": "Dia mengajarkannya",
+          "en": "He taught him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْبَيَانَ",
+          "transliteration": "l-bayāna",
+          "id": "jelas/terang",
+          "en": "[the] speech"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:5",
+      "surah": 55,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلشَّمْسُ",
+          "transliteration": "al-shamsu",
+          "id": "matahari",
+          "en": "The sun"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَٱلْقَمَرُ",
+          "transliteration": "wal-qamaru",
+          "id": "dan bulan",
+          "en": "and the moon"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِحُسْبَانٍۢ",
+          "transliteration": "biḥus'bānin",
+          "id": "dengan/menurut perhitungan",
+          "en": "by (precise) calculation"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:6",
+      "surah": 55,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلنَّجْمُ",
+          "transliteration": "wal-najmu",
+          "id": "dan bintang/tumbuh-tumbuhan",
+          "en": "And the stars"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَٱلشَّجَرُ",
+          "transliteration": "wal-shajaru",
+          "id": "dan pohon-pohonan",
+          "en": "and the trees"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَسْجُدَانِ",
+          "transliteration": "yasjudāni",
+          "id": "keduanya tunduk/sujud",
+          "en": "both prostrate"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:7",
+      "surah": 55,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلسَّمَآءَ",
+          "transliteration": "wal-samāa",
+          "id": "dan langit",
+          "en": "And the heaven"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَفَعَهَا",
+          "transliteration": "rafaʿahā",
+          "id": "Dia tinggikannya",
+          "en": "He raised it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَوَضَعَ",
+          "transliteration": "wawaḍaʿa",
+          "id": "dan Dia letakkan",
+          "en": "and He has set up"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْمِيزَانَ",
+          "transliteration": "l-mīzāna",
+          "id": "timbangan",
+          "en": "the balance"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:8",
+      "surah": 55,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَّا",
+          "transliteration": "allā",
+          "id": "supaya jangan",
+          "en": "That not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "تَطْغَوْا۟",
+          "transliteration": "taṭghaw",
+          "id": "kamu melampui batas",
+          "en": "you may transgress"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْمِيزَانِ",
+          "transliteration": "l-mīzāni",
+          "id": "neraca/timbangan",
+          "en": "the balance"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:9",
+      "surah": 55,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَقِيمُوا۟",
+          "transliteration": "wa-aqīmū",
+          "id": "dan dirikanlah",
+          "en": "And establish"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْوَزْنَ",
+          "transliteration": "l-wazna",
+          "id": "neraca/timbangan",
+          "en": "the weight"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِٱلْقِسْطِ",
+          "transliteration": "bil-qis'ṭi",
+          "id": "dengan adil",
+          "en": "in justice"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan janganlah",
+          "en": "and (do) not"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "تُخْسِرُوا۟",
+          "transliteration": "tukh'sirū",
+          "id": "kamu mengurangi",
+          "en": "make deficient"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلْمِيزَانَ",
+          "transliteration": "l-mīzāna",
+          "id": "neraca/timbangan",
+          "en": "the balance"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:10",
+      "surah": 55,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضَ",
+          "transliteration": "wal-arḍa",
+          "id": "dan bumi",
+          "en": "And the earth"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَضَعَهَا",
+          "transliteration": "waḍaʿahā",
+          "id": "Dia letakkan/hamparkannya",
+          "en": "He laid it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لِلْأَنَامِ",
+          "transliteration": "lil'anāmi",
+          "id": "untuk makhluk",
+          "en": "for the creatures"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:11",
+      "surah": 55,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِيهَا",
+          "transliteration": "fīhā",
+          "id": "didalamnya/padanya",
+          "en": "Therein"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فَـٰكِهَةٌۭ",
+          "transliteration": "fākihatun",
+          "id": "buah-buahan",
+          "en": "(is) fruit"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱلنَّخْلُ",
+          "transliteration": "wal-nakhlu",
+          "id": "dan pohon kurma",
+          "en": "and date-palms"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ذَاتُ",
+          "transliteration": "dhātu",
+          "id": "yang mempunyai",
+          "en": "having"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْأَكْمَامِ",
+          "transliteration": "l-akmāmi",
+          "id": "kelopak mayang",
+          "en": "sheaths"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:12",
+      "surah": 55,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْحَبُّ",
+          "transliteration": "wal-ḥabu",
+          "id": "dan biji-bijian",
+          "en": "And the grain"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ذُو",
+          "transliteration": "dhū",
+          "id": "mempunyai",
+          "en": "having"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْعَصْفِ",
+          "transliteration": "l-ʿaṣfi",
+          "id": "kulit",
+          "en": "husk"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱلرَّيْحَانُ",
+          "transliteration": "wal-rayḥānu",
+          "id": "dan harum baunya",
+          "en": "and scented plants"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:13",
+      "surah": 55,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:14",
+      "surah": 55,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "id": "Dia menciptakan",
+          "en": "He created"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "the man"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "صَلْصَـٰلٍۢ",
+          "transliteration": "ṣalṣālin",
+          "id": "tanah liat",
+          "en": "clay"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "كَٱلْفَخَّارِ",
+          "transliteration": "kal-fakhāri",
+          "id": "seperti tembikar",
+          "en": "like the pottery"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:15",
+      "surah": 55,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَخَلَقَ",
+          "transliteration": "wakhalaqa",
+          "id": "dan Dia menciptakan",
+          "en": "And He created"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْجَآنَّ",
+          "transliteration": "l-jāna",
+          "id": "jin",
+          "en": "the jinn"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَّارِجٍۢ",
+          "transliteration": "mārijin",
+          "id": "nyala api",
+          "en": "a smokeless flame"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "نَّارٍۢ",
+          "transliteration": "nārin",
+          "id": "api",
+          "en": "fire"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:16",
+      "surah": 55,
+      "ayah": 16,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhan kamu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٦",
+          "transliteration": null,
+          "id": "(16)",
+          "en": "(16)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:17",
+      "surah": 55,
+      "ayah": 17,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "رَبُّ",
+          "transliteration": "rabbu",
+          "id": "Tuhan/Pemelihara",
+          "en": "Lord"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْمَشْرِقَيْنِ",
+          "transliteration": "l-mashriqayni",
+          "id": "dua timur/dua tempat terbit matahari",
+          "en": "(of) the two Easts"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَرَبُّ",
+          "transliteration": "warabbu",
+          "id": "dan Tuhan/Pemelihara",
+          "en": "and Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْمَغْرِبَيْنِ",
+          "transliteration": "l-maghribayni",
+          "id": "dua barat/dua tempat terbenamnya matahari",
+          "en": "(of) the two Wests"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٧",
+          "transliteration": null,
+          "id": "(17)",
+          "en": "(17)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:18",
+      "surah": 55,
+      "ayah": 18,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٨",
+          "transliteration": null,
+          "id": "(18)",
+          "en": "(18)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:19",
+      "surah": 55,
+      "ayah": 19,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مَرَجَ",
+          "transliteration": "maraja",
+          "id": "Dia alirkan",
+          "en": "He released"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْبَحْرَيْنِ",
+          "transliteration": "l-baḥrayni",
+          "id": "dua lautan",
+          "en": "the two seas"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَلْتَقِيَانِ",
+          "transliteration": "yaltaqiyāni",
+          "id": "keduanya bertemu",
+          "en": "meeting"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٩",
+          "transliteration": null,
+          "id": "(19)",
+          "en": "(19)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:20",
+      "surah": 55,
+      "ayah": 20,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "بَيْنَهُمَا",
+          "transliteration": "baynahumā",
+          "id": "diantara keduanya",
+          "en": "Between both of them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بَرْزَخٌۭ",
+          "transliteration": "barzakhun",
+          "id": "batas",
+          "en": "(is) a barrier"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَّا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَبْغِيَانِ",
+          "transliteration": "yabghiyāni",
+          "id": "keduanya melampui",
+          "en": "they transgress"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢٠",
+          "transliteration": null,
+          "id": "(20)",
+          "en": "(20)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:21",
+      "surah": 55,
+      "ayah": 21,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "nikmat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢١",
+          "transliteration": null,
+          "id": "(21)",
+          "en": "(21)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:22",
+      "surah": 55,
+      "ayah": 22,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَخْرُجُ",
+          "transliteration": "yakhruju",
+          "id": "keluar",
+          "en": "Come forth"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مِنْهُمَا",
+          "transliteration": "min'humā",
+          "id": "dari keduanya",
+          "en": "from both of them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱللُّؤْلُؤُ",
+          "transliteration": "l-lu'lu-u",
+          "id": "mutiara",
+          "en": "the pearl"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱلْمَرْجَانُ",
+          "transliteration": "wal-marjānu",
+          "id": "dan marjan",
+          "en": "and the coral"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢٢",
+          "transliteration": null,
+          "id": "(22)",
+          "en": "(22)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:23",
+      "surah": 55,
+      "ayah": 23,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua mendustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢٣",
+          "transliteration": null,
+          "id": "(23)",
+          "en": "(23)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:24",
+      "surah": 55,
+      "ayah": 24,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَهُ",
+          "transliteration": "walahu",
+          "id": "dan bagi-Nya",
+          "en": "And for Him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْجَوَارِ",
+          "transliteration": "l-jawāri",
+          "id": "kapal-kapal",
+          "en": "(are) the ships"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْمُنشَـَٔاتُ",
+          "transliteration": "l-munshaātu",
+          "id": "yang timbul/tinggi",
+          "en": "elevated"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "in"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْبَحْرِ",
+          "transliteration": "l-baḥri",
+          "id": "lautan",
+          "en": "the sea"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كَٱلْأَعْلَـٰمِ",
+          "transliteration": "kal-aʿlāmi",
+          "id": "laksana gunung-gunung",
+          "en": "like mountains"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٢٤",
+          "transliteration": null,
+          "id": "(24)",
+          "en": "(24)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:25",
+      "surah": 55,
+      "ayah": 25,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢٥",
+          "transliteration": null,
+          "id": "(25)",
+          "en": "(25)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:26",
+      "surah": 55,
+      "ayah": 26,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كُلُّ",
+          "transliteration": "kullu",
+          "id": "tiap-tiap/segala",
+          "en": "Everyone"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَنْ",
+          "transliteration": "man",
+          "id": "siapa/apa",
+          "en": "who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَلَيْهَا",
+          "transliteration": "ʿalayhā",
+          "id": "atasnya",
+          "en": "(is) on it"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَانٍۢ",
+          "transliteration": "fānin",
+          "id": "binasa",
+          "en": "(will) perish"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢٦",
+          "transliteration": null,
+          "id": "(26)",
+          "en": "(26)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:27",
+      "surah": 55,
+      "ayah": 27,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَيَبْقَىٰ",
+          "transliteration": "wayabqā",
+          "id": "dan tetap/kekal",
+          "en": "But will remain"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَجْهُ",
+          "transliteration": "wajhu",
+          "id": "wajah/zat",
+          "en": "(the) Face"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ذُو",
+          "transliteration": "dhū",
+          "id": "mempunyai",
+          "en": "(the) Owner"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْجَلَـٰلِ",
+          "transliteration": "l-jalāli",
+          "id": "kebesaran",
+          "en": "(of) Majesty"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَٱلْإِكْرَامِ",
+          "transliteration": "wal-ik'rāmi",
+          "id": "dan kemuliaan",
+          "en": "and Honor"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٢٧",
+          "transliteration": null,
+          "id": "(27)",
+          "en": "(27)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:28",
+      "surah": 55,
+      "ayah": 28,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢٨",
+          "transliteration": null,
+          "id": "(28)",
+          "en": "(28)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:29",
+      "surah": 55,
+      "ayah": 29,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَسْـَٔلُهُۥ",
+          "transliteration": "yasaluhu",
+          "id": "akan meminta kepada-Nya",
+          "en": "Asks Him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "orang/makhluk",
+          "en": "whoever"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "(is) in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "the heavens"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ ۚ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "and the earth"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كُلَّ",
+          "transliteration": "kulla",
+          "id": "setiap",
+          "en": "Every"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "يَوْمٍ",
+          "transliteration": "yawmin",
+          "id": "hari",
+          "en": "day"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "هُوَ",
+          "transliteration": "huwa",
+          "id": "Dia",
+          "en": "He"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "(is) in"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "شَأْنٍۢ",
+          "transliteration": "shanin",
+          "id": "kesibukan/urusan",
+          "en": "a matter"
+        },
+        {
+          "position": 11,
+          "char_type": "end",
+          "ar": "٢٩",
+          "transliteration": null,
+          "id": "(29)",
+          "en": "(29)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:30",
+      "surah": 55,
+      "ayah": 30,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣٠",
+          "transliteration": null,
+          "id": "(30)",
+          "en": "(30)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:31",
+      "surah": 55,
+      "ayah": 31,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "سَنَفْرُغُ",
+          "transliteration": "sanafrughu",
+          "id": "Kami akan berurusan/bertindak",
+          "en": "Soon We will attend"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَكُمْ",
+          "transliteration": "lakum",
+          "id": "bagi kalian",
+          "en": "to you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَيُّهَ",
+          "transliteration": "ayyuha",
+          "id": "wahai",
+          "en": "O you"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلثَّقَلَانِ",
+          "transliteration": "l-thaqalāni",
+          "id": "manusia dan jin",
+          "en": "two classes"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣١",
+          "transliteration": null,
+          "id": "(31)",
+          "en": "(31)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:32",
+      "surah": 55,
+      "ayah": 32,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "nikmat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣٢",
+          "transliteration": null,
+          "id": "(32)",
+          "en": "(32)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:33",
+      "surah": 55,
+      "ayah": 33,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَـٰمَعْشَرَ",
+          "transliteration": "yāmaʿshara",
+          "id": "hai jama'ah",
+          "en": "O assembly"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْجِنِّ",
+          "transliteration": "l-jini",
+          "id": "jin",
+          "en": "(of) the jinn"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱلْإِنسِ",
+          "transliteration": "wal-insi",
+          "id": "dan manusia",
+          "en": "and the men"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "إِنِ",
+          "transliteration": "ini",
+          "id": "jika",
+          "en": "If"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱسْتَطَعْتُمْ",
+          "transliteration": "is'taṭaʿtum",
+          "id": "kamu mampu/sanggup",
+          "en": "you are able"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "أَن",
+          "transliteration": "an",
+          "id": "bahwa",
+          "en": "to"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "تَنفُذُوا۟",
+          "transliteration": "tanfudhū",
+          "id": "kamu menembus/melintasi",
+          "en": "pass beyond"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "مِنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "[of]"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "أَقْطَارِ",
+          "transliteration": "aqṭāri",
+          "id": "penjuru",
+          "en": "(the) regions"
+        },
+        {
+          "position": 10,
+          "char_type": "word",
+          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "transliteration": "l-samāwāti",
+          "id": "langit(jamak)",
+          "en": "(of) the heavens"
+        },
+        {
+          "position": 11,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "and the earth"
+        },
+        {
+          "position": 12,
+          "char_type": "word",
+          "ar": "فَٱنفُذُوا۟ ۚ",
+          "transliteration": "fa-unfudhū",
+          "id": "maka tembuslah/lintasilah",
+          "en": "then pass"
+        },
+        {
+          "position": 13,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 14,
+          "char_type": "word",
+          "ar": "تَنفُذُونَ",
+          "transliteration": "tanfudhūna",
+          "id": "kamu menembusnya",
+          "en": "you (can) pass"
+        },
+        {
+          "position": 15,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "except"
+        },
+        {
+          "position": 16,
+          "char_type": "word",
+          "ar": "بِسُلْطَـٰنٍۢ",
+          "transliteration": "bisul'ṭānin",
+          "id": "dengan kekuasaan/kekuatan",
+          "en": "by authority"
+        },
+        {
+          "position": 17,
+          "char_type": "end",
+          "ar": "٣٣",
+          "transliteration": null,
+          "id": "(33)",
+          "en": "(33)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:34",
+      "surah": 55,
+      "ayah": 34,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣٤",
+          "transliteration": null,
+          "id": "(34)",
+          "en": "(34)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:35",
+      "surah": 55,
+      "ayah": 35,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يُرْسَلُ",
+          "transliteration": "yur'salu",
+          "id": "akan dikirimkan",
+          "en": "Will be sent"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَيْكُمَا",
+          "transliteration": "ʿalaykumā",
+          "id": "atas kamu berdua",
+          "en": "against both of you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "شُوَاظٌۭ",
+          "transliteration": "shuwāẓun",
+          "id": "nyala",
+          "en": "a flame"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "نَّارٍۢ",
+          "transliteration": "nārin",
+          "id": "api",
+          "en": "fire"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَنُحَاسٌۭ",
+          "transliteration": "wanuḥāsun",
+          "id": "dan cairan tembaga",
+          "en": "and smoke"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "فَلَا",
+          "transliteration": "falā",
+          "id": "maka tidak",
+          "en": "and not"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "تَنتَصِرَانِ",
+          "transliteration": "tantaṣirāni",
+          "id": "kamu berdua menolong/menyelamatkan diri",
+          "en": "you will (be able to) defend yourselves"
+        },
+        {
+          "position": 9,
+          "char_type": "end",
+          "ar": "٣٥",
+          "transliteration": null,
+          "id": "(35)",
+          "en": "(35)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:36",
+      "surah": 55,
+      "ayah": 36,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣٦",
+          "transliteration": null,
+          "id": "(36)",
+          "en": "(36)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:37",
+      "surah": 55,
+      "ayah": 37,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَإِذَا",
+          "transliteration": "fa-idhā",
+          "id": "maka apabila",
+          "en": "Then when"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱنشَقَّتِ",
+          "transliteration": "inshaqqati",
+          "id": "terbelah",
+          "en": "is split"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلسَّمَآءُ",
+          "transliteration": "l-samāu",
+          "id": "langit",
+          "en": "the heaven"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَكَانَتْ",
+          "transliteration": "fakānat",
+          "id": "lalu adalah/menjadi ia",
+          "en": "and it becomes"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَرْدَةًۭ",
+          "transliteration": "wardatan",
+          "id": "mawar merah",
+          "en": "rose-colored"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كَٱلدِّهَانِ",
+          "transliteration": "kal-dihāni",
+          "id": "seperti minyak",
+          "en": "like murky oil"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٣٧",
+          "transliteration": null,
+          "id": "(37)",
+          "en": "(37)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:38",
+      "surah": 55,
+      "ayah": 38,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣٨",
+          "transliteration": null,
+          "id": "(38)",
+          "en": "(38)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:39",
+      "surah": 55,
+      "ayah": 39,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَيَوْمَئِذٍۢ",
+          "transliteration": "fayawma-idhin",
+          "id": "maka pada hari itu",
+          "en": "Then (on) that Day"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَّا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يُسْـَٔلُ",
+          "transliteration": "yus'alu",
+          "id": "ditanya",
+          "en": "will be asked"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَن",
+          "transliteration": "ʿan",
+          "id": "atas",
+          "en": "about"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ذَنۢبِهِۦٓ",
+          "transliteration": "dhanbihi",
+          "id": "dosanya",
+          "en": "his sin"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "إِنسٌۭ",
+          "transliteration": "insun",
+          "id": "manusia",
+          "en": "any man"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "جَآنٌّۭ",
+          "transliteration": "jānnun",
+          "id": "jin",
+          "en": "any jinn"
+        },
+        {
+          "position": 9,
+          "char_type": "end",
+          "ar": "٣٩",
+          "transliteration": null,
+          "id": "(39)",
+          "en": "(39)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:40",
+      "surah": 55,
+      "ayah": 40,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤٠",
+          "transliteration": null,
+          "id": "(40)",
+          "en": "(40)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:41",
+      "surah": 55,
+      "ayah": 41,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يُعْرَفُ",
+          "transliteration": "yuʿ'rafu",
+          "id": "diketahui/dikenal",
+          "en": "Will be known"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْمُجْرِمُونَ",
+          "transliteration": "l-muj'rimūna",
+          "id": "orang-orang yang berdosa",
+          "en": "the criminals"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِسِيمَـٰهُمْ",
+          "transliteration": "bisīmāhum",
+          "id": "dengan tanda-tanda mereka",
+          "en": "by their marks"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَيُؤْخَذُ",
+          "transliteration": "fayu'khadhu",
+          "id": "lalu dipegang/diambil",
+          "en": "and will be seized"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "بِٱلنَّوَٰصِى",
+          "transliteration": "bil-nawāṣī",
+          "id": "dengan umbun-umbun",
+          "en": "by the forelocks"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَٱلْأَقْدَامِ",
+          "transliteration": "wal-aqdāmi",
+          "id": "dan kaki-kaki",
+          "en": "and the feet"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٤١",
+          "transliteration": null,
+          "id": "(41)",
+          "en": "(41)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:42",
+      "surah": 55,
+      "ayah": 42,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤٢",
+          "transliteration": null,
+          "id": "(42)",
+          "en": "(42)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:43",
+      "surah": 55,
+      "ayah": 43,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "هَـٰذِهِۦ",
+          "transliteration": "hādhihi",
+          "id": "inilah",
+          "en": "This"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "جَهَنَّمُ",
+          "transliteration": "jahannamu",
+          "id": "neraka jahanam",
+          "en": "(is) Hell"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلَّتِى",
+          "transliteration": "allatī",
+          "id": "yang",
+          "en": "which"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يُكَذِّبُ",
+          "transliteration": "yukadhibu",
+          "id": "mendustakan",
+          "en": "deny"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "بِهَا",
+          "transliteration": "bihā",
+          "id": "dengannya/padanya",
+          "en": "[of it]"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلْمُجْرِمُونَ",
+          "transliteration": "l-muj'rimūna",
+          "id": "orang-orang yang berdosa",
+          "en": "the criminals"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٤٣",
+          "transliteration": null,
+          "id": "(43)",
+          "en": "(43)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:44",
+      "surah": 55,
+      "ayah": 44,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَطُوفُونَ",
+          "transliteration": "yaṭūfūna",
+          "id": "mereka berkeliling",
+          "en": "They will go around"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بَيْنَهَا",
+          "transliteration": "baynahā",
+          "id": "diantaranya",
+          "en": "between it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَبَيْنَ",
+          "transliteration": "wabayna",
+          "id": "dan antara",
+          "en": "and between"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "حَمِيمٍ",
+          "transliteration": "ḥamīmin",
+          "id": "air mendidih",
+          "en": "scalding water"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ءَانٍۢ",
+          "transliteration": "ānin",
+          "id": "sangat panas",
+          "en": "heated"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤٤",
+          "transliteration": null,
+          "id": "(44)",
+          "en": "(44)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:45",
+      "surah": 55,
+      "ayah": 45,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤٥",
+          "transliteration": null,
+          "id": "(45)",
+          "en": "(45)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:46",
+      "surah": 55,
+      "ayah": 46,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلِمَنْ",
+          "transliteration": "waliman",
+          "id": "dan bagi orang",
+          "en": "But for (him) who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَافَ",
+          "transliteration": "khāfa",
+          "id": "ia takut",
+          "en": "fears"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَقَامَ",
+          "transliteration": "maqāma",
+          "id": "tempat berdiri/menghadap",
+          "en": "(the) standing"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "رَبِّهِۦ",
+          "transliteration": "rabbihi",
+          "id": "Tuhannya",
+          "en": "(before) his Lord"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "جَنَّتَانِ",
+          "transliteration": "jannatāni",
+          "id": "dan surga",
+          "en": "(are) two gardens"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤٦",
+          "transliteration": null,
+          "id": "(46)",
+          "en": "(46)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:47",
+      "surah": 55,
+      "ayah": 47,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤٧",
+          "transliteration": null,
+          "id": "(47)",
+          "en": "(47)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:48",
+      "surah": 55,
+      "ayah": 48,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ذَوَاتَآ",
+          "transliteration": "dhawātā",
+          "id": "keduanya mempunyai",
+          "en": "Having"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَفْنَانٍۢ",
+          "transliteration": "afnānin",
+          "id": "bermacam-macam ragam",
+          "en": "branches"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٤٨",
+          "transliteration": null,
+          "id": "(48)",
+          "en": "(48)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:49",
+      "surah": 55,
+      "ayah": 49,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤٩",
+          "transliteration": null,
+          "id": "(49)",
+          "en": "(49)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:50",
+      "surah": 55,
+      "ayah": 50,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِيهِمَا",
+          "transliteration": "fīhimā",
+          "id": "didalam keduanya",
+          "en": "In both of them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَيْنَانِ",
+          "transliteration": "ʿaynāni",
+          "id": "dua mata air",
+          "en": "(are) two springs"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تَجْرِيَانِ",
+          "transliteration": "tajriyāni",
+          "id": "mengalir keduanya",
+          "en": "flowing"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٥٠",
+          "transliteration": null,
+          "id": "(50)",
+          "en": "(50)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:51",
+      "surah": 55,
+      "ayah": 51,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥١",
+          "transliteration": null,
+          "id": "(51)",
+          "en": "(51)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:52",
+      "surah": 55,
+      "ayah": 52,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِيهِمَا",
+          "transliteration": "fīhimā",
+          "id": "di dalam keduanya",
+          "en": "In both of them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "[of]"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كُلِّ",
+          "transliteration": "kulli",
+          "id": "setiap/segala",
+          "en": "(are) every"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَـٰكِهَةٍۢ",
+          "transliteration": "fākihatin",
+          "id": "buah-buahan",
+          "en": "fruits"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "زَوْجَانِ",
+          "transliteration": "zawjāni",
+          "id": "berpasangan",
+          "en": "(in) pairs"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥٢",
+          "transliteration": null,
+          "id": "(52)",
+          "en": "(52)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:53",
+      "surah": 55,
+      "ayah": 53,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥٣",
+          "transliteration": null,
+          "id": "(53)",
+          "en": "(53)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:54",
+      "surah": 55,
+      "ayah": 54,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مُتَّكِـِٔينَ",
+          "transliteration": "muttakiīna",
+          "id": "mereka bersandar",
+          "en": "Reclining"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "on"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فُرُشٍۭ",
+          "transliteration": "furushin",
+          "id": "permadani",
+          "en": "couches"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "بَطَآئِنُهَا",
+          "transliteration": "baṭāinuhā",
+          "id": "sebelah dalamnya",
+          "en": "(whose) inner linings"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مِنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "(are) of"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "إِسْتَبْرَقٍۢ ۚ",
+          "transliteration": "is'tabraqin",
+          "id": "sutera",
+          "en": "brocade"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَجَنَى",
+          "transliteration": "wajanā",
+          "id": "dan memetik",
+          "en": "and (the) fruit"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "ٱلْجَنَّتَيْنِ",
+          "transliteration": "l-janatayni",
+          "id": "dua surga",
+          "en": "(of) both the gardens"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "دَانٍۢ",
+          "transliteration": "dānin",
+          "id": "dekat",
+          "en": "(is) near"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٥٤",
+          "transliteration": null,
+          "id": "(54)",
+          "en": "(54)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:55",
+      "surah": 55,
+      "ayah": 55,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥٥",
+          "transliteration": null,
+          "id": "(55)",
+          "en": "(55)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:56",
+      "surah": 55,
+      "ayah": 56,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِيهِنَّ",
+          "transliteration": "fīhinna",
+          "id": "didalammya mereka (bidadari)",
+          "en": "In them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "قَـٰصِرَٰتُ",
+          "transliteration": "qāṣirātu",
+          "id": "pendek/menundukkan",
+          "en": "(will be) companions of modest gaze"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلطَّرْفِ",
+          "transliteration": "l-ṭarfi",
+          "id": "pandangan",
+          "en": "(will be) companions of modest gaze"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَمْ",
+          "transliteration": "lam",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "يَطْمِثْهُنَّ",
+          "transliteration": "yaṭmith'hunna",
+          "id": "menyetentuh mereka",
+          "en": "has touched them"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "إِنسٌۭ",
+          "transliteration": "insun",
+          "id": "manusia",
+          "en": "any man"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "قَبْلَهُمْ",
+          "transliteration": "qablahum",
+          "id": "sebelum mereka",
+          "en": "before them"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "جَآنٌّۭ",
+          "transliteration": "jānnun",
+          "id": "jin",
+          "en": "any jinn"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٥٦",
+          "transliteration": null,
+          "id": "(56)",
+          "en": "(56)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:57",
+      "surah": 55,
+      "ayah": 57,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥٧",
+          "transliteration": null,
+          "id": "(57)",
+          "en": "(57)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:58",
+      "surah": 55,
+      "ayah": 58,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَأَنَّهُنَّ",
+          "transliteration": "ka-annahunna",
+          "id": "seakan-akan mereka",
+          "en": "As if they were"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْيَاقُوتُ",
+          "transliteration": "l-yāqūtu",
+          "id": "yakut",
+          "en": "rubies"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱلْمَرْجَانُ",
+          "transliteration": "wal-marjānu",
+          "id": "dan marjan",
+          "en": "and coral"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٥٨",
+          "transliteration": null,
+          "id": "(58)",
+          "en": "(58)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:59",
+      "surah": 55,
+      "ayah": 59,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥٩",
+          "transliteration": null,
+          "id": "(59)",
+          "en": "(59)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:60",
+      "surah": 55,
+      "ayah": 60,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "هَلْ",
+          "transliteration": "hal",
+          "id": "bukankah",
+          "en": "Is"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "جَزَآءُ",
+          "transliteration": "jazāu",
+          "id": "balasan",
+          "en": "(the) reward"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْإِحْسَـٰنِ",
+          "transliteration": "l-iḥ'sāni",
+          "id": "kebaikan",
+          "en": "for the good"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "but"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْإِحْسَـٰنُ",
+          "transliteration": "l-iḥ'sānu",
+          "id": "kebaikan",
+          "en": "good"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٦٠",
+          "transliteration": null,
+          "id": "(60)",
+          "en": "(60)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:61",
+      "surah": 55,
+      "ayah": 61,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦١",
+          "transliteration": null,
+          "id": "(61)",
+          "en": "(61)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:62",
+      "surah": 55,
+      "ayah": 62,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمِن",
+          "transliteration": "wamin",
+          "id": "dan dari",
+          "en": "Besides these two"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "دُونِهِمَا",
+          "transliteration": "dūnihimā",
+          "id": "selain keduanya",
+          "en": "Besides these two"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "جَنَّتَانِ",
+          "transliteration": "jannatāni",
+          "id": "dua surga",
+          "en": "(are) two gardens"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦٢",
+          "transliteration": null,
+          "id": "(62)",
+          "en": "(62)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:63",
+      "surah": 55,
+      "ayah": 63,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦٣",
+          "transliteration": null,
+          "id": "(63)",
+          "en": "(63)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:64",
+      "surah": 55,
+      "ayah": 64,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مُدْهَآمَّتَانِ",
+          "transliteration": "mud'hāmmatāni",
+          "id": "keduanya hijau tua",
+          "en": "Dark green"
+        },
+        {
+          "position": 2,
+          "char_type": "end",
+          "ar": "٦٤",
+          "transliteration": null,
+          "id": "(64)",
+          "en": "(64)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:65",
+      "surah": 55,
+      "ayah": 65,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦٥",
+          "transliteration": null,
+          "id": "(65)",
+          "en": "(65)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:66",
+      "surah": 55,
+      "ayah": 66,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِيهِمَا",
+          "transliteration": "fīhimā",
+          "id": "di dalam keduanya",
+          "en": "In both of them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَيْنَانِ",
+          "transliteration": "ʿaynāni",
+          "id": "dua mata air",
+          "en": "(are) two springs"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "نَضَّاخَتَانِ",
+          "transliteration": "naḍḍākhatāni",
+          "id": "memancarkan keduanya",
+          "en": "gushing forth"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦٦",
+          "transliteration": null,
+          "id": "(66)",
+          "en": "(66)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:67",
+      "surah": 55,
+      "ayah": 67,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦٧",
+          "transliteration": null,
+          "id": "(67)",
+          "en": "(67)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:68",
+      "surah": 55,
+      "ayah": 68,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِيهِمَا",
+          "transliteration": "fīhimā",
+          "id": "di dalam keduanya",
+          "en": "In both of them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فَـٰكِهَةٌۭ",
+          "transliteration": "fākihatun",
+          "id": "buah-buahan",
+          "en": "(are) fruits"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَنَخْلٌۭ",
+          "transliteration": "wanakhlun",
+          "id": "dan kurma",
+          "en": "and date-palms"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَرُمَّانٌۭ",
+          "transliteration": "warummānun",
+          "id": "dan delima",
+          "en": "and pomegranates"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦٨",
+          "transliteration": null,
+          "id": "(68)",
+          "en": "(68)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:69",
+      "surah": 55,
+      "ayah": 69,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "nikmat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦٩",
+          "transliteration": null,
+          "id": "(69)",
+          "en": "(69)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:70",
+      "surah": 55,
+      "ayah": 70,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِيهِنَّ",
+          "transliteration": "fīhinna",
+          "id": "di dalamnya mereka",
+          "en": "In them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَيْرَٰتٌ",
+          "transliteration": "khayrātun",
+          "id": "baik-baik",
+          "en": "(are) good"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "حِسَانٌۭ",
+          "transliteration": "ḥisānun",
+          "id": "bagus-bagus/cantik-cantik",
+          "en": "and beautiful ones"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٧٠",
+          "transliteration": null,
+          "id": "(70)",
+          "en": "(70)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:71",
+      "surah": 55,
+      "ayah": 71,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧١",
+          "transliteration": null,
+          "id": "(71)",
+          "en": "(71)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:72",
+      "surah": 55,
+      "ayah": 72,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "حُورٌۭ",
+          "transliteration": "ḥūrun",
+          "id": "yang putih/jelita",
+          "en": "Fair ones"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَّقْصُورَٰتٌۭ",
+          "transliteration": "maqṣūrātun",
+          "id": "tersimpan/terpingit",
+          "en": "restrained"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْخِيَامِ",
+          "transliteration": "l-khiyāmi",
+          "id": "mahligai/rumah",
+          "en": "the pavilions"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧٢",
+          "transliteration": null,
+          "id": "(72)",
+          "en": "(72)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:73",
+      "surah": 55,
+      "ayah": 73,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "nikmat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧٣",
+          "transliteration": null,
+          "id": "(73)",
+          "en": "(73)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:74",
+      "surah": 55,
+      "ayah": 74,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَمْ",
+          "transliteration": "lam",
+          "id": "tidak/belum",
+          "en": "Not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَطْمِثْهُنَّ",
+          "transliteration": "yaṭmith'hunna",
+          "id": "menyentuh mereka",
+          "en": "has touched them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "إِنسٌۭ",
+          "transliteration": "insun",
+          "id": "manusia",
+          "en": "any man"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "قَبْلَهُمْ",
+          "transliteration": "qablahum",
+          "id": "sebelum mereka",
+          "en": "before them"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "جَآنٌّۭ",
+          "transliteration": "jānnun",
+          "id": "jin",
+          "en": "any jinn"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٧٤",
+          "transliteration": null,
+          "id": "(74)",
+          "en": "(74)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:75",
+      "surah": 55,
+      "ayah": 75,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu berdua dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧٥",
+          "transliteration": null,
+          "id": "(75)",
+          "en": "(75)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:76",
+      "surah": 55,
+      "ayah": 76,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مُتَّكِـِٔينَ",
+          "transliteration": "muttakiīna",
+          "id": "mereka bersandar",
+          "en": "Reclining"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "diatas",
+          "en": "on"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَفْرَفٍ",
+          "transliteration": "rafrafin",
+          "id": "bantal-bantal",
+          "en": "cushions"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "خُضْرٍۢ",
+          "transliteration": "khuḍ'rin",
+          "id": "hijau",
+          "en": "green"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَعَبْقَرِىٍّ",
+          "transliteration": "waʿabqariyyin",
+          "id": "dan permandani",
+          "en": "and carpets"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "حِسَانٍۢ",
+          "transliteration": "ḥisānin",
+          "id": "bagus indah",
+          "en": "beautiful"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٧٦",
+          "transliteration": null,
+          "id": "(76)",
+          "en": "(76)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:77",
+      "surah": 55,
+      "ayah": 77,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَبِأَىِّ",
+          "transliteration": "fabi-ayyi",
+          "id": "maka yang mana",
+          "en": "So which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ءَالَآءِ",
+          "transliteration": "ālāi",
+          "id": "ni'mat",
+          "en": "(of the) favors"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكُمَا",
+          "transliteration": "rabbikumā",
+          "id": "Tuhanmu berdua",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تُكَذِّبَانِ",
+          "transliteration": "tukadhibāni",
+          "id": "kamu dustakan",
+          "en": "will you both deny"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧٧",
+          "transliteration": null,
+          "id": "(77)",
+          "en": "(77)"
+        }
+      ]
+    },
+    {
+      "verse_key": "55:78",
+      "surah": 55,
+      "ayah": 78,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "تَبَـٰرَكَ",
+          "transliteration": "tabāraka",
+          "id": "Maha Tinggi/Agung",
+          "en": "Blessed is"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱسْمُ",
+          "transliteration": "us'mu",
+          "id": "nama",
+          "en": "(the) name"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ذِى",
+          "transliteration": "dhī",
+          "id": "memiliki/mempunyai",
+          "en": "Owner"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْجَلَـٰلِ",
+          "transliteration": "l-jalāli",
+          "id": "Kebesaran",
+          "en": "(of) Majesty"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَٱلْإِكْرَامِ",
+          "transliteration": "wal-ik'rāmi",
+          "id": "dan Kemuliaan",
+          "en": "and Honor"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٧٨",
+          "transliteration": null,
+          "id": "(78)",
+          "en": "(78)"
+        }
+      ]
+    }
+  ]
+}

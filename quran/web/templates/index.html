@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quran</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header class="sidebar-head">
+        <h1>Quran</h1>
+        <input type="search" id="sidebar-filter" placeholder="Filter surah…" autocomplete="off">
+      </header>
+      <nav id="surah-list" class="sidebar-nav surah-list" aria-label="Surah list"></nav>
+      <nav id="hadith-sidebar" class="sidebar-nav hadith-sidebar hidden" aria-label="Hadith books"></nav>
+      <nav id="index-sidebar" class="sidebar-nav index-sidebar hidden" aria-label="Index topics"></nav>
+      <nav id="words-sidebar" class="sidebar-nav words-sidebar hidden" aria-label="Word list"></nav>
+      <p class="attr-footer">
+        Text: <a href="https://tanzil.net" target="_blank" rel="noopener">Tanzil</a>
+        · Morphology: <a href="https://corpus.quran.com" target="_blank" rel="noopener">Quranic Arabic Corpus</a>
+        · Hadith: <a href="https://github.com/gadingnst/hadith-api" target="_blank" rel="noopener">hadith-api</a>
+        · <a href="https://github.com/yusufRahmatullah/quran-study" target="_blank" rel="noopener">Source</a>
+      </p>
+    </aside>
+
+    <main class="main">
+      <header class="toolbar">
+        <div class="ref-controls">
+          <button type="button" id="btn-prev" title="Previous ayah">‹</button>
+          <input type="text" id="ref-input" placeholder="surah:ayah" value="1:1" spellcheck="false">
+          <button type="button" id="btn-go" title="Go">Go</button>
+          <button type="button" id="btn-random" title="Random ayah">Rand</button>
+          <button type="button" id="btn-next" title="Next ayah">›</button>
+        </div>
+        <div class="view-tabs" role="tablist">
+          <button type="button" class="tab active" data-view="ayah" role="tab">Ayah</button>
+          <button type="button" class="tab" data-view="page" role="tab">Page</button>
+          <button type="button" class="tab" data-view="words" role="tab">Words</button>
+          <button type="button" class="tab" data-view="roots" role="tab">Roots</button>
+          <button type="button" class="tab" data-view="stats" role="tab">Stats</button>
+          <button type="button" class="tab" data-view="index" role="tab">Index</button>
+          <button type="button" class="tab" data-view="hadith" role="tab" id="tab-hadith">Hadits</button>
+          <button type="button" class="tab" data-view="related" role="tab">Related</button>
+          <button type="button" class="tab" data-view="search" role="tab">Search</button>
+        </div>
+      </header>
+
+      <section id="view-ayah" class="view active">
+        <div class="ayah-header">
+          <span id="ayah-ref" class="ref-badge">1:1</span>
+          <span id="ayah-surah-name" class="surah-name">Al-Fatihah</span>
+          <button type="button" id="ayah-page-link" class="link-btn hidden" title="Open mushaf page">Page —</button>
+          <div class="ayah-actions">
+            <a id="ayah-corpus-link" class="link-btn" href="#" target="_blank" rel="noopener" title="Word-by-word grammar on corpus.quran.com">Corpus grammar →</a>
+            <button type="button" id="btn-export-ayah" class="link-btn" title="Copy ayah data to clipboard">Export</button>
+          </div>
+        </div>
+        <p id="ayah-arabic" class="ayah-arabic" dir="rtl" lang="ar"></p>
+        <details id="ayah-treebank-panel" class="ayah-treebank-panel hidden">
+          <summary>Syntax tree</summary>
+          <p id="ayah-treebank-meta" class="ayah-treebank-meta muted"></p>
+          <div id="ayah-treebank" class="ayah-treebank" aria-label="Dependency tree"></div>
+        </details>
+        <details id="ayah-wbw-panel" class="ayah-wbw-panel">
+          <summary>Word-by-word</summary>
+          <div id="wbw-flow" class="wbw-flow" dir="rtl" lang="ar"></div>
+          <div class="wbw-footer">
+            <div class="meta-block">
+              <span class="label">English gloss</span>
+              <p id="wbw-ayah-en" class="muted"></p>
+            </div>
+          </div>
+        </details>
+        <div class="ayah-meta">
+          <div class="meta-block">
+            <span class="label">Indonesian</span>
+            <p id="ayah-id"></p>
+          </div>
+          <div class="meta-block">
+            <span class="label">Transliteration</span>
+            <p id="ayah-en" class="mono"></p>
+          </div>
+          <div class="meta-block">
+            <span class="label">My translit (search)</span>
+            <p id="ayah-translit-my" class="mono muted"></p>
+          </div>
+          <div class="meta-block hidden" id="ayah-roots-block">
+            <span class="label">Roots in this ayah</span>
+            <div id="ayah-roots" class="ayah-roots"></div>
+          </div>
+          <div class="meta-block" id="ayah-index-block">
+            <span class="label">Index topics</span>
+            <ul id="ayah-index-tags" class="index-tags"></ul>
+          </div>
+          <div class="meta-block hidden" id="ayah-related-block">
+            <div class="label-row">
+              <div>
+                <span class="label">Related ayahs</span>
+                <p id="ayah-related-summary" class="related-panel-summary muted"></p>
+              </div>
+              <button type="button" id="btn-ayah-graph" class="link-btn">View graph →</button>
+            </div>
+            <ul id="ayah-related-list" class="related-ayah-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-page" class="view hidden">
+        <div class="page-toolbar">
+          <button type="button" id="page-prev" title="Previous page">‹</button>
+          <input type="number" id="page-input" min="1" max="604" value="1" aria-label="Page number">
+          <span class="page-of">/ <span id="page-count">604</span></span>
+          <button type="button" id="page-go" title="Go to page">Go</button>
+          <button type="button" id="page-next" title="Next page">›</button>
+          <form id="page-search-form" class="page-search-form">
+            <input type="text" id="page-search-input" placeholder="surah:ayah, surah name, or page #" spellcheck="false">
+            <button type="submit">Find page</button>
+          </form>
+        </div>
+        <p id="page-meta" class="page-meta muted"></p>
+        <ul id="page-search-results" class="page-search-results hidden"></ul>
+        <div id="page-mushaf" class="page-mushaf" dir="rtl" lang="ar" aria-label="Mushaf page"></div>
+        <div class="page-bottom">
+          <div class="page-translations">
+            <h3 class="page-section-title">Indonesian</h3>
+            <div id="page-translations-list" class="page-translations-list"></div>
+          </div>
+          <div class="page-ayah-nav-wrap">
+            <h3 class="page-section-title">Ayahs on this page</h3>
+            <div id="page-ayah-nav" class="page-ayah-nav"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-words" class="view hidden">
+        <div class="words-toolbar">
+          <select id="words-field" aria-label="Word field">
+            <option value="id">ID gloss</option>
+            <option value="en">EN gloss</option>
+            <option value="ar_norm">Arabic (normalized)</option>
+            <option value="ar">Arabic (Uthmani)</option>
+          </select>
+          <label class="exact-toggle">
+            <input type="checkbox" id="words-content-only" checked>
+            Hide common words
+          </label>
+        </div>
+        <p id="words-hint" class="words-hint">Search or pick a word from the sidebar.</p>
+        <div id="words-detail" class="words-detail hidden">
+          <h2 id="words-title" class="words-title"></h2>
+          <p id="words-meta" class="words-meta muted"></p>
+          <div id="words-roots" class="words-roots hidden"></div>
+          <ul id="words-occurrences" class="words-occurrences"></ul>
+          <button type="button" id="words-load-more" class="words-load-more hidden">Load more</button>
+        </div>
+      </section>
+
+      <section id="view-roots" class="view hidden">
+        <div class="roots-dict">
+          <div class="roots-dict-head">
+            <h2 class="roots-dict-title">Quran Dictionary</h2>
+            <form id="roots-search-form" class="roots-search-form">
+              <input type="text" id="roots-search-input" placeholder="Arabic word or root…" dir="rtl" spellcheck="false" autocomplete="off">
+              <button type="submit">Go</button>
+            </form>
+          </div>
+          <div id="roots-letter-bar" class="roots-letter-bar" role="tablist" aria-label="Root first letter"></div>
+          <div class="roots-browse-toggle" role="tablist" aria-label="Browse mode">
+            <button type="button" class="roots-browse-btn active" data-browse="root" role="tab">Roots</button>
+            <button type="button" class="roots-browse-btn" data-browse="lemma" role="tab">Lemmas</button>
+            <button type="button" class="roots-browse-btn" data-browse="meaning" role="tab">Meanings</button>
+          </div>
+          <div class="roots-picker">
+            <label class="roots-picker-label" id="roots-root-picker">
+              <span>Root</span>
+              <select id="roots-select" aria-label="Select root">
+                <option value="">— select letter —</option>
+              </select>
+            </label>
+            <label class="roots-picker-label hidden" id="roots-lemma-picker">
+              <span>Lemma</span>
+              <select id="roots-lemma-select" aria-label="Select lemma">
+                <option value="">— select letter —</option>
+              </select>
+            </label>
+            <label class="roots-picker-label hidden" id="roots-meaning-picker">
+              <span>Indonesian</span>
+              <select id="roots-meaning-select" aria-label="Select Indonesian meaning">
+                <option value="">— select letter —</option>
+              </select>
+            </label>
+            <button type="button" id="roots-go" class="roots-go-btn">Go</button>
+          </div>
+          <ul id="roots-search-results" class="roots-search-results hidden"></ul>
+        </div>
+        <p id="roots-hint" class="roots-hint">Pick a letter, choose a root or lemma, browse Indonesian meanings, or search.</p>
+        <div id="roots-detail" class="roots-detail hidden">
+          <h2 id="roots-title" class="roots-title"></h2>
+          <p id="roots-meta" class="roots-meta muted"></p>
+          <p id="roots-meaning-variants" class="roots-meaning-variants muted hidden"></p>
+          <div id="roots-lemmas" class="roots-lemmas"></div>
+          <div id="roots-gloss-groups" class="roots-gloss-groups hidden"></div>
+          <ul id="roots-occurrences" class="words-occurrences"></ul>
+          <button type="button" id="roots-load-more" class="words-load-more hidden">Load more</button>
+        </div>
+        <details id="roots-pos-glossary" class="roots-pos-glossary">
+          <summary>POS tags (learn)</summary>
+          <p class="roots-pos-intro muted">Part-of-speech codes from the Quranic Arabic Corpus morphology.</p>
+          <div id="roots-pos-list" class="roots-pos-list"></div>
+        </details>
+        <p class="roots-attribution muted">
+          Morphology from <a href="https://corpus.quran.com" target="_blank" rel="noopener">Quranic Arabic Corpus</a>
+        </p>
+      </section>
+
+      <section id="view-stats" class="view hidden">
+        <h2 class="stats-heading">Quran statistics</h2>
+        <div id="stats-global" class="stats-grid"></div>
+        <h3 class="stats-subheading">Top words</h3>
+        <div class="stats-top-toolbar">
+          <select id="stats-top-field" aria-label="Top words field">
+            <option value="id">ID gloss (content)</option>
+            <option value="en">EN gloss (content)</option>
+            <option value="ar_norm">Arabic normalized</option>
+          </select>
+        </div>
+        <ol id="stats-top-words" class="stats-top-list"></ol>
+        <h3 class="stats-subheading">Top roots</h3>
+        <ol id="stats-top-roots" class="stats-top-list"></ol>
+        <h3 class="stats-subheading">Per surah</h3>
+        <div class="stats-table-wrap">
+          <table id="stats-surah-table" class="stats-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Ayahs</th>
+                <th>Words</th>
+                <th>Unique AR</th>
+                <th>Chars</th>
+                <th>Avg w/ayah</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="view-index" class="view hidden">
+        <div class="index-toolbar">
+          <select id="index-source" aria-label="Index source">
+            <option value="v2" selected>Indeks Tematik (v2)</option>
+            <option value="v1">Indeks Al-Quran Lengkap (v1)</option>
+          </select>
+          <label class="exact-toggle">
+            <input type="checkbox" id="index-exact">
+            Exact word
+          </label>
+        </div>
+        <nav id="index-breadcrumb" class="index-breadcrumb hidden" aria-label="Index navigation"></nav>
+        <p id="index-hint" class="index-hint">Select a topic from the sidebar.</p>
+        <div id="index-panel-subtopics" class="index-panel hidden"></div>
+        <div id="index-panel-ayahs" class="index-panel hidden"></div>
+      </section>
+
+      <section id="view-related" class="view hidden">
+        <div class="related-header">
+          <div>
+            <h2 id="related-title" class="related-title">Related ayahs</h2>
+            <p id="related-subtitle" class="related-subtitle muted"></p>
+          </div>
+          <label class="related-limit">
+            Show
+            <select id="related-limit" aria-label="Neighbor limit">
+              <option value="15">15</option>
+              <option value="25" selected>25</option>
+              <option value="40">40</option>
+              <option value="50">50</option>
+            </select>
+            neighbors
+          </label>
+        </div>
+        <p id="related-empty" class="related-empty hidden">No thematic neighbors for this ayah.</p>
+        <div id="related-layout" class="related-layout hidden">
+          <div id="graph-network" class="graph-network" aria-label="Ayah connection graph"></div>
+          <div class="related-list-wrap">
+            <p class="related-list-hint muted">Click a node or list item to explore.</p>
+            <ul id="related-list" class="related-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-hadith" class="view hidden">
+        <div class="hadith-toolbar">
+          <button type="button" id="hadith-prev" title="Previous hadith">‹</button>
+          <input type="text" id="hadith-ref-input" placeholder="bukhari:1" spellcheck="false">
+          <button type="button" id="hadith-go" title="Go">Go</button>
+          <button type="button" id="hadith-random" title="Random hadith">Rand</button>
+          <button type="button" id="hadith-next" title="Next hadith">›</button>
+        </div>
+        <div class="ayah-header">
+          <span id="hadith-ref" class="ref-badge">—</span>
+          <span id="hadith-book-name" class="surah-name">—</span>
+        </div>
+        <p id="hadith-arabic" class="ayah-arabic" dir="rtl" lang="ar"></p>
+        <div class="ayah-meta">
+          <div class="meta-block">
+            <span class="label">Indonesian</span>
+            <p id="hadith-id"></p>
+          </div>
+        </div>
+        <details id="hadith-search-panel" class="hadith-search-panel">
+          <summary>Search in hadith</summary>
+          <form id="hadith-search-form" class="search-form">
+            <input type="text" id="hadith-search-input" placeholder="e.g. shalat, puasa, iman" spellcheck="false">
+            <select id="hadith-search-book" aria-label="Limit to book">
+              <option value="">All books</option>
+            </select>
+            <label class="exact-toggle">
+              <input type="checkbox" id="hadith-search-exact">
+              Exact word
+            </label>
+            <button type="submit">Search</button>
+          </form>
+          <p id="hadith-search-summary" class="search-summary muted"></p>
+          <ul id="hadith-search-results" class="search-results"></ul>
+        </details>
+        <p id="hadith-unavailable" class="muted hidden">Hadith data missing. Run <code>python scripts/fetch_hadith.py</code>.</p>
+      </section>
+
+      <section id="view-search" class="view hidden">
+        <form id="search-form" class="search-form">
+          <input type="text" id="search-input" placeholder="e.g. R^hM, Rahmaan, rahmat, Maha Pengasih" spellcheck="false">
+          <select id="search-field" aria-label="Search field">
+            <option value="all">All</option>
+            <option value="id">ID ayah</option>
+            <option value="wbw_id">ID word</option>
+            <option value="my">My translit</option>
+            <option value="en">EN ayah</option>
+            <option value="wbw">WBW word</option>
+          </select>
+          <label class="exact-toggle">
+            <input type="checkbox" id="search-exact">
+            Exact word
+          </label>
+          <button type="submit">Search</button>
+        </form>
+        <p class="search-hint">Substring match by default. Searches transliteration and Indonesian translation. Enable “Exact word” for whole-token matches.</p>
+        <p id="search-summary" class="search-summary"></p>
+        <ul id="search-results" class="search-results"></ul>
+      </section>
+
+      <p id="error" class="error hidden" role="alert"></p>
+    </main>
+  </div>
+  <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

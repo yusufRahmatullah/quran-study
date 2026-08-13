@@ -1,0 +1,65 @@
+Third-party data
+================
+
+Original application code in this repository is MIT-licensed (see LICENSE).
+Bundled Quran, morphology, translation, and hadith data keep their upstream
+licenses. Do not treat those corpora as MIT.
+
+Quran text (Uthmani) and Indonesian translations
+------------------------------------------------
+Source: Tanzil Project — https://tanzil.net
+License: Creative Commons Attribution 3.0
+Files: raw/uthmani.min.txt, raw/id.indonesian.txt, raw/id.jalalayn.txt,
+       raw/id.muntakhab.txt, and derived processed/uthmani*.txt,
+       processed/indonesian.txt, processed/quran.json (Arabic + ID fields)
+
+Tanzil terms (verbatim):
+  Permission is granted to copy and distribute verbatim copies of this text,
+  but CHANGING IT IS NOT ALLOWED.
+
+  This Quran text can be used in any website or application, provided that
+  its source (Tanzil Project) is clearly indicated, and a link is made to
+  tanzil.net to enable users to keep track of changes.
+
+  This copyright notice shall be included in all verbatim copies of the text,
+  and shall be reproduced appropriately in all files derived from or
+  containing substantial portion of this text.
+
+  Please check updates at: http://tanzil.net/updates/
+
+Word-by-word glosses
+--------------------
+Source: Quran.com API v4 — https://api.quran.com
+Files: raw/wbw/*.json, processed/wbw.json, processed/wbw/
+
+Quranic Arabic Corpus (morphology / roots / treebank)
+-----------------------------------------------------
+Source: https://corpus.quran.com (v0.4), via
+        https://github.com/mustafa0x/quran-morphology
+License: GNU General Public License
+Files: raw/corpus/, processed/corpus/, processed/treebank/
+
+Full dependency syntax is not redistributed; the UI links each ayah to
+https://corpus.quran.com/treebank.jsp
+
+Hadith (Indonesian + Arabic)
+----------------------------
+Source: https://github.com/gadingnst/hadith-api
+License: MIT
+Files: processed/hadith/
+
+English phonetic transliteration
+--------------------------------
+Source: https://github.com/maqsats/Quran-Transliteration-
+Files: raw/translit_en.txt, processed/translit_en.txt
+
+Thematic index
+--------------
+v1: Indeks Al-Quran Lengkap (archive.org PDF extraction)
+v2: Tunas63 thematic groups — https://tunas63.wordpress.com/
+Files: raw/index_quran/, raw/index_quran_v2/, processed/index.json
+
+Mushaf page map
+---------------
+Source: https://api.alquran.cloud
+Files: processed/pages.json

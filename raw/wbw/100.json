@@ -1,0 +1,491 @@
+{
+  "chapter": 100,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "100:1",
+      "surah": 100,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْعَـٰدِيَـٰتِ",
+          "transliteration": "wal-ʿādiyāti",
+          "id": "demi yang berlari kencang",
+          "en": "By the racers"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ضَبْحًۭا",
+          "transliteration": "ḍabḥan",
+          "id": "terengah-engah",
+          "en": "panting"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:2",
+      "surah": 100,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَٱلْمُورِيَـٰتِ",
+          "transliteration": "fal-mūriyāti",
+          "id": "lalu yang memercikkan/terbitkan",
+          "en": "And the producers of sparks"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "قَدْحًۭا",
+          "transliteration": "qadḥan",
+          "id": "api",
+          "en": "striking"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:3",
+      "surah": 100,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَٱلْمُغِيرَٰتِ",
+          "transliteration": "fal-mughīrāti",
+          "id": "lalu yang menyerang",
+          "en": "And the chargers"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "صُبْحًۭا",
+          "transliteration": "ṣub'ḥan",
+          "id": "diwaktu subuh/pagi",
+          "en": "(at) dawn"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:4",
+      "surah": 100,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَأَثَرْنَ",
+          "transliteration": "fa-atharna",
+          "id": "lalu ia menerbangkan",
+          "en": "Then raise"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِهِۦ",
+          "transliteration": "bihi",
+          "id": "dengannya/karenanya",
+          "en": "thereby"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "نَقْعًۭا",
+          "transliteration": "naqʿan",
+          "id": "debu",
+          "en": "dust"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:5",
+      "surah": 100,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَوَسَطْنَ",
+          "transliteration": "fawasaṭna",
+          "id": "maka ia menyerbu ketengah",
+          "en": "Then penetrate (in the) center"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِهِۦ",
+          "transliteration": "bihi",
+          "id": "dengannya",
+          "en": "thereby"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "جَمْعًا",
+          "transliteration": "jamʿan",
+          "id": "kumpulan",
+          "en": "collectively"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:6",
+      "surah": 100,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sungguh",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "mankind"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لِرَبِّهِۦ",
+          "transliteration": "lirabbihi",
+          "id": "kepada Tuhannya",
+          "en": "to his Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَكَنُودٌۭ",
+          "transliteration": "lakanūdun",
+          "id": "sangat ingkar/tidak berterima kasih",
+          "en": "(is) surely ungrateful"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:7",
+      "surah": 100,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَإِنَّهُۥ",
+          "transliteration": "wa-innahu",
+          "id": "dan sesungguhnya ia",
+          "en": "And indeed, he"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "id": "atas",
+          "en": "on"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ذَٰلِكَ",
+          "transliteration": "dhālika",
+          "id": "yang demikian/itu",
+          "en": "that"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَشَهِيدٌۭ",
+          "transliteration": "lashahīdun",
+          "id": "benar-benar menyaksikan",
+          "en": "surely (is) a witness"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:8",
+      "surah": 100,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَإِنَّهُۥ",
+          "transliteration": "wa-innahu",
+          "id": "dan sesungguhnya dia",
+          "en": "And indeed he"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِحُبِّ",
+          "transliteration": "liḥubbi",
+          "id": "benar-benar cinta",
+          "en": "in (the) love"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْخَيْرِ",
+          "transliteration": "l-khayri",
+          "id": "kebaikan (harta)",
+          "en": "(of) wealth"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَشَدِيدٌ",
+          "transliteration": "lashadīdun",
+          "id": "sungguh sangat",
+          "en": "(is) surely intense"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:9",
+      "surah": 100,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "۞ أَفَلَا",
+          "transliteration": "afalā",
+          "id": "maka apakah tidak",
+          "en": "But does not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَعْلَمُ",
+          "transliteration": "yaʿlamu",
+          "id": "dia mengetahui",
+          "en": "he know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "بُعْثِرَ",
+          "transliteration": "buʿ'thira",
+          "id": "dibangkitkan",
+          "en": "will be scattered"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "(is) in"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ٱلْقُبُورِ",
+          "transliteration": "l-qubūri",
+          "id": "kubur",
+          "en": "the graves"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:10",
+      "surah": 100,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَحُصِّلَ",
+          "transliteration": "waḥuṣṣila",
+          "id": "dan dilahirkan",
+          "en": "And is made apparent"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "(is) in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلصُّدُورِ",
+          "transliteration": "l-ṣudūri",
+          "id": "dada",
+          "en": "the breasts"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "100:11",
+      "surah": 100,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَبَّهُم",
+          "transliteration": "rabbahum",
+          "id": "Tuhan mereka",
+          "en": "their Lord"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِهِمْ",
+          "transliteration": "bihim",
+          "id": "pada mereka",
+          "en": "about them"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَوْمَئِذٍۢ",
+          "transliteration": "yawma-idhin",
+          "id": "pada hari itu",
+          "en": "that Day"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "لَّخَبِيرٌۢ",
+          "transliteration": "lakhabīrun",
+          "id": "benar-benar Maha Mengetahui",
+          "en": "(is) surely All-Aware"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    }
+  ]
+}

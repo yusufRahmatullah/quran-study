@@ -1,0 +1,867 @@
+{
+  "chapter": 87,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "87:1",
+      "surah": 87,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "سَبِّحِ",
+          "transliteration": "sabbiḥi",
+          "id": "sucikanlah",
+          "en": "Glorify"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱسْمَ",
+          "transliteration": "is'ma",
+          "id": "nama",
+          "en": "(the) name"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْأَعْلَى",
+          "transliteration": "l-aʿlā",
+          "id": "Maha Tinggi",
+          "en": "the Most High"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:2",
+      "surah": 87,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "The One Who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "id": "Dia menciptakan",
+          "en": "created"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَسَوَّىٰ",
+          "transliteration": "fasawwā",
+          "id": "lalu Dia menyempurnakan",
+          "en": "then proportioned"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:3",
+      "surah": 87,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِى",
+          "transliteration": "wa-alladhī",
+          "id": "dan yang",
+          "en": "And the One Who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "قَدَّرَ",
+          "transliteration": "qaddara",
+          "id": "Dia menentukan",
+          "en": "measured"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَهَدَىٰ",
+          "transliteration": "fahadā",
+          "id": "lalu Dia memberi petunjuk",
+          "en": "then guided"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:4",
+      "surah": 87,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِىٓ",
+          "transliteration": "wa-alladhī",
+          "id": "dan yang",
+          "en": "And the One Who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَخْرَجَ",
+          "transliteration": "akhraja",
+          "id": "Dia keluarkan",
+          "en": "brings forth"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْمَرْعَىٰ",
+          "transliteration": "l-marʿā",
+          "id": "rumput-rumputan",
+          "en": "the pasture"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:5",
+      "surah": 87,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَجَعَلَهُۥ",
+          "transliteration": "fajaʿalahu",
+          "id": "lalu Dia jadikannya",
+          "en": "And then makes it"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "غُثَآءً",
+          "transliteration": "ghuthāan",
+          "id": "kering",
+          "en": "stubble"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَحْوَىٰ",
+          "transliteration": "aḥwā",
+          "id": "kehitam-hitaman",
+          "en": "dark"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:6",
+      "surah": 87,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "سَنُقْرِئُكَ",
+          "transliteration": "sanuq'ri-uka",
+          "id": "Kami bacakan kepadamu",
+          "en": "We will make you recite"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فَلَا",
+          "transliteration": "falā",
+          "id": "maka tidak",
+          "en": "so not"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تَنسَىٰٓ",
+          "transliteration": "tansā",
+          "id": "kamu lupa",
+          "en": "you will forget"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:7",
+      "surah": 87,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "Except"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "شَآءَ",
+          "transliteration": "shāa",
+          "id": "dikehendaki",
+          "en": "wills"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱللَّهُ ۚ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَعْلَمُ",
+          "transliteration": "yaʿlamu",
+          "id": "mengetahui",
+          "en": "knows"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ٱلْجَهْرَ",
+          "transliteration": "l-jahra",
+          "id": "terang",
+          "en": "the manifest"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and what"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "يَخْفَىٰ",
+          "transliteration": "yakhfā",
+          "id": "tersembunyi",
+          "en": "is hidden"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:8",
+      "surah": 87,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَنُيَسِّرُكَ",
+          "transliteration": "wanuyassiruka",
+          "id": "dan Kami memudahkan",
+          "en": "And We will ease you"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِلْيُسْرَىٰ",
+          "transliteration": "lil'yus'rā",
+          "id": "untuk kemudahan",
+          "en": "to the ease"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:9",
+      "surah": 87,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَذَكِّرْ",
+          "transliteration": "fadhakkir",
+          "id": "maka berilah peringatan",
+          "en": "So remind"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِن",
+          "transliteration": "in",
+          "id": "sesungguhnya",
+          "en": "if"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "نَّفَعَتِ",
+          "transliteration": "nafaʿati",
+          "id": "berguna",
+          "en": "benefits"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلذِّكْرَىٰ",
+          "transliteration": "l-dhik'rā",
+          "id": "peringatan",
+          "en": "the reminder"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:10",
+      "surah": 87,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "سَيَذَّكَّرُ",
+          "transliteration": "sayadhakkaru",
+          "id": "akan menerima peringatan",
+          "en": "He will pay heed "
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "orang yang",
+          "en": "(one) who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَخْشَىٰ",
+          "transliteration": "yakhshā",
+          "id": "ia takut",
+          "en": "fears (Allah)"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:11",
+      "surah": 87,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَيَتَجَنَّبُهَا",
+          "transliteration": "wayatajannabuhā",
+          "id": "dan akan menjauhi",
+          "en": "And will avoid it"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْأَشْقَى",
+          "transliteration": "l-ashqā",
+          "id": "orang yang celaka",
+          "en": "the wretched one"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:12",
+      "surah": 87,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "The one who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَصْلَى",
+          "transliteration": "yaṣlā",
+          "id": "ia akan masuk",
+          "en": "will burn"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلنَّارَ",
+          "transliteration": "l-nāra",
+          "id": "api/neraka",
+          "en": "(in) the Fire"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْكُبْرَىٰ",
+          "transliteration": "l-kub'rā",
+          "id": "yang besar",
+          "en": "[the] great"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:13",
+      "surah": 87,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ثُمَّ",
+          "transliteration": "thumma",
+          "id": "kemudian",
+          "en": "Then"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَمُوتُ",
+          "transliteration": "yamūtu",
+          "id": "ia mati",
+          "en": "he will die"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِيهَا",
+          "transliteration": "fīhā",
+          "id": "di dalamnya",
+          "en": "therein"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَحْيَىٰ",
+          "transliteration": "yaḥyā",
+          "id": "ia hidup",
+          "en": "will live"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:14",
+      "surah": 87,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "قَدْ",
+          "transliteration": "qad",
+          "id": "sungguh",
+          "en": "Certainly"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَفْلَحَ",
+          "transliteration": "aflaḥa",
+          "id": "beruntung",
+          "en": "has succeeded"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa/orang",
+          "en": "(one) who"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تَزَكَّىٰ",
+          "transliteration": "tazakkā",
+          "id": "dia membersihkan diri",
+          "en": "purifies (himself)"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:15",
+      "surah": 87,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَذَكَرَ",
+          "transliteration": "wadhakara",
+          "id": "dan dia mengingat",
+          "en": "And remembers"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱسْمَ",
+          "transliteration": "is'ma",
+          "id": "nama",
+          "en": "(the) name"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّهِۦ",
+          "transliteration": "rabbihi",
+          "id": "Tuhannya",
+          "en": "(of) his Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَصَلَّىٰ",
+          "transliteration": "faṣallā",
+          "id": "dan dia mendirikan sholat",
+          "en": "and prays"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:16",
+      "surah": 87,
+      "ayah": 16,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "بَلْ",
+          "transliteration": "bal",
+          "id": "bahkan/tetapi",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "تُؤْثِرُونَ",
+          "transliteration": "tu'thirūna",
+          "id": "kamu memilih",
+          "en": "You prefer"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْحَيَوٰةَ",
+          "transliteration": "l-ḥayata",
+          "id": "kehidupan",
+          "en": "the life"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلدُّنْيَا",
+          "transliteration": "l-dun'yā",
+          "id": "dunia",
+          "en": "(of) the world"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٦",
+          "transliteration": null,
+          "id": "(16)",
+          "en": "(16)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:17",
+      "surah": 87,
+      "ayah": 17,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْـَٔاخِرَةُ",
+          "transliteration": "wal-ākhiratu",
+          "id": "dan akherat",
+          "en": "While the Hereafter"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَيْرٌۭ",
+          "transliteration": "khayrun",
+          "id": "lebih baik",
+          "en": "(is) better"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَأَبْقَىٰٓ",
+          "transliteration": "wa-abqā",
+          "id": "dan lebih kekal",
+          "en": "and everlasting"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٧",
+          "transliteration": null,
+          "id": "(17)",
+          "en": "(17)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:18",
+      "surah": 87,
+      "ayah": 18,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sungguh",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "هَـٰذَا",
+          "transliteration": "hādhā",
+          "id": "ini",
+          "en": "this"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَفِى",
+          "transliteration": "lafī",
+          "id": "benar-benar dalam",
+          "en": "surely (is) in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلصُّحُفِ",
+          "transliteration": "l-ṣuḥufi",
+          "id": "kitab-kitab",
+          "en": "the Scriptures"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْأُولَىٰ",
+          "transliteration": "l-ūlā",
+          "id": "terdahulu",
+          "en": "[the] former"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١٨",
+          "transliteration": null,
+          "id": "(18)",
+          "en": "(18)"
+        }
+      ]
+    },
+    {
+      "verse_key": "87:19",
+      "surah": 87,
+      "ayah": 19,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "صُحُفِ",
+          "transliteration": "ṣuḥufi",
+          "id": "kitab",
+          "en": "(The) Scriptures"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِبْرَٰهِيمَ",
+          "transliteration": "ib'rāhīma",
+          "id": "Ibrahim",
+          "en": "(of) Ibrahim"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَمُوسَىٰ",
+          "transliteration": "wamūsā",
+          "id": "dan Musa",
+          "en": "and Musa"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٩",
+          "transliteration": null,
+          "id": "(19)",
+          "en": "(19)"
+        }
+      ]
+    }
+  ]
+}

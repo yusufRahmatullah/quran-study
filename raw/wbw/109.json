@@ -1,0 +1,304 @@
+{
+  "chapter": 109,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "109:1",
+      "surah": 109,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "قُلْ",
+          "transliteration": "qul",
+          "id": "katakanlah",
+          "en": "Say"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَـٰٓأَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "id": "wahai",
+          "en": "O"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْكَـٰفِرُونَ",
+          "transliteration": "l-kāfirūna",
+          "id": "orang-orang kafir",
+          "en": "disbelievers"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "109:2",
+      "surah": 109,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَآ",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَعْبُدُ",
+          "transliteration": "aʿbudu",
+          "id": "aku menyembah",
+          "en": "I worship"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تَعْبُدُونَ",
+          "transliteration": "taʿbudūna",
+          "id": "kamu sembah",
+          "en": "you worship"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "109:3",
+      "surah": 109,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَآ",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَنتُمْ",
+          "transliteration": "antum",
+          "id": "kamu",
+          "en": "you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَـٰبِدُونَ",
+          "transliteration": "ʿābidūna",
+          "id": "menyembah",
+          "en": "(are) worshippers"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَآ",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "(of) what"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَعْبُدُ",
+          "transliteration": "aʿbudu",
+          "id": "aku sembah",
+          "en": "I worship"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "109:4",
+      "surah": 109,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَآ",
+          "transliteration": "walā",
+          "id": "dan bukanlah",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَنَا۠",
+          "transliteration": "anā",
+          "id": "aku",
+          "en": "I am"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَابِدٌۭ",
+          "transliteration": "ʿābidun",
+          "id": "menjadi penyembah",
+          "en": "a worshipper"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَّا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "(of) what"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "عَبَدتُّمْ",
+          "transliteration": "ʿabadttum",
+          "id": "kamu sembah",
+          "en": "you worship"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "109:5",
+      "surah": 109,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَآ",
+          "transliteration": "walā",
+          "id": "dan bukanlah",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَنتُمْ",
+          "transliteration": "antum",
+          "id": "kamu",
+          "en": "you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَـٰبِدُونَ",
+          "transliteration": "ʿābidūna",
+          "id": "menyembah",
+          "en": "(are) worshippers"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَآ",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "(of) what"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَعْبُدُ",
+          "transliteration": "aʿbudu",
+          "id": "aku sembah",
+          "en": "I worship"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "109:6",
+      "surah": 109,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَكُمْ",
+          "transliteration": "lakum",
+          "id": "bagi kalian",
+          "en": "For you"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "دِينُكُمْ",
+          "transliteration": "dīnukum",
+          "id": "agamamu",
+          "en": "(is) your religion"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَلِىَ",
+          "transliteration": "waliya",
+          "id": "bagiku",
+          "en": "and for me"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "دِينِ",
+          "transliteration": "dīni",
+          "id": "agamaku",
+          "en": "(is) my religion"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    }
+  ]
+}

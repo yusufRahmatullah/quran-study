@@ -1,0 +1,962 @@
+{
+  "chapter": 90,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "90:1",
+      "surah": 90,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَآ",
+          "transliteration": "lā",
+          "id": "sungguh",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أُقْسِمُ",
+          "transliteration": "uq'simu",
+          "id": "Aku bersumpah",
+          "en": "I swear"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِهَـٰذَا",
+          "transliteration": "bihādhā",
+          "id": "dengan ini",
+          "en": "by this"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْبَلَدِ",
+          "transliteration": "l-baladi",
+          "id": "negeri",
+          "en": "city"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:2",
+      "surah": 90,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَنتَ",
+          "transliteration": "wa-anta",
+          "id": "dan kamu",
+          "en": "And you"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "حِلٌّۢ",
+          "transliteration": "ḥillun",
+          "id": "halal/bertempat",
+          "en": "(are) free (to dwell)"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِهَـٰذَا",
+          "transliteration": "bihādhā",
+          "id": "dengan ini",
+          "en": "in this"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْبَلَدِ",
+          "transliteration": "l-baladi",
+          "id": "negeri",
+          "en": "city"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:3",
+      "surah": 90,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَوَالِدٍۢ",
+          "transliteration": "wawālidin",
+          "id": "demi bapak",
+          "en": "And the begetter"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and what"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَلَدَ",
+          "transliteration": "walada",
+          "id": "ia lahirkan (anak)",
+          "en": "he begot"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:4",
+      "surah": 90,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَقَدْ",
+          "transliteration": "laqad",
+          "id": "sesungguhnya",
+          "en": "Certainly"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَلَقْنَا",
+          "transliteration": "khalaqnā",
+          "id": "Kami telah menciptakan",
+          "en": "We have created"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "man"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "(to be) in"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "كَبَدٍ",
+          "transliteration": "kabadin",
+          "id": "susah payah",
+          "en": "hardship"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:5",
+      "surah": 90,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَيَحْسَبُ",
+          "transliteration": "ayaḥsabu",
+          "id": "apakah (manusia) menyangka",
+          "en": "Does he think"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَن",
+          "transliteration": "an",
+          "id": "bahwa",
+          "en": "that"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَّن",
+          "transliteration": "lan",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَقْدِرَ",
+          "transliteration": "yaqdira",
+          "id": "berkuasa",
+          "en": "has power"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "عَلَيْهِ",
+          "transliteration": "ʿalayhi",
+          "id": "atasnya",
+          "en": "over him"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "أَحَدٌۭ",
+          "transliteration": "aḥadun",
+          "id": "seseorang/satu",
+          "en": "anyone"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:6",
+      "surah": 90,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَقُولُ",
+          "transliteration": "yaqūlu",
+          "id": "ia berkata",
+          "en": "He will say"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَهْلَكْتُ",
+          "transliteration": "ahlaktu",
+          "id": "aku telah binasakan/habiskan",
+          "en": "I have squandered"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَالًۭا",
+          "transliteration": "mālan",
+          "id": "harta",
+          "en": "wealth"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لُّبَدًا",
+          "transliteration": "lubadan",
+          "id": "banyak",
+          "en": "abundant"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:7",
+      "surah": 90,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَيَحْسَبُ",
+          "transliteration": "ayaḥsabu",
+          "id": "apakah ia menyangka",
+          "en": "Does he think"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَن",
+          "transliteration": "an",
+          "id": "bahwa",
+          "en": "that"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَّمْ",
+          "transliteration": "lam",
+          "id": "tidak",
+          "en": "not"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَرَهُۥٓ",
+          "transliteration": "yarahu",
+          "id": "berkuasa",
+          "en": "sees him"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَحَدٌ",
+          "transliteration": "aḥadun",
+          "id": "seorang/satu",
+          "en": "anyone"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:8",
+      "surah": 90,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَمْ",
+          "transliteration": "alam",
+          "id": "bukankah",
+          "en": "Have not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "نَجْعَل",
+          "transliteration": "najʿal",
+          "id": "Kami jadikan",
+          "en": "We made"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَّهُۥ",
+          "transliteration": "lahu",
+          "id": "baginya",
+          "en": "for him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَيْنَيْنِ",
+          "transliteration": "ʿaynayni",
+          "id": "dua buah mata",
+          "en": "two eyes"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:9",
+      "surah": 90,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلِسَانًۭا",
+          "transliteration": "walisānan",
+          "id": "dan lisan/lidah",
+          "en": "And a tongue"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَشَفَتَيْنِ",
+          "transliteration": "washafatayni",
+          "id": "dan dua buah bibir",
+          "en": "and two lips"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:10",
+      "surah": 90,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَهَدَيْنَـٰهُ",
+          "transliteration": "wahadaynāhu",
+          "id": "dan Kami telah tunjukannya",
+          "en": "And shown him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلنَّجْدَيْنِ",
+          "transliteration": "l-najdayni",
+          "id": "dua jalan",
+          "en": "the two ways"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:11",
+      "surah": 90,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَلَا",
+          "transliteration": "falā",
+          "id": "maka/tetapi tidak",
+          "en": "But not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱقْتَحَمَ",
+          "transliteration": "iq'taḥama",
+          "id": "ia menempuh",
+          "en": "he has attempted"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْعَقَبَةَ",
+          "transliteration": "l-ʿaqabata",
+          "id": "pendakian/mendaki",
+          "en": "the steep path"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:12",
+      "surah": 90,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "da apakah",
+          "en": "And what"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَدْرَىٰكَ",
+          "transliteration": "adrāka",
+          "id": "kamu tahu",
+          "en": "can make you know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْعَقَبَةُ",
+          "transliteration": "l-ʿaqabatu",
+          "id": "pendakian itu",
+          "en": "the steep path (is)"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:13",
+      "surah": 90,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَكُّ",
+          "transliteration": "fakku",
+          "id": "memerdekakan",
+          "en": "(It is) freeing"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَقَبَةٍ",
+          "transliteration": "raqabatin",
+          "id": "budak",
+          "en": "a neck"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:14",
+      "surah": 90,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَوْ",
+          "transliteration": "aw",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِطْعَـٰمٌۭ",
+          "transliteration": "iṭ'ʿāmun",
+          "id": "memberi makan",
+          "en": "feeding"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَوْمٍۢ",
+          "transliteration": "yawmin",
+          "id": "hari",
+          "en": "a day"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ذِى",
+          "transliteration": "dhī",
+          "id": "mempunyai",
+          "en": "of"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مَسْغَبَةٍۢ",
+          "transliteration": "masghabatin",
+          "id": "kelaparan",
+          "en": "severe hunger"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:15",
+      "surah": 90,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَتِيمًۭا",
+          "transliteration": "yatīman",
+          "id": "anak yatim",
+          "en": "An orphan"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ذَا",
+          "transliteration": "dhā",
+          "id": "mempunyai",
+          "en": "of"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَقْرَبَةٍ",
+          "transliteration": "maqrabatin",
+          "id": "dekat/kerabat",
+          "en": "near relationship"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:16",
+      "surah": 90,
+      "ayah": 16,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَوْ",
+          "transliteration": "aw",
+          "id": "atau",
+          "en": "Or"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مِسْكِينًۭا",
+          "transliteration": "mis'kīnan",
+          "id": "orang miskin",
+          "en": "a needy person"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ذَا",
+          "transliteration": "dhā",
+          "id": "mempunyai",
+          "en": "in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَتْرَبَةٍۢ",
+          "transliteration": "matrabatin",
+          "id": "sangat payah/melarat",
+          "en": "misery"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٦",
+          "transliteration": null,
+          "id": "(16)",
+          "en": "(16)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:17",
+      "surah": 90,
+      "ayah": 17,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ثُمَّ",
+          "transliteration": "thumma",
+          "id": "kemudian",
+          "en": "Then"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَانَ",
+          "transliteration": "kāna",
+          "id": "adalah ia",
+          "en": "he is"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِنَ",
+          "transliteration": "mina",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believe"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "وَتَوَاصَوْا۟",
+          "transliteration": "watawāṣaw",
+          "id": "dan mereka saling berwasiat/berpesan",
+          "en": "and enjoin (each other)"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "بِٱلصَّبْرِ",
+          "transliteration": "bil-ṣabri",
+          "id": "dengan kesabaran",
+          "en": "to patience"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَتَوَاصَوْا۟",
+          "transliteration": "watawāṣaw",
+          "id": "dan mereka saling berwasiat/berpesan",
+          "en": "and enjoin (each other)"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "بِٱلْمَرْحَمَةِ",
+          "transliteration": "bil-marḥamati",
+          "id": "dengan kasih-sayang",
+          "en": "to compassion"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "١٧",
+          "transliteration": null,
+          "id": "(17)",
+          "en": "(17)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:18",
+      "surah": 90,
+      "ayah": 18,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أُو۟لَـٰٓئِكَ",
+          "transliteration": "ulāika",
+          "id": "mereka itu",
+          "en": "Those"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَصْحَـٰبُ",
+          "transliteration": "aṣḥābu",
+          "id": "golongan",
+          "en": "(are the) companions"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْمَيْمَنَةِ",
+          "transliteration": "l-maymanati",
+          "id": "kanan",
+          "en": "(of) the right (hand)"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٨",
+          "transliteration": null,
+          "id": "(18)",
+          "en": "(18)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:19",
+      "surah": 90,
+      "ayah": 19,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "id": "dan orang-orang yang",
+          "en": "But those who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَفَرُوا۟",
+          "transliteration": "kafarū",
+          "id": "kafir/ingkar",
+          "en": "disbelieve"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِـَٔايَـٰتِنَا",
+          "transliteration": "biāyātinā",
+          "id": "dengan ayat-ayat Kami",
+          "en": "in Our Verses"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "هُمْ",
+          "transliteration": "hum",
+          "id": "mereka",
+          "en": "they"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَصْحَـٰبُ",
+          "transliteration": "aṣḥābu",
+          "id": "golongan",
+          "en": "(are the) companions"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلْمَشْـَٔمَةِ",
+          "transliteration": "l-mashamati",
+          "id": "kiri",
+          "en": "(of) the left (hand)"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١٩",
+          "transliteration": null,
+          "id": "(19)",
+          "en": "(19)"
+        }
+      ]
+    },
+    {
+      "verse_key": "90:20",
+      "surah": 90,
+      "ayah": 20,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "id": "atas/untuk mereka",
+          "en": "Over them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "نَارٌۭ",
+          "transliteration": "nārun",
+          "id": "api/neraka",
+          "en": "(will be the) Fire"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مُّؤْصَدَةٌۢ",
+          "transliteration": "mu'ṣadatun",
+          "id": "tertutup rapat",
+          "en": "closed in"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢٠",
+          "transliteration": null,
+          "id": "(20)",
+          "en": "(20)"
+        }
+      ]
+    }
+  ]
+}

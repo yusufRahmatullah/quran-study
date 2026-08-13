@@ -1,0 +1,2080 @@
+{
+  "global": {
+    "surah_count": 114,
+    "ayah_count": 6236,
+    "word_tokens": 77429,
+    "unique_ar": 21295,
+    "unique_ar_norm": 14638,
+    "unique_id_gloss": 20261,
+    "unique_en_gloss": 21949,
+    "chars_ar": 721461,
+    "chars_ar_no_diacritics": 326634,
+    "avg_words_per_ayah": 12.4,
+    "min_words_per_ayah": 1,
+    "max_words_per_ayah": 128,
+    "longest_ayah": {
+      "surah": 2,
+      "ayah": 282,
+      "words": 128
+    },
+    "shortest_ayah": {
+      "surah": 2,
+      "ayah": 1,
+      "words": 1
+    }
+  },
+  "surahs": [
+    {
+      "surah": 1,
+      "ayah_count": 7,
+      "word_tokens": 29,
+      "unique_ar": 26,
+      "unique_ar_norm": 26,
+      "chars": 303,
+      "chars_no_diac": 143,
+      "avg_words_per_ayah": 4.1
+    },
+    {
+      "surah": 2,
+      "ayah_count": 286,
+      "word_tokens": 6116,
+      "unique_ar": 2898,
+      "unique_ar_norm": 2253,
+      "chars": 57348,
+      "chars_no_diac": 25936,
+      "avg_words_per_ayah": 21.4
+    },
+    {
+      "surah": 3,
+      "ayah_count": 200,
+      "word_tokens": 3481,
+      "unique_ar": 1817,
+      "unique_ar_norm": 1454,
+      "chars": 32654,
+      "chars_no_diac": 14783,
+      "avg_words_per_ayah": 17.4
+    },
+    {
+      "surah": 4,
+      "ayah_count": 176,
+      "word_tokens": 3747,
+      "unique_ar": 1889,
+      "unique_ar_norm": 1499,
+      "chars": 35469,
+      "chars_no_diac": 16138,
+      "avg_words_per_ayah": 21.3
+    },
+    {
+      "surah": 5,
+      "ayah_count": 120,
+      "word_tokens": 2804,
+      "unique_ar": 1544,
+      "unique_ar_norm": 1244,
+      "chars": 26388,
+      "chars_no_diac": 12045,
+      "avg_words_per_ayah": 23.4
+    },
+    {
+      "surah": 6,
+      "ayah_count": 165,
+      "word_tokens": 3050,
+      "unique_ar": 1689,
+      "unique_ar_norm": 1344,
+      "chars": 28020,
+      "chars_no_diac": 12578,
+      "avg_words_per_ayah": 18.5
+    },
+    {
+      "surah": 7,
+      "ayah_count": 206,
+      "word_tokens": 3320,
+      "unique_ar": 1901,
+      "unique_ar_norm": 1545,
+      "chars": 31275,
+      "chars_no_diac": 14233,
+      "avg_words_per_ayah": 16.1
+    },
+    {
+      "surah": 8,
+      "ayah_count": 75,
+      "word_tokens": 1233,
+      "unique_ar": 762,
+      "unique_ar_norm": 634,
+      "chars": 11783,
+      "chars_no_diac": 5355,
+      "avg_words_per_ayah": 16.4
+    },
+    {
+      "surah": 9,
+      "ayah_count": 129,
+      "word_tokens": 2498,
+      "unique_ar": 1400,
+      "unique_ar_norm": 1113,
+      "chars": 24076,
+      "chars_no_diac": 11018,
+      "avg_words_per_ayah": 19.4
+    },
+    {
+      "surah": 10,
+      "ayah_count": 109,
+      "word_tokens": 1833,
+      "unique_ar": 1074,
+      "unique_ar_norm": 880,
+      "chars": 16645,
+      "chars_no_diac": 7499,
+      "avg_words_per_ayah": 16.8
+    },
+    {
+      "surah": 11,
+      "ayah_count": 123,
+      "word_tokens": 1917,
+      "unique_ar": 1158,
+      "unique_ar_norm": 934,
+      "chars": 17203,
+      "chars_no_diac": 7721,
+      "avg_words_per_ayah": 15.6
+    },
+    {
+      "surah": 12,
+      "ayah_count": 111,
+      "word_tokens": 1777,
+      "unique_ar": 1108,
+      "unique_ar_norm": 915,
+      "chars": 16021,
+      "chars_no_diac": 7220,
+      "avg_words_per_ayah": 16.0
+    },
+    {
+      "surah": 13,
+      "ayah_count": 43,
+      "word_tokens": 853,
+      "unique_ar": 601,
+      "unique_ar_norm": 506,
+      "chars": 7824,
+      "chars_no_diac": 3513,
+      "avg_words_per_ayah": 19.8
+    },
+    {
+      "surah": 14,
+      "ayah_count": 52,
+      "word_tokens": 830,
+      "unique_ar": 596,
+      "unique_ar_norm": 503,
+      "chars": 7788,
+      "chars_no_diac": 3504,
+      "avg_words_per_ayah": 16.0
+    },
+    {
+      "surah": 15,
+      "ayah_count": 99,
+      "word_tokens": 655,
+      "unique_ar": 477,
+      "unique_ar_norm": 426,
+      "chars": 6259,
+      "chars_no_diac": 2838,
+      "avg_words_per_ayah": 6.6
+    },
+    {
+      "surah": 16,
+      "ayah_count": 128,
+      "word_tokens": 1844,
+      "unique_ar": 1085,
+      "unique_ar_norm": 915,
+      "chars": 17178,
+      "chars_no_diac": 7756,
+      "avg_words_per_ayah": 14.4
+    },
+    {
+      "surah": 17,
+      "ayah_count": 111,
+      "word_tokens": 1556,
+      "unique_ar": 1027,
+      "unique_ar_norm": 883,
+      "chars": 14372,
+      "chars_no_diac": 6561,
+      "avg_words_per_ayah": 14.0
+    },
+    {
+      "surah": 18,
+      "ayah_count": 110,
+      "word_tokens": 1579,
+      "unique_ar": 1066,
+      "unique_ar_norm": 906,
+      "chars": 14325,
+      "chars_no_diac": 6496,
+      "avg_words_per_ayah": 14.4
+    },
+    {
+      "surah": 19,
+      "ayah_count": 98,
+      "word_tokens": 961,
+      "unique_ar": 673,
+      "unique_ar_norm": 585,
+      "chars": 8614,
+      "chars_no_diac": 3863,
+      "avg_words_per_ayah": 9.8
+    },
+    {
+      "surah": 20,
+      "ayah_count": 135,
+      "word_tokens": 1335,
+      "unique_ar": 929,
+      "unique_ar_norm": 807,
+      "chars": 11805,
+      "chars_no_diac": 5335,
+      "avg_words_per_ayah": 9.9
+    },
+    {
+      "surah": 21,
+      "ayah_count": 112,
+      "word_tokens": 1169,
+      "unique_ar": 797,
+      "unique_ar_norm": 670,
+      "chars": 10990,
+      "chars_no_diac": 4977,
+      "avg_words_per_ayah": 10.4
+    },
+    {
+      "surah": 22,
+      "ayah_count": 78,
+      "word_tokens": 1274,
+      "unique_ar": 808,
+      "unique_ar_norm": 687,
+      "chars": 11605,
+      "chars_no_diac": 5251,
+      "avg_words_per_ayah": 16.3
+    },
+    {
+      "surah": 23,
+      "ayah_count": 118,
+      "word_tokens": 1050,
+      "unique_ar": 712,
+      "unique_ar_norm": 617,
+      "chars": 9755,
+      "chars_no_diac": 4412,
+      "avg_words_per_ayah": 8.9
+    },
+    {
+      "surah": 24,
+      "ayah_count": 64,
+      "word_tokens": 1316,
+      "unique_ar": 806,
+      "unique_ar_norm": 672,
+      "chars": 12519,
+      "chars_no_diac": 5678,
+      "avg_words_per_ayah": 20.6
+    },
+    {
+      "surah": 25,
+      "ayah_count": 77,
+      "word_tokens": 893,
+      "unique_ar": 650,
+      "unique_ar_norm": 571,
+      "chars": 8356,
+      "chars_no_diac": 3827,
+      "avg_words_per_ayah": 11.6
+    },
+    {
+      "surah": 26,
+      "ayah_count": 227,
+      "word_tokens": 1318,
+      "unique_ar": 748,
+      "unique_ar_norm": 640,
+      "chars": 12671,
+      "chars_no_diac": 5560,
+      "avg_words_per_ayah": 5.8
+    },
+    {
+      "surah": 27,
+      "ayah_count": 93,
+      "word_tokens": 1151,
+      "unique_ar": 787,
+      "unique_ar_norm": 673,
+      "chars": 10578,
+      "chars_no_diac": 4738,
+      "avg_words_per_ayah": 12.4
+    },
+    {
+      "surah": 28,
+      "ayah_count": 88,
+      "word_tokens": 1430,
+      "unique_ar": 935,
+      "unique_ar_norm": 783,
+      "chars": 12974,
+      "chars_no_diac": 5859,
+      "avg_words_per_ayah": 16.2
+    },
+    {
+      "surah": 29,
+      "ayah_count": 69,
+      "word_tokens": 976,
+      "unique_ar": 663,
+      "unique_ar_norm": 571,
+      "chars": 9292,
+      "chars_no_diac": 4254,
+      "avg_words_per_ayah": 14.1
+    },
+    {
+      "surah": 30,
+      "ayah_count": 60,
+      "word_tokens": 817,
+      "unique_ar": 544,
+      "unique_ar_norm": 451,
+      "chars": 7569,
+      "chars_no_diac": 3427,
+      "avg_words_per_ayah": 13.6
+    },
+    {
+      "surah": 31,
+      "ayah_count": 34,
+      "word_tokens": 546,
+      "unique_ar": 397,
+      "unique_ar_norm": 337,
+      "chars": 4729,
+      "chars_no_diac": 2141,
+      "avg_words_per_ayah": 16.1
+    },
+    {
+      "surah": 32,
+      "ayah_count": 30,
+      "word_tokens": 372,
+      "unique_ar": 304,
+      "unique_ar_norm": 278,
+      "chars": 3403,
+      "chars_no_diac": 1544,
+      "avg_words_per_ayah": 12.4
+    },
+    {
+      "surah": 33,
+      "ayah_count": 73,
+      "word_tokens": 1287,
+      "unique_ar": 797,
+      "unique_ar_norm": 686,
+      "chars": 12410,
+      "chars_no_diac": 5691,
+      "avg_words_per_ayah": 17.6
+    },
+    {
+      "surah": 34,
+      "ayah_count": 54,
+      "word_tokens": 883,
+      "unique_ar": 598,
+      "unique_ar_norm": 508,
+      "chars": 7889,
+      "chars_no_diac": 3548,
+      "avg_words_per_ayah": 16.4
+    },
+    {
+      "surah": 35,
+      "ayah_count": 45,
+      "word_tokens": 775,
+      "unique_ar": 551,
+      "unique_ar_norm": 480,
+      "chars": 7069,
+      "chars_no_diac": 3199,
+      "avg_words_per_ayah": 17.2
+    },
+    {
+      "surah": 36,
+      "ayah_count": 83,
+      "word_tokens": 725,
+      "unique_ar": 529,
+      "unique_ar_norm": 453,
+      "chars": 6725,
+      "chars_no_diac": 3031,
+      "avg_words_per_ayah": 8.7
+    },
+    {
+      "surah": 37,
+      "ayah_count": 182,
+      "word_tokens": 860,
+      "unique_ar": 592,
+      "unique_ar_norm": 530,
+      "chars": 8321,
+      "chars_no_diac": 3829,
+      "avg_words_per_ayah": 4.7
+    },
+    {
+      "surah": 38,
+      "ayah_count": 88,
+      "word_tokens": 733,
+      "unique_ar": 550,
+      "unique_ar_norm": 471,
+      "chars": 6597,
+      "chars_no_diac": 3021,
+      "avg_words_per_ayah": 8.3
+    },
+    {
+      "surah": 39,
+      "ayah_count": 75,
+      "word_tokens": 1172,
+      "unique_ar": 761,
+      "unique_ar_norm": 632,
+      "chars": 10632,
+      "chars_no_diac": 4806,
+      "avg_words_per_ayah": 15.6
+    },
+    {
+      "surah": 40,
+      "ayah_count": 85,
+      "word_tokens": 1219,
+      "unique_ar": 779,
+      "unique_ar_norm": 657,
+      "chars": 11093,
+      "chars_no_diac": 5057,
+      "avg_words_per_ayah": 14.3
+    },
+    {
+      "surah": 41,
+      "ayah_count": 54,
+      "word_tokens": 794,
+      "unique_ar": 594,
+      "unique_ar_norm": 506,
+      "chars": 7376,
+      "chars_no_diac": 3328,
+      "avg_words_per_ayah": 14.7
+    },
+    {
+      "surah": 42,
+      "ayah_count": 53,
+      "word_tokens": 860,
+      "unique_ar": 555,
+      "unique_ar_norm": 458,
+      "chars": 7776,
+      "chars_no_diac": 3477,
+      "avg_words_per_ayah": 16.2
+    },
+    {
+      "surah": 43,
+      "ayah_count": 89,
+      "word_tokens": 830,
+      "unique_ar": 624,
+      "unique_ar_norm": 538,
+      "chars": 7901,
+      "chars_no_diac": 3554,
+      "avg_words_per_ayah": 9.3
+    },
+    {
+      "surah": 44,
+      "ayah_count": 59,
+      "word_tokens": 346,
+      "unique_ar": 282,
+      "unique_ar_norm": 239,
+      "chars": 3255,
+      "chars_no_diac": 1454,
+      "avg_words_per_ayah": 5.9
+    },
+    {
+      "surah": 45,
+      "ayah_count": 37,
+      "word_tokens": 488,
+      "unique_ar": 365,
+      "unique_ar_norm": 312,
+      "chars": 4484,
+      "chars_no_diac": 2037,
+      "avg_words_per_ayah": 13.2
+    },
+    {
+      "surah": 46,
+      "ayah_count": 35,
+      "word_tokens": 643,
+      "unique_ar": 482,
+      "unique_ar_norm": 410,
+      "chars": 5817,
+      "chars_no_diac": 2628,
+      "avg_words_per_ayah": 18.4
+    },
+    {
+      "surah": 47,
+      "ayah_count": 38,
+      "word_tokens": 539,
+      "unique_ar": 379,
+      "unique_ar_norm": 336,
+      "chars": 5291,
+      "chars_no_diac": 2402,
+      "avg_words_per_ayah": 14.2
+    },
+    {
+      "surah": 48,
+      "ayah_count": 29,
+      "word_tokens": 560,
+      "unique_ar": 412,
+      "unique_ar_norm": 361,
+      "chars": 5454,
+      "chars_no_diac": 2487,
+      "avg_words_per_ayah": 19.3
+    },
+    {
+      "surah": 49,
+      "ayah_count": 18,
+      "word_tokens": 347,
+      "unique_ar": 248,
+      "unique_ar_norm": 214,
+      "chars": 3334,
+      "chars_no_diac": 1516,
+      "avg_words_per_ayah": 19.3
+    },
+    {
+      "surah": 50,
+      "ayah_count": 45,
+      "word_tokens": 373,
+      "unique_ar": 312,
+      "unique_ar_norm": 278,
+      "chars": 3324,
+      "chars_no_diac": 1490,
+      "avg_words_per_ayah": 8.3
+    },
+    {
+      "surah": 51,
+      "ayah_count": 60,
+      "word_tokens": 360,
+      "unique_ar": 298,
+      "unique_ar_norm": 263,
+      "chars": 3376,
+      "chars_no_diac": 1525,
+      "avg_words_per_ayah": 6.0
+    },
+    {
+      "surah": 52,
+      "ayah_count": 49,
+      "word_tokens": 312,
+      "unique_ar": 260,
+      "unique_ar_norm": 236,
+      "chars": 2977,
+      "chars_no_diac": 1309,
+      "avg_words_per_ayah": 6.4
+    },
+    {
+      "surah": 53,
+      "ayah_count": 62,
+      "word_tokens": 360,
+      "unique_ar": 277,
+      "unique_ar_norm": 244,
+      "chars": 3153,
+      "chars_no_diac": 1423,
+      "avg_words_per_ayah": 5.8
+    },
+    {
+      "surah": 54,
+      "ayah_count": 55,
+      "word_tokens": 342,
+      "unique_ar": 256,
+      "unique_ar_norm": 230,
+      "chars": 3261,
+      "chars_no_diac": 1463,
+      "avg_words_per_ayah": 6.2
+    },
+    {
+      "surah": 55,
+      "ayah_count": 78,
+      "word_tokens": 351,
+      "unique_ar": 191,
+      "unique_ar_norm": 176,
+      "chars": 3588,
+      "chars_no_diac": 1590,
+      "avg_words_per_ayah": 4.5
+    },
+    {
+      "surah": 56,
+      "ayah_count": 96,
+      "word_tokens": 379,
+      "unique_ar": 289,
+      "unique_ar_norm": 269,
+      "chars": 3945,
+      "chars_no_diac": 1731,
+      "avg_words_per_ayah": 3.9
+    },
+    {
+      "surah": 57,
+      "ayah_count": 29,
+      "word_tokens": 574,
+      "unique_ar": 425,
+      "unique_ar_norm": 361,
+      "chars": 5474,
+      "chars_no_diac": 2508,
+      "avg_words_per_ayah": 19.8
+    },
+    {
+      "surah": 58,
+      "ayah_count": 22,
+      "word_tokens": 472,
+      "unique_ar": 322,
+      "unique_ar_norm": 270,
+      "chars": 4441,
+      "chars_no_diac": 2014,
+      "avg_words_per_ayah": 21.5
+    },
+    {
+      "surah": 59,
+      "ayah_count": 24,
+      "word_tokens": 445,
+      "unique_ar": 328,
+      "unique_ar_norm": 296,
+      "chars": 4251,
+      "chars_no_diac": 1948,
+      "avg_words_per_ayah": 18.5
+    },
+    {
+      "surah": 60,
+      "ayah_count": 13,
+      "word_tokens": 348,
+      "unique_ar": 266,
+      "unique_ar_norm": 237,
+      "chars": 3412,
+      "chars_no_diac": 1545,
+      "avg_words_per_ayah": 26.8
+    },
+    {
+      "surah": 61,
+      "ayah_count": 14,
+      "word_tokens": 221,
+      "unique_ar": 173,
+      "unique_ar_norm": 154,
+      "chars": 2084,
+      "chars_no_diac": 951,
+      "avg_words_per_ayah": 15.8
+    },
+    {
+      "surah": 62,
+      "ayah_count": 11,
+      "word_tokens": 175,
+      "unique_ar": 143,
+      "unique_ar_norm": 132,
+      "chars": 1637,
+      "chars_no_diac": 757,
+      "avg_words_per_ayah": 15.9
+    },
+    {
+      "surah": 63,
+      "ayah_count": 11,
+      "word_tokens": 180,
+      "unique_ar": 152,
+      "unique_ar_norm": 137,
+      "chars": 1762,
+      "chars_no_diac": 791,
+      "avg_words_per_ayah": 16.4
+    },
+    {
+      "surah": 64,
+      "ayah_count": 18,
+      "word_tokens": 241,
+      "unique_ar": 202,
+      "unique_ar_norm": 181,
+      "chars": 2349,
+      "chars_no_diac": 1076,
+      "avg_words_per_ayah": 13.4
+    },
+    {
+      "surah": 65,
+      "ayah_count": 12,
+      "word_tokens": 287,
+      "unique_ar": 232,
+      "unique_ar_norm": 202,
+      "chars": 2673,
+      "chars_no_diac": 1186,
+      "avg_words_per_ayah": 23.9
+    },
+    {
+      "surah": 66,
+      "ayah_count": 12,
+      "word_tokens": 249,
+      "unique_ar": 207,
+      "unique_ar_norm": 195,
+      "chars": 2370,
+      "chars_no_diac": 1079,
+      "avg_words_per_ayah": 20.8
+    },
+    {
+      "surah": 67,
+      "ayah_count": 30,
+      "word_tokens": 333,
+      "unique_ar": 257,
+      "unique_ar_norm": 222,
+      "chars": 2973,
+      "chars_no_diac": 1333,
+      "avg_words_per_ayah": 11.1
+    },
+    {
+      "surah": 68,
+      "ayah_count": 52,
+      "word_tokens": 300,
+      "unique_ar": 250,
+      "unique_ar_norm": 226,
+      "chars": 2825,
+      "chars_no_diac": 1277,
+      "avg_words_per_ayah": 5.8
+    },
+    {
+      "surah": 69,
+      "ayah_count": 52,
+      "word_tokens": 258,
+      "unique_ar": 217,
+      "unique_ar_norm": 201,
+      "chars": 2459,
+      "chars_no_diac": 1119,
+      "avg_words_per_ayah": 5.0
+    },
+    {
+      "surah": 70,
+      "ayah_count": 44,
+      "word_tokens": 217,
+      "unique_ar": 189,
+      "unique_ar_norm": 176,
+      "chars": 2118,
+      "chars_no_diac": 959,
+      "avg_words_per_ayah": 4.9
+    },
+    {
+      "surah": 71,
+      "ayah_count": 28,
+      "word_tokens": 226,
+      "unique_ar": 189,
+      "unique_ar_norm": 170,
+      "chars": 2086,
+      "chars_no_diac": 958,
+      "avg_words_per_ayah": 8.1
+    },
+    {
+      "surah": 72,
+      "ayah_count": 28,
+      "word_tokens": 285,
+      "unique_ar": 224,
+      "unique_ar_norm": 199,
+      "chars": 2463,
+      "chars_no_diac": 1101,
+      "avg_words_per_ayah": 10.2
+    },
+    {
+      "surah": 73,
+      "ayah_count": 20,
+      "word_tokens": 199,
+      "unique_ar": 176,
+      "unique_ar_norm": 156,
+      "chars": 1853,
+      "chars_no_diac": 850,
+      "avg_words_per_ayah": 9.9
+    },
+    {
+      "surah": 74,
+      "ayah_count": 56,
+      "word_tokens": 255,
+      "unique_ar": 209,
+      "unique_ar_norm": 191,
+      "chars": 2319,
+      "chars_no_diac": 1026,
+      "avg_words_per_ayah": 4.6
+    },
+    {
+      "surah": 75,
+      "ayah_count": 40,
+      "word_tokens": 164,
+      "unique_ar": 135,
+      "unique_ar_norm": 123,
+      "chars": 1494,
+      "chars_no_diac": 673,
+      "avg_words_per_ayah": 4.1
+    },
+    {
+      "surah": 76,
+      "ayah_count": 31,
+      "word_tokens": 243,
+      "unique_ar": 210,
+      "unique_ar_norm": 193,
+      "chars": 2340,
+      "chars_no_diac": 1079,
+      "avg_words_per_ayah": 7.8
+    },
+    {
+      "surah": 77,
+      "ayah_count": 50,
+      "word_tokens": 181,
+      "unique_ar": 136,
+      "unique_ar_norm": 129,
+      "chars": 1836,
+      "chars_no_diac": 826,
+      "avg_words_per_ayah": 3.6
+    },
+    {
+      "surah": 78,
+      "ayah_count": 40,
+      "word_tokens": 173,
+      "unique_ar": 153,
+      "unique_ar_norm": 146,
+      "chars": 1671,
+      "chars_no_diac": 783,
+      "avg_words_per_ayah": 4.3
+    },
+    {
+      "surah": 79,
+      "ayah_count": 46,
+      "word_tokens": 179,
+      "unique_ar": 161,
+      "unique_ar_norm": 153,
+      "chars": 1652,
+      "chars_no_diac": 777,
+      "avg_words_per_ayah": 3.9
+    },
+    {
+      "surah": 80,
+      "ayah_count": 42,
+      "word_tokens": 133,
+      "unique_ar": 122,
+      "unique_ar_norm": 116,
+      "chars": 1247,
+      "chars_no_diac": 553,
+      "avg_words_per_ayah": 3.2
+    },
+    {
+      "surah": 81,
+      "ayah_count": 29,
+      "word_tokens": 104,
+      "unique_ar": 85,
+      "unique_ar_norm": 83,
+      "chars": 941,
+      "chars_no_diac": 431,
+      "avg_words_per_ayah": 3.6
+    },
+    {
+      "surah": 82,
+      "ayah_count": 19,
+      "word_tokens": 80,
+      "unique_ar": 66,
+      "unique_ar_norm": 62,
+      "chars": 725,
+      "chars_no_diac": 331,
+      "avg_words_per_ayah": 4.2
+    },
+    {
+      "surah": 83,
+      "ayah_count": 36,
+      "word_tokens": 169,
+      "unique_ar": 130,
+      "unique_ar_norm": 116,
+      "chars": 1640,
+      "chars_no_diac": 744,
+      "avg_words_per_ayah": 4.7
+    },
+    {
+      "surah": 84,
+      "ayah_count": 25,
+      "word_tokens": 107,
+      "unique_ar": 92,
+      "unique_ar_norm": 89,
+      "chars": 993,
+      "chars_no_diac": 439,
+      "avg_words_per_ayah": 4.3
+    },
+    {
+      "surah": 85,
+      "ayah_count": 22,
+      "word_tokens": 109,
+      "unique_ar": 98,
+      "unique_ar_norm": 96,
+      "chars": 1031,
+      "chars_no_diac": 463,
+      "avg_words_per_ayah": 5.0
+    },
+    {
+      "surah": 86,
+      "ayah_count": 17,
+      "word_tokens": 61,
+      "unique_ar": 55,
+      "unique_ar_norm": 53,
+      "chars": 564,
+      "chars_no_diac": 254,
+      "avg_words_per_ayah": 3.6
+    },
+    {
+      "surah": 87,
+      "ayah_count": 19,
+      "word_tokens": 72,
+      "unique_ar": 69,
+      "unique_ar_norm": 67,
+      "chars": 659,
+      "chars_no_diac": 296,
+      "avg_words_per_ayah": 3.8
+    },
+    {
+      "surah": 88,
+      "ayah_count": 26,
+      "word_tokens": 92,
+      "unique_ar": 80,
+      "unique_ar_norm": 76,
+      "chars": 862,
+      "chars_no_diac": 383,
+      "avg_words_per_ayah": 3.5
+    },
+    {
+      "surah": 89,
+      "ayah_count": 30,
+      "word_tokens": 137,
+      "unique_ar": 117,
+      "unique_ar_norm": 113,
+      "chars": 1278,
+      "chars_no_diac": 583,
+      "avg_words_per_ayah": 4.6
+    },
+    {
+      "surah": 90,
+      "ayah_count": 20,
+      "word_tokens": 82,
+      "unique_ar": 73,
+      "unique_ar_norm": 70,
+      "chars": 738,
+      "chars_no_diac": 339,
+      "avg_words_per_ayah": 4.1
+    },
+    {
+      "surah": 91,
+      "ayah_count": 15,
+      "word_tokens": 54,
+      "unique_ar": 48,
+      "unique_ar_norm": 48,
+      "chars": 519,
+      "chars_no_diac": 251,
+      "avg_words_per_ayah": 3.6
+    },
+    {
+      "surah": 92,
+      "ayah_count": 21,
+      "word_tokens": 71,
+      "unique_ar": 62,
+      "unique_ar_norm": 59,
+      "chars": 672,
+      "chars_no_diac": 314,
+      "avg_words_per_ayah": 3.4
+    },
+    {
+      "surah": 93,
+      "ayah_count": 11,
+      "word_tokens": 40,
+      "unique_ar": 36,
+      "unique_ar_norm": 35,
+      "chars": 357,
+      "chars_no_diac": 165,
+      "avg_words_per_ayah": 3.6
+    },
+    {
+      "surah": 94,
+      "ayah_count": 8,
+      "word_tokens": 27,
+      "unique_ar": 24,
+      "unique_ar_norm": 23,
+      "chars": 226,
+      "chars_no_diac": 103,
+      "avg_words_per_ayah": 3.4
+    },
+    {
+      "surah": 95,
+      "ayah_count": 8,
+      "word_tokens": 34,
+      "unique_ar": 34,
+      "unique_ar_norm": 34,
+      "chars": 337,
+      "chars_no_diac": 159,
+      "avg_words_per_ayah": 4.2
+    },
+    {
+      "surah": 96,
+      "ayah_count": 19,
+      "word_tokens": 72,
+      "unique_ar": 59,
+      "unique_ar_norm": 54,
+      "chars": 634,
+      "chars_no_diac": 290,
+      "avg_words_per_ayah": 3.8
+    },
+    {
+      "surah": 97,
+      "ayah_count": 5,
+      "word_tokens": 30,
+      "unique_ar": 27,
+      "unique_ar_norm": 25,
+      "chars": 258,
+      "chars_no_diac": 114,
+      "avg_words_per_ayah": 6.0
+    },
+    {
+      "surah": 98,
+      "ayah_count": 8,
+      "word_tokens": 94,
+      "unique_ar": 79,
+      "unique_ar_norm": 70,
+      "chars": 875,
+      "chars_no_diac": 398,
+      "avg_words_per_ayah": 11.8
+    },
+    {
+      "surah": 99,
+      "ayah_count": 8,
+      "word_tokens": 36,
+      "unique_ar": 30,
+      "unique_ar_norm": 29,
+      "chars": 344,
+      "chars_no_diac": 160,
+      "avg_words_per_ayah": 4.5
+    },
+    {
+      "surah": 100,
+      "ayah_count": 11,
+      "word_tokens": 40,
+      "unique_ar": 35,
+      "unique_ar_norm": 35,
+      "chars": 366,
+      "chars_no_diac": 166,
+      "avg_words_per_ayah": 3.6
+    },
+    {
+      "surah": 101,
+      "ayah_count": 11,
+      "word_tokens": 36,
+      "unique_ar": 29,
+      "unique_ar_norm": 28,
+      "chars": 338,
+      "chars_no_diac": 161,
+      "avg_words_per_ayah": 3.3
+    },
+    {
+      "surah": 102,
+      "ayah_count": 8,
+      "word_tokens": 28,
+      "unique_ar": 20,
+      "unique_ar_norm": 20,
+      "chars": 273,
+      "chars_no_diac": 123,
+      "avg_words_per_ayah": 3.5
+    },
+    {
+      "surah": 103,
+      "ayah_count": 3,
+      "word_tokens": 14,
+      "unique_ar": 13,
+      "unique_ar_norm": 13,
+      "chars": 149,
+      "chars_no_diac": 73,
+      "avg_words_per_ayah": 4.7
+    },
+    {
+      "surah": 104,
+      "ayah_count": 9,
+      "word_tokens": 33,
+      "unique_ar": 32,
+      "unique_ar_norm": 31,
+      "chars": 306,
+      "chars_no_diac": 134,
+      "avg_words_per_ayah": 3.7
+    },
+    {
+      "surah": 105,
+      "ayah_count": 5,
+      "word_tokens": 23,
+      "unique_ar": 22,
+      "unique_ar_norm": 22,
+      "chars": 218,
+      "chars_no_diac": 97,
+      "avg_words_per_ayah": 4.6
+    },
+    {
+      "surah": 106,
+      "ayah_count": 4,
+      "word_tokens": 17,
+      "unique_ar": 17,
+      "unique_ar_norm": 16,
+      "chars": 169,
+      "chars_no_diac": 76,
+      "avg_words_per_ayah": 4.2
+    },
+    {
+      "surah": 107,
+      "ayah_count": 7,
+      "word_tokens": 25,
+      "unique_ar": 23,
+      "unique_ar_norm": 22,
+      "chars": 249,
+      "chars_no_diac": 115,
+      "avg_words_per_ayah": 3.6
+    },
+    {
+      "surah": 108,
+      "ayah_count": 3,
+      "word_tokens": 10,
+      "unique_ar": 10,
+      "unique_ar_norm": 10,
+      "chars": 95,
+      "chars_no_diac": 43,
+      "avg_words_per_ayah": 3.3
+    },
+    {
+      "surah": 109,
+      "ayah_count": 6,
+      "word_tokens": 26,
+      "unique_ar": 19,
+      "unique_ar_norm": 17,
+      "chars": 216,
+      "chars_no_diac": 96,
+      "avg_words_per_ayah": 4.3
+    },
+    {
+      "surah": 110,
+      "ayah_count": 3,
+      "word_tokens": 19,
+      "unique_ar": 18,
+      "unique_ar_norm": 18,
+      "chars": 173,
+      "chars_no_diac": 81,
+      "avg_words_per_ayah": 6.3
+    },
+    {
+      "surah": 111,
+      "ayah_count": 5,
+      "word_tokens": 23,
+      "unique_ar": 22,
+      "unique_ar_norm": 22,
+      "chars": 183,
+      "chars_no_diac": 82,
+      "avg_words_per_ayah": 4.6
+    },
+    {
+      "surah": 112,
+      "ayah_count": 4,
+      "word_tokens": 15,
+      "unique_ar": 13,
+      "unique_ar_norm": 12,
+      "chars": 108,
+      "chars_no_diac": 48,
+      "avg_words_per_ayah": 3.8
+    },
+    {
+      "surah": 113,
+      "ayah_count": 5,
+      "word_tokens": 23,
+      "unique_ar": 17,
+      "unique_ar_norm": 17,
+      "chars": 163,
+      "chars_no_diac": 72,
+      "avg_words_per_ayah": 4.6
+    },
+    {
+      "surah": 114,
+      "ayah_count": 6,
+      "word_tokens": 20,
+      "unique_ar": 17,
+      "unique_ar_norm": 16,
+      "chars": 174,
+      "chars_no_diac": 82,
+      "avg_words_per_ayah": 3.3
+    }
+  ],
+  "top_words": {
+    "ar_norm": [
+      {
+        "key": "من",
+        "label": "من",
+        "token_count": 2763,
+        "ayah_count": 2023
+      },
+      {
+        "key": "الله",
+        "label": "الله",
+        "token_count": 2153,
+        "ayah_count": 1566
+      },
+      {
+        "key": "ان",
+        "label": "ان",
+        "token_count": 1604,
+        "ayah_count": 1351
+      },
+      {
+        "key": "في",
+        "label": "في",
+        "token_count": 1185,
+        "ayah_count": 1005
+      },
+      {
+        "key": "ما",
+        "label": "ما",
+        "token_count": 1010,
+        "ayah_count": 888
+      },
+      {
+        "key": "لا",
+        "label": "لا",
+        "token_count": 812,
+        "ayah_count": 748
+      },
+      {
+        "key": "الذين",
+        "label": "الذين",
+        "token_count": 811,
+        "ayah_count": 738
+      },
+      {
+        "key": "الا",
+        "label": "الا",
+        "token_count": 763,
+        "ayah_count": 680
+      },
+      {
+        "key": "علي",
+        "label": "علي",
+        "token_count": 686,
+        "ayah_count": 607
+      },
+      {
+        "key": "ولا",
+        "label": "ولا",
+        "token_count": 658,
+        "ayah_count": 520
+      },
+      {
+        "key": "وما",
+        "label": "وما",
+        "token_count": 646,
+        "ayah_count": 554
+      },
+      {
+        "key": "الي",
+        "label": "الي",
+        "token_count": 432,
+        "ayah_count": 405
+      },
+      {
+        "key": "قال",
+        "label": "قال",
+        "token_count": 412,
+        "ayah_count": 367
+      },
+      {
+        "key": "لهم",
+        "label": "لهم",
+        "token_count": 373,
+        "ayah_count": 342
+      },
+      {
+        "key": "ومن",
+        "label": "ومن",
+        "token_count": 342,
+        "ayah_count": 325
+      },
+      {
+        "key": "ثم",
+        "label": "ثم",
+        "token_count": 340,
+        "ayah_count": 300
+      },
+      {
+        "key": "لكم",
+        "label": "لكم",
+        "token_count": 337,
+        "ayah_count": 287
+      },
+      {
+        "key": "كان",
+        "label": "كان",
+        "token_count": 333,
+        "ayah_count": 306
+      },
+      {
+        "key": "به",
+        "label": "به",
+        "token_count": 327,
+        "ayah_count": 301
+      },
+      {
+        "key": "وان",
+        "label": "وان",
+        "token_count": 322,
+        "ayah_count": 295
+      },
+      {
+        "key": "قل",
+        "label": "قل",
+        "token_count": 298,
+        "ayah_count": 274
+      },
+      {
+        "key": "بما",
+        "label": "بما",
+        "token_count": 296,
+        "ayah_count": 282
+      },
+      {
+        "key": "الارض",
+        "label": "الارض",
+        "token_count": 287,
+        "ayah_count": 275
+      },
+      {
+        "key": "او",
+        "label": "او",
+        "token_count": 280,
+        "ayah_count": 213
+      },
+      {
+        "key": "ذلك",
+        "label": "ذلك",
+        "token_count": 280,
+        "ayah_count": 270
+      },
+      {
+        "key": "له",
+        "label": "له",
+        "token_count": 275,
+        "ayah_count": 253
+      },
+      {
+        "key": "الذي",
+        "label": "الذي",
+        "token_count": 268,
+        "ayah_count": 258
+      },
+      {
+        "key": "هو",
+        "label": "هو",
+        "token_count": 265,
+        "ayah_count": 244
+      },
+      {
+        "key": "ءامنوا",
+        "label": "ءامنوا",
+        "token_count": 263,
+        "ayah_count": 254
+      },
+      {
+        "key": "هم",
+        "label": "هم",
+        "token_count": 261,
+        "ayah_count": 257
+      }
+    ],
+    "id": [
+      {
+        "key": "dari",
+        "label": "dari",
+        "token_count": 2352,
+        "ayah_count": 1773
+      },
+      {
+        "key": "allah",
+        "label": "Allah",
+        "token_count": 2159,
+        "ayah_count": 1570
+      },
+      {
+        "key": "tidak",
+        "label": "tidak",
+        "token_count": 956,
+        "ayah_count": 866
+      },
+      {
+        "key": "orang-orang yang",
+        "label": "orang-orang yang",
+        "token_count": 819,
+        "ayah_count": 745
+      },
+      {
+        "key": "sesungguhnya",
+        "label": "sesungguhnya",
+        "token_count": 806,
+        "ayah_count": 755
+      },
+      {
+        "key": "dan tidak",
+        "label": "dan tidak",
+        "token_count": 710,
+        "ayah_count": 565
+      },
+      {
+        "key": "apa",
+        "label": "apa",
+        "token_count": 580,
+        "ayah_count": 517
+      },
+      {
+        "key": "atas",
+        "label": "atas",
+        "token_count": 498,
+        "ayah_count": 448
+      },
+      {
+        "key": "kecuali",
+        "label": "kecuali",
+        "token_count": 440,
+        "ayah_count": 409
+      },
+      {
+        "key": "dalam",
+        "label": "dalam",
+        "token_count": 415,
+        "ayah_count": 391
+      },
+      {
+        "key": "bahwa",
+        "label": "bahwa",
+        "token_count": 362,
+        "ayah_count": 328
+      },
+      {
+        "key": "atau",
+        "label": "atau",
+        "token_count": 353,
+        "ayah_count": 279
+      },
+      {
+        "key": "bagi kalian",
+        "label": "bagi kalian",
+        "token_count": 337,
+        "ayah_count": 287
+      },
+      {
+        "key": "kemudian",
+        "label": "kemudian",
+        "token_count": 336,
+        "ayah_count": 297
+      },
+      {
+        "key": "di",
+        "label": "di",
+        "token_count": 332,
+        "ayah_count": 278
+      },
+      {
+        "key": "beriman",
+        "label": "beriman",
+        "token_count": 299,
+        "ayah_count": 287
+      },
+      {
+        "key": "kepada",
+        "label": "kepada",
+        "token_count": 299,
+        "ayah_count": 284
+      },
+      {
+        "key": "yang",
+        "label": "yang",
+        "token_count": 294,
+        "ayah_count": 283
+      },
+      {
+        "key": "jika",
+        "label": "jika",
+        "token_count": 284,
+        "ayah_count": 268
+      },
+      {
+        "key": "katakanlah",
+        "label": "katakanlah",
+        "token_count": 283,
+        "ayah_count": 259
+      },
+      {
+        "key": "dan sesungguhnya",
+        "label": "dan sesungguhnya",
+        "token_count": 272,
+        "ayah_count": 262
+      },
+      {
+        "key": "mereka",
+        "label": "mereka",
+        "token_count": 272,
+        "ayah_count": 266
+      },
+      {
+        "key": "bagi mereka",
+        "label": "bagi mereka",
+        "token_count": 266,
+        "ayah_count": 241
+      },
+      {
+        "key": "manusia",
+        "label": "manusia",
+        "token_count": 261,
+        "ayah_count": 249
+      },
+      {
+        "key": "dengannya",
+        "label": "dengannya",
+        "token_count": 255,
+        "ayah_count": 233
+      },
+      {
+        "key": "bumi",
+        "label": "bumi",
+        "token_count": 243,
+        "ayah_count": 234
+      },
+      {
+        "key": "dan allah",
+        "label": "dan Allah",
+        "token_count": 237,
+        "ayah_count": 226
+      },
+      {
+        "key": "tuhanmu",
+        "label": "Tuhanmu",
+        "token_count": 226,
+        "ayah_count": 210
+      },
+      {
+        "key": "ini",
+        "label": "ini",
+        "token_count": 220,
+        "ayah_count": 213
+      },
+      {
+        "key": "mereka berkata",
+        "label": "mereka berkata",
+        "token_count": 220,
+        "ayah_count": 209
+      }
+    ],
+    "id_content": [
+      {
+        "key": "allah",
+        "label": "Allah",
+        "token_count": 2159,
+        "ayah_count": 1570
+      },
+      {
+        "key": "beriman",
+        "label": "beriman",
+        "token_count": 299,
+        "ayah_count": 287
+      },
+      {
+        "key": "kepada",
+        "label": "kepada",
+        "token_count": 299,
+        "ayah_count": 284
+      },
+      {
+        "key": "dan sesungguhnya",
+        "label": "dan sesungguhnya",
+        "token_count": 272,
+        "ayah_count": 262
+      },
+      {
+        "key": "bagi mereka",
+        "label": "bagi mereka",
+        "token_count": 266,
+        "ayah_count": 241
+      },
+      {
+        "key": "manusia",
+        "label": "manusia",
+        "token_count": 261,
+        "ayah_count": 249
+      },
+      {
+        "key": "dengannya",
+        "label": "dengannya",
+        "token_count": 255,
+        "ayah_count": 233
+      },
+      {
+        "key": "bumi",
+        "label": "bumi",
+        "token_count": 243,
+        "ayah_count": 234
+      },
+      {
+        "key": "dan allah",
+        "label": "dan Allah",
+        "token_count": 237,
+        "ayah_count": 226
+      },
+      {
+        "key": "tuhanmu",
+        "label": "Tuhanmu",
+        "token_count": 226,
+        "ayah_count": 210
+      },
+      {
+        "key": "mereka berkata",
+        "label": "mereka berkata",
+        "token_count": 220,
+        "ayah_count": 209
+      },
+      {
+        "key": "atas mereka",
+        "label": "atas mereka",
+        "token_count": 206,
+        "ayah_count": 189
+      },
+      {
+        "key": "maha mengetahui",
+        "label": "Maha Mengetahui",
+        "token_count": 193,
+        "ayah_count": 193
+      },
+      {
+        "key": "sesuatu",
+        "label": "sesuatu",
+        "token_count": 193,
+        "ayah_count": 182
+      },
+      {
+        "key": "kafir/ingkar",
+        "label": "kafir/ingkar",
+        "token_count": 192,
+        "ayah_count": 184
+      },
+      {
+        "key": "dan jika",
+        "label": "dan jika",
+        "token_count": 190,
+        "ayah_count": 175
+      },
+      {
+        "key": "jalan",
+        "label": "jalan",
+        "token_count": 188,
+        "ayah_count": 179
+      },
+      {
+        "key": "kalian adalah",
+        "label": "kalian adalah",
+        "token_count": 188,
+        "ayah_count": 182
+      },
+      {
+        "key": "langit(jamak)",
+        "label": "langit(jamak)",
+        "token_count": 182,
+        "ayah_count": 180
+      },
+      {
+        "key": "azab",
+        "label": "azab",
+        "token_count": 177,
+        "ayah_count": 172
+      },
+      {
+        "key": "adalah mereka",
+        "label": "adalah mereka",
+        "token_count": 175,
+        "ayah_count": 170
+      },
+      {
+        "key": "dan jangan",
+        "label": "dan jangan",
+        "token_count": 172,
+        "ayah_count": 144
+      },
+      {
+        "key": "kaum",
+        "label": "kaum",
+        "token_count": 172,
+        "ayah_count": 164
+      },
+      {
+        "key": "demikian itu",
+        "label": "demikian itu",
+        "token_count": 167,
+        "ayah_count": 161
+      },
+      {
+        "key": "didalamnya",
+        "label": "didalamnya",
+        "token_count": 165,
+        "ayah_count": 145
+      },
+      {
+        "key": "atas kalian",
+        "label": "atas kalian",
+        "token_count": 164,
+        "ayah_count": 151
+      },
+      {
+        "key": "dan orang-orang yang",
+        "label": "dan orang-orang yang",
+        "token_count": 159,
+        "ayah_count": 156
+      },
+      {
+        "key": "orang",
+        "label": "orang",
+        "token_count": 155,
+        "ayah_count": 139
+      },
+      {
+        "key": "hari",
+        "label": "hari",
+        "token_count": 152,
+        "ayah_count": 148
+      },
+      {
+        "key": "kitab",
+        "label": "Kitab",
+        "token_count": 150,
+        "ayah_count": 140
+      }
+    ],
+    "en": [
+      {
+        "key": "allah",
+        "label": "Allah",
+        "token_count": 1311,
+        "ayah_count": 1059
+      },
+      {
+        "key": "from",
+        "label": "from",
+        "token_count": 1058,
+        "ayah_count": 910
+      },
+      {
+        "key": "and not",
+        "label": "and not",
+        "token_count": 842,
+        "ayah_count": 659
+      },
+      {
+        "key": "in",
+        "label": "In",
+        "token_count": 791,
+        "ayah_count": 703
+      },
+      {
+        "key": "not",
+        "label": "not",
+        "token_count": 782,
+        "ayah_count": 710
+      },
+      {
+        "key": "that",
+        "label": "That",
+        "token_count": 762,
+        "ayah_count": 679
+      },
+      {
+        "key": "indeed",
+        "label": "Indeed",
+        "token_count": 662,
+        "ayah_count": 629
+      },
+      {
+        "key": "of",
+        "label": "of",
+        "token_count": 600,
+        "ayah_count": 552
+      },
+      {
+        "key": "what",
+        "label": "what",
+        "token_count": 571,
+        "ayah_count": 521
+      },
+      {
+        "key": "those who",
+        "label": "Those who",
+        "token_count": 540,
+        "ayah_count": 503
+      },
+      {
+        "key": "except",
+        "label": "except",
+        "token_count": 495,
+        "ayah_count": 464
+      },
+      {
+        "key": "to",
+        "label": "to",
+        "token_count": 418,
+        "ayah_count": 390
+      },
+      {
+        "key": "or",
+        "label": "or",
+        "token_count": 401,
+        "ayah_count": 321
+      },
+      {
+        "key": "when",
+        "label": "When",
+        "token_count": 386,
+        "ayah_count": 366
+      },
+      {
+        "key": "(of) allah",
+        "label": "(of) Allah",
+        "token_count": 357,
+        "ayah_count": 321
+      },
+      {
+        "key": "then",
+        "label": "then",
+        "token_count": 354,
+        "ayah_count": 316
+      },
+      {
+        "key": "if",
+        "label": "if",
+        "token_count": 346,
+        "ayah_count": 326
+      },
+      {
+        "key": "say",
+        "label": "say",
+        "token_count": 333,
+        "ayah_count": 306
+      },
+      {
+        "key": "he said",
+        "label": "He said",
+        "token_count": 284,
+        "ayah_count": 261
+      },
+      {
+        "key": "for you",
+        "label": "for you",
+        "token_count": 283,
+        "ayah_count": 243
+      },
+      {
+        "key": "for them",
+        "label": "for them",
+        "token_count": 282,
+        "ayah_count": 254
+      },
+      {
+        "key": "and when",
+        "label": "And when",
+        "token_count": 246,
+        "ayah_count": 234
+      },
+      {
+        "key": "to you",
+        "label": "to you",
+        "token_count": 244,
+        "ayah_count": 231
+      },
+      {
+        "key": "but",
+        "label": "but",
+        "token_count": 235,
+        "ayah_count": 222
+      },
+      {
+        "key": "your lord",
+        "label": "your Lord",
+        "token_count": 234,
+        "ayah_count": 225
+      },
+      {
+        "key": "and allah",
+        "label": "And Allah",
+        "token_count": 228,
+        "ayah_count": 217
+      },
+      {
+        "key": "the earth",
+        "label": "the earth",
+        "token_count": 228,
+        "ayah_count": 222
+      },
+      {
+        "key": "(do) not",
+        "label": "(Do) not",
+        "token_count": 217,
+        "ayah_count": 214
+      },
+      {
+        "key": "and if",
+        "label": "And if",
+        "token_count": 214,
+        "ayah_count": 196
+      },
+      {
+        "key": "believe",
+        "label": "believe",
+        "token_count": 202,
+        "ayah_count": 195
+      }
+    ],
+    "en_content": [
+      {
+        "key": "allah",
+        "label": "Allah",
+        "token_count": 1311,
+        "ayah_count": 1059
+      },
+      {
+        "key": "those who",
+        "label": "Those who",
+        "token_count": 540,
+        "ayah_count": 503
+      },
+      {
+        "key": "(of) allah",
+        "label": "(of) Allah",
+        "token_count": 357,
+        "ayah_count": 321
+      },
+      {
+        "key": "say",
+        "label": "say",
+        "token_count": 333,
+        "ayah_count": 306
+      },
+      {
+        "key": "he said",
+        "label": "He said",
+        "token_count": 284,
+        "ayah_count": 261
+      },
+      {
+        "key": "for you",
+        "label": "for you",
+        "token_count": 283,
+        "ayah_count": 243
+      },
+      {
+        "key": "for them",
+        "label": "for them",
+        "token_count": 282,
+        "ayah_count": 254
+      },
+      {
+        "key": "and when",
+        "label": "And when",
+        "token_count": 246,
+        "ayah_count": 234
+      },
+      {
+        "key": "to you",
+        "label": "to you",
+        "token_count": 244,
+        "ayah_count": 231
+      },
+      {
+        "key": "your lord",
+        "label": "your Lord",
+        "token_count": 234,
+        "ayah_count": 225
+      },
+      {
+        "key": "and allah",
+        "label": "And Allah",
+        "token_count": 228,
+        "ayah_count": 217
+      },
+      {
+        "key": "the earth",
+        "label": "the earth",
+        "token_count": 228,
+        "ayah_count": 222
+      },
+      {
+        "key": "(do) not",
+        "label": "(Do) not",
+        "token_count": 217,
+        "ayah_count": 214
+      },
+      {
+        "key": "and if",
+        "label": "And if",
+        "token_count": 214,
+        "ayah_count": 196
+      },
+      {
+        "key": "believe",
+        "label": "believe",
+        "token_count": 202,
+        "ayah_count": 195
+      },
+      {
+        "key": "before",
+        "label": "before",
+        "token_count": 191,
+        "ayah_count": 129
+      },
+      {
+        "key": "in it",
+        "label": "in it",
+        "token_count": 190,
+        "ayah_count": 181
+      },
+      {
+        "key": "to them",
+        "label": "to them",
+        "token_count": 190,
+        "ayah_count": 183
+      },
+      {
+        "key": "and (do) not",
+        "label": "and (do) not",
+        "token_count": 189,
+        "ayah_count": 171
+      },
+      {
+        "key": "and whoever",
+        "label": "And whoever",
+        "token_count": 181,
+        "ayah_count": 171
+      },
+      {
+        "key": "after",
+        "label": "after",
+        "token_count": 174,
+        "ayah_count": 128
+      },
+      {
+        "key": "they said",
+        "label": "they said",
+        "token_count": 167,
+        "ayah_count": 163
+      },
+      {
+        "key": "of what",
+        "label": "of what",
+        "token_count": 165,
+        "ayah_count": 156
+      },
+      {
+        "key": "is",
+        "label": "is",
+        "token_count": 160,
+        "ayah_count": 144
+      },
+      {
+        "key": "and the earth",
+        "label": "and the earth",
+        "token_count": 157,
+        "ayah_count": 156
+      },
+      {
+        "key": "every",
+        "label": "every",
+        "token_count": 155,
+        "ayah_count": 149
+      },
+      {
+        "key": "nay",
+        "label": "Nay",
+        "token_count": 150,
+        "ayah_count": 144
+      },
+      {
+        "key": "therein",
+        "label": "therein",
+        "token_count": 150,
+        "ayah_count": 131
+      },
+      {
+        "key": "until",
+        "label": "until",
+        "token_count": 149,
+        "ayah_count": 145
+      },
+      {
+        "key": "and what",
+        "label": "and what",
+        "token_count": 145,
+        "ayah_count": 130
+      }
+    ]
+  }
+}

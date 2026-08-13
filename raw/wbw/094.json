@@ -1,0 +1,342 @@
+{
+  "chapter": 94,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "94:1",
+      "surah": 94,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَمْ",
+          "transliteration": "alam",
+          "id": "apakah tidak/bukankah",
+          "en": "Have not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "نَشْرَحْ",
+          "transliteration": "nashraḥ",
+          "id": "Kami melapangkan",
+          "en": "We expanded"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَكَ",
+          "transliteration": "laka",
+          "id": "bagimu",
+          "en": "for you"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "صَدْرَكَ",
+          "transliteration": "ṣadraka",
+          "id": "dadamu",
+          "en": "your breast"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "94:2",
+      "surah": 94,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَوَضَعْنَا",
+          "transliteration": "wawaḍaʿnā",
+          "id": "dan Kami letakkan/turunkan",
+          "en": "And We removed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَنكَ",
+          "transliteration": "ʿanka",
+          "id": "dari kamu",
+          "en": "from you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وِزْرَكَ",
+          "transliteration": "wiz'raka",
+          "id": "bebanmu",
+          "en": "your burden"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "94:3",
+      "surah": 94,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِىٓ",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "Which"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَنقَضَ",
+          "transliteration": "anqaḍa",
+          "id": "memberatkan",
+          "en": "weighed upon"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ظَهْرَكَ",
+          "transliteration": "ẓahraka",
+          "id": "punggungmu",
+          "en": "your back"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "94:4",
+      "surah": 94,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَرَفَعْنَا",
+          "transliteration": "warafaʿnā",
+          "id": "dan Kami tinggikan",
+          "en": "And We raised high"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَكَ",
+          "transliteration": "laka",
+          "id": "bagimu",
+          "en": "for you"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ذِكْرَكَ",
+          "transliteration": "dhik'raka",
+          "id": "sebutanmu",
+          "en": "your reputation"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "94:5",
+      "surah": 94,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَإِنَّ",
+          "transliteration": "fa-inna",
+          "id": "maka sesungguhnya",
+          "en": "So indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَعَ",
+          "transliteration": "maʿa",
+          "id": "beserta",
+          "en": "with"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْعُسْرِ",
+          "transliteration": "l-ʿus'ri",
+          "id": "kesulitan",
+          "en": "the hardship"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يُسْرًا",
+          "transliteration": "yus'ran",
+          "id": "kemudahan",
+          "en": "(is) ease"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "94:6",
+      "surah": 94,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَعَ",
+          "transliteration": "maʿa",
+          "id": "beserta",
+          "en": "with"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْعُسْرِ",
+          "transliteration": "l-ʿus'ri",
+          "id": "kesulitan",
+          "en": "the hardship"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يُسْرًۭا",
+          "transliteration": "yus'ran",
+          "id": "kemudahan",
+          "en": "(is) ease"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "94:7",
+      "surah": 94,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَإِذَا",
+          "transliteration": "fa-idhā",
+          "id": "maka apabila",
+          "en": "So when"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فَرَغْتَ",
+          "transliteration": "faraghta",
+          "id": "kamu telah selesai",
+          "en": "you have finished"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَٱنصَبْ",
+          "transliteration": "fa-inṣab",
+          "id": "maka kerja keraslah kamu",
+          "en": "then labor hard"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "94:8",
+      "surah": 94,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَإِلَىٰ",
+          "transliteration": "wa-ilā",
+          "id": "dan hanya",
+          "en": "And to"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَٱرْغَب",
+          "transliteration": "fa-ir'ghab",
+          "id": "maka kamu berharap",
+          "en": "turn your attention"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    }
+  ]
+}

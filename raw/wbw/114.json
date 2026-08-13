@@ -1,0 +1,256 @@
+{
+  "chapter": 114,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "114:1",
+      "surah": 114,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "قُلْ",
+          "transliteration": "qul",
+          "id": "katakanlah",
+          "en": "Say"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَعُوذُ",
+          "transliteration": "aʿūdhu",
+          "id": "aku berlindung",
+          "en": "I seek refuge"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِرَبِّ",
+          "transliteration": "birabbi",
+          "id": "Tuhannya",
+          "en": "in (the) Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلنَّاسِ",
+          "transliteration": "l-nāsi",
+          "id": "manusia",
+          "en": "(of) mankind"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "114:2",
+      "surah": 114,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مَلِكِ",
+          "transliteration": "maliki",
+          "id": "Rajanya",
+          "en": "(The) King"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلنَّاسِ",
+          "transliteration": "l-nāsi",
+          "id": "manusia",
+          "en": "(of) mankind"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "114:3",
+      "surah": 114,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِلَـٰهِ",
+          "transliteration": "ilāhi",
+          "id": "Tuhannya",
+          "en": "(The) God"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلنَّاسِ",
+          "transliteration": "l-nāsi",
+          "id": "manusia",
+          "en": "(of) mankind"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "114:4",
+      "surah": 114,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "From"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "شَرِّ",
+          "transliteration": "sharri",
+          "id": "kejahatan",
+          "en": "(the) evil"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْوَسْوَاسِ",
+          "transliteration": "l-waswāsi",
+          "id": "bisikkan",
+          "en": "(of) the whisperer"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْخَنَّاسِ",
+          "transliteration": "l-khanāsi",
+          "id": "menunggu-nunggu/bersembunyi",
+          "en": "the one who withdraws"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "114:5",
+      "surah": 114,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "The one who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُوَسْوِسُ",
+          "transliteration": "yuwaswisu",
+          "id": "membisik-bisikan",
+          "en": "whispers"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "صُدُورِ",
+          "transliteration": "ṣudūri",
+          "id": "dada",
+          "en": "(the) breasts"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلنَّاسِ",
+          "transliteration": "l-nāsi",
+          "id": "manusia",
+          "en": "(of) mankind"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "114:6",
+      "surah": 114,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مِنَ",
+          "transliteration": "mina",
+          "id": "dari",
+          "en": "From"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْجِنَّةِ",
+          "transliteration": "l-jinati",
+          "id": "jin",
+          "en": "the jinn"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱلنَّاسِ",
+          "transliteration": "wal-nāsi",
+          "id": "dan manusia",
+          "en": "and men"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    }
+  ]
+}

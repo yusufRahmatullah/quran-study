@@ -1,0 +1,202 @@
+{
+  "chapter": 106,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "106:1",
+      "surah": 106,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لِإِيلَـٰفِ",
+          "transliteration": "liīlāfi",
+          "id": "karena kebiasaan",
+          "en": "For (the) familiarity"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "قُرَيْشٍ",
+          "transliteration": "qurayshin",
+          "id": "orang-orang Qurais",
+          "en": "(of the) Quraish"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "106:2",
+      "surah": 106,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِۦلَـٰفِهِمْ",
+          "transliteration": "īlāfihim",
+          "id": "kebiasaan mereka",
+          "en": "Their familiarity"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رِحْلَةَ",
+          "transliteration": "riḥ'lata",
+          "id": "perjalanan/bepergian",
+          "en": "(with the) journey"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلشِّتَآءِ",
+          "transliteration": "l-shitāi",
+          "id": "dimusim dingin",
+          "en": "(of) winter"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱلصَّيْفِ",
+          "transliteration": "wal-ṣayfi",
+          "id": "dan musim panas",
+          "en": "and summer"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "106:3",
+      "surah": 106,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَلْيَعْبُدُوا۟",
+          "transliteration": "falyaʿbudū",
+          "id": "maka hendaklah mereka menyembah",
+          "en": "So let them worship"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَبَّ",
+          "transliteration": "rabba",
+          "id": "Tuhan",
+          "en": "(the) Lord"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "هَـٰذَا",
+          "transliteration": "hādhā",
+          "id": "ini",
+          "en": "(of) this"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْبَيْتِ",
+          "transliteration": "l-bayti",
+          "id": "rumah",
+          "en": "House"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "106:4",
+      "surah": 106,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِىٓ",
+          "transliteration": "alladhī",
+          "id": "yang",
+          "en": "The One Who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَطْعَمَهُم",
+          "transliteration": "aṭʿamahum",
+          "id": "Dia memberi makan mereka",
+          "en": "feeds them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "[from]"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "جُوعٍۢ",
+          "transliteration": "jūʿin",
+          "id": "kelaparan",
+          "en": "(against) hunger"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَءَامَنَهُم",
+          "transliteration": "waāmanahum",
+          "id": "dan Dia memberikan keamanan mereka",
+          "en": "and gives them security"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "مِّنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "from"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "خَوْفٍۭ",
+          "transliteration": "khawfin",
+          "id": "ketakutan",
+          "en": "fear"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    }
+  ]
+}

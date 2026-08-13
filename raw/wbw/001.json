@@ -1,0 +1,343 @@
+{
+  "chapter": 1,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "1:1",
+      "surah": 1,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "بِسْمِ",
+          "transliteration": "bis'mi",
+          "id": "dengan nama",
+          "en": "In (the) name"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "(of) Allah"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلرَّحْمَـٰنِ",
+          "transliteration": "l-raḥmāni",
+          "id": "Maha Pengasih",
+          "en": "the Most Gracious"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلرَّحِيمِ",
+          "transliteration": "l-raḥīmi",
+          "id": "Maha Penyayang",
+          "en": "the Most Merciful"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "1:2",
+      "surah": 1,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلْحَمْدُ",
+          "transliteration": "al-ḥamdu",
+          "id": "pujian",
+          "en": "All praises and thanks"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِلَّهِ",
+          "transliteration": "lillahi",
+          "id": "bagi Allah",
+          "en": "(be) to Allah"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّ",
+          "transliteration": "rabbi",
+          "id": "Tuhan",
+          "en": "the Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْعَـٰلَمِينَ",
+          "transliteration": "l-ʿālamīna",
+          "id": "alam semesta",
+          "en": "of the universe"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "1:3",
+      "surah": 1,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلرَّحْمَـٰنِ",
+          "transliteration": "al-raḥmāni",
+          "id": "Maha Pengasih",
+          "en": "The Most Gracious"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلرَّحِيمِ",
+          "transliteration": "l-raḥīmi",
+          "id": "Maha Penyayang",
+          "en": "the Most Merciful"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "1:4",
+      "surah": 1,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مَـٰلِكِ",
+          "transliteration": "māliki",
+          "id": "Penguasa",
+          "en": "(The) Master"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَوْمِ",
+          "transliteration": "yawmi",
+          "id": "hari",
+          "en": "(of the) Day"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلدِّينِ",
+          "transliteration": "l-dīni",
+          "id": "pembalasan",
+          "en": "(of the) Judgment"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "1:5",
+      "surah": 1,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِيَّاكَ",
+          "transliteration": "iyyāka",
+          "id": "hanya kepadaMu",
+          "en": "You Alone"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "نَعْبُدُ",
+          "transliteration": "naʿbudu",
+          "id": "kami menyembah",
+          "en": "we worship"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَإِيَّاكَ",
+          "transliteration": "wa-iyyāka",
+          "id": "dan hanya kepadaMu",
+          "en": "and You Alone"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "نَسْتَعِينُ",
+          "transliteration": "nastaʿīnu",
+          "id": "kami mohon pertolongan",
+          "en": "we ask for help"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "1:6",
+      "surah": 1,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱهْدِنَا",
+          "transliteration": "ih'dinā",
+          "id": "tunjukkan kami",
+          "en": "Guide us"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلصِّرَٰطَ",
+          "transliteration": "l-ṣirāṭa",
+          "id": "jalan",
+          "en": "(to) the path"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْمُسْتَقِيمَ",
+          "transliteration": "l-mus'taqīma",
+          "id": "lurus",
+          "en": "the straight"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "1:7",
+      "surah": 1,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "صِرَٰطَ",
+          "transliteration": "ṣirāṭa",
+          "id": "jalan",
+          "en": "(The) path"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "(of) those"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَنْعَمْتَ",
+          "transliteration": "anʿamta",
+          "id": "diberi nikmat",
+          "en": "You have bestowed (Your) Favors"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "id": "kepadanya",
+          "en": "on them"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "غَيْرِ",
+          "transliteration": "ghayri",
+          "id": "bukan",
+          "en": "not (of)"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱلْمَغْضُوبِ",
+          "transliteration": "l-maghḍūbi",
+          "id": "orang yang dimurkai",
+          "en": "those who earned (Your) wrath"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "id": "kepadanya",
+          "en": "on themselves"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "and not"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "ٱلضَّآلِّينَ",
+          "transliteration": "l-ḍālīna",
+          "id": "orang-orang yang sesat",
+          "en": "(of) those who go astray"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "chapter": 92,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "92:1",
+      "surah": 92,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّيْلِ",
+          "transliteration": "wa-al-layli",
+          "id": "demi malam",
+          "en": "By the night"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَغْشَىٰ",
+          "transliteration": "yaghshā",
+          "id": "ia menutup",
+          "en": "it covers"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:2",
+      "surah": 92,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلنَّهَارِ",
+          "transliteration": "wal-nahāri",
+          "id": "dan siang",
+          "en": "And the day"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تَجَلَّىٰ",
+          "transliteration": "tajallā",
+          "id": "terang benderang",
+          "en": "it shines in brightness"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:3",
+      "surah": 92,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "And He Who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "id": "ciptakan",
+          "en": "created"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلذَّكَرَ",
+          "transliteration": "l-dhakara",
+          "id": "laki-laki",
+          "en": "the male"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱلْأُنثَىٰٓ",
+          "transliteration": "wal-unthā",
+          "id": "dan perempuan",
+          "en": "and the female"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:4",
+      "surah": 92,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "سَعْيَكُمْ",
+          "transliteration": "saʿyakum",
+          "id": "usahamu",
+          "en": "your efforts"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَشَتَّىٰ",
+          "transliteration": "lashattā",
+          "id": "sungguh berbeda-beda",
+          "en": "(are) surely diverse"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:5",
+      "surah": 92,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَأَمَّا",
+          "transliteration": "fa-ammā",
+          "id": "maka adapun",
+          "en": "Then as for"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَنْ",
+          "transliteration": "man",
+          "id": "orang",
+          "en": "(him) who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَعْطَىٰ",
+          "transliteration": "aʿṭā",
+          "id": "ia memberikan",
+          "en": "gives"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱتَّقَىٰ",
+          "transliteration": "wa-ittaqā",
+          "id": "dan bertaqwa",
+          "en": "and fears"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:6",
+      "surah": 92,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَصَدَّقَ",
+          "transliteration": "waṣaddaqa",
+          "id": "dan ia membenarkan/akui",
+          "en": "And believes"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِٱلْحُسْنَىٰ",
+          "transliteration": "bil-ḥus'nā",
+          "id": "dengan kebaikan",
+          "en": "in the best"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:7",
+      "surah": 92,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَسَنُيَسِّرُهُۥ",
+          "transliteration": "fasanuyassiruhu",
+          "id": "maka Kami akan memudahkannya",
+          "en": "Then We will ease him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِلْيُسْرَىٰ",
+          "transliteration": "lil'yus'rā",
+          "id": "pada yang mudah",
+          "en": "towards [the] ease"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:8",
+      "surah": 92,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَمَّا",
+          "transliteration": "wa-ammā",
+          "id": "dan adapun",
+          "en": "But as for"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَنۢ",
+          "transliteration": "man",
+          "id": "orang",
+          "en": "(him) who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بَخِلَ",
+          "transliteration": "bakhila",
+          "id": "ia kikir",
+          "en": "withholds"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱسْتَغْنَىٰ",
+          "transliteration": "wa-is'taghnā",
+          "id": "dan ia merasa cukup",
+          "en": "and considers himself free from need"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:9",
+      "surah": 92,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَكَذَّبَ",
+          "transliteration": "wakadhaba",
+          "id": "dan ia mendustakan",
+          "en": "And denies"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِٱلْحُسْنَىٰ",
+          "transliteration": "bil-ḥus'nā",
+          "id": "dengan kebaikan",
+          "en": "the best"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:10",
+      "surah": 92,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَسَنُيَسِّرُهُۥ",
+          "transliteration": "fasanuyassiruhu",
+          "id": "maka Kami akan memudahkan",
+          "en": "Then We will ease him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِلْعُسْرَىٰ",
+          "transliteration": "lil'ʿus'rā",
+          "id": "pada yang sukar",
+          "en": "towards [the] difficulty"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:11",
+      "surah": 92,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُغْنِى",
+          "transliteration": "yugh'nī",
+          "id": "mencukupi/berguna",
+          "en": "will avail"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَنْهُ",
+          "transliteration": "ʿanhu",
+          "id": "dari padanya/baginya",
+          "en": "him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَالُهُۥٓ",
+          "transliteration": "māluhu",
+          "id": "hartanya",
+          "en": "his wealth"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "تَرَدَّىٰٓ",
+          "transliteration": "taraddā",
+          "id": "ia telah binasa",
+          "en": "he falls"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:12",
+      "surah": 92,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّ",
+          "transliteration": "inna",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَيْنَا",
+          "transliteration": "ʿalaynā",
+          "id": "bagi Kami",
+          "en": "upon Us"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَلْهُدَىٰ",
+          "transliteration": "lalhudā",
+          "id": "kesudahan/akherat",
+          "en": "(is) the guidance"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:13",
+      "surah": 92,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَإِنَّ",
+          "transliteration": "wa-inna",
+          "id": "dan sesungguhnya",
+          "en": "And indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَنَا",
+          "transliteration": "lanā",
+          "id": "milik Kamilah",
+          "en": "for Us"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "لَلْـَٔاخِرَةَ",
+          "transliteration": "lalākhirata",
+          "id": "akhirat",
+          "en": "(is) the Hereafter"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱلْأُولَىٰ",
+          "transliteration": "wal-ūlā",
+          "id": "dan dunia itu",
+          "en": "and the first (life)"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:14",
+      "surah": 92,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَأَنذَرْتُكُمْ",
+          "transliteration": "fa-andhartukum",
+          "id": "maka peringatkanlah",
+          "en": "So I warn you"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "نَارًۭا",
+          "transliteration": "nāran",
+          "id": "api neraka",
+          "en": "(of) a Fire"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تَلَظَّىٰ",
+          "transliteration": "talaẓẓā",
+          "id": "menyala-nyala",
+          "en": "blazing"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:15",
+      "surah": 92,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَا",
+          "transliteration": "lā",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَصْلَىٰهَآ",
+          "transliteration": "yaṣlāhā",
+          "id": "masuk kedalamnya",
+          "en": "will burn (in) it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "except"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْأَشْقَى",
+          "transliteration": "l-ashqā",
+          "id": "paling celaka",
+          "en": "the most wretched"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:16",
+      "surah": 92,
+      "ayah": 16,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "orang-orang yang",
+          "en": "The one who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَذَّبَ",
+          "transliteration": "kadhaba",
+          "id": "mendustakan",
+          "en": "denied"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَتَوَلَّىٰ",
+          "transliteration": "watawallā",
+          "id": "dan berpaling",
+          "en": "and turned away"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٦",
+          "transliteration": null,
+          "id": "(16)",
+          "en": "(16)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:17",
+      "surah": 92,
+      "ayah": 17,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَسَيُجَنَّبُهَا",
+          "transliteration": "wasayujannabuhā",
+          "id": "dan akan dijauhkan-dia",
+          "en": "But will be removed from it"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْأَتْقَى",
+          "transliteration": "l-atqā",
+          "id": "berbakti",
+          "en": "the righteous"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١٧",
+          "transliteration": null,
+          "id": "(17)",
+          "en": "(17)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:18",
+      "surah": 92,
+      "ayah": 18,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلَّذِى",
+          "transliteration": "alladhī",
+          "id": "orang-orang yang",
+          "en": "The one who"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُؤْتِى",
+          "transliteration": "yu'tī",
+          "id": "mendermakan",
+          "en": "gives"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَالَهُۥ",
+          "transliteration": "mālahu",
+          "id": "apa yang dia miliki (hartanya)",
+          "en": "his wealth"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "يَتَزَكَّىٰ",
+          "transliteration": "yatazakkā",
+          "id": "mensucikan",
+          "en": "(to) purify himself"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٨",
+          "transliteration": null,
+          "id": "(18)",
+          "en": "(18)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:19",
+      "surah": 92,
+      "ayah": 19,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لِأَحَدٍ",
+          "transliteration": "li-aḥadin",
+          "id": "satupun",
+          "en": "for anyone"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عِندَهُۥ",
+          "transliteration": "ʿindahu",
+          "id": "pada sisinya",
+          "en": "with him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "any"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "نِّعْمَةٍۢ",
+          "transliteration": "niʿ'matin",
+          "id": "nikmat",
+          "en": "favor"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "تُجْزَىٰٓ",
+          "transliteration": "tuj'zā",
+          "id": "patut dibalas",
+          "en": "to be recompensed"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "١٩",
+          "transliteration": null,
+          "id": "(19)",
+          "en": "(19)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:20",
+      "surah": 92,
+      "ayah": 20,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "Except"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱبْتِغَآءَ",
+          "transliteration": "ib'tighāa",
+          "id": "mencari",
+          "en": "seeking"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَجْهِ",
+          "transliteration": "wajhi",
+          "id": "keridhaan",
+          "en": "(the) Countenance"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "رَبِّهِ",
+          "transliteration": "rabbihi",
+          "id": "Tuhannya",
+          "en": "(of) his Lord"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْأَعْلَىٰ",
+          "transliteration": "l-aʿlā",
+          "id": "yang Maha Tinggi",
+          "en": "the Most High"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٢٠",
+          "transliteration": null,
+          "id": "(20)",
+          "en": "(20)"
+        }
+      ]
+    },
+    {
+      "verse_key": "92:21",
+      "surah": 92,
+      "ayah": 21,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَسَوْفَ",
+          "transliteration": "walasawfa",
+          "id": "dan kelak",
+          "en": "And soon, surely"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَرْضَىٰ",
+          "transliteration": "yarḍā",
+          "id": "ridha",
+          "en": "he will be pleased"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٢١",
+          "transliteration": null,
+          "id": "(21)",
+          "en": "(21)"
+        }
+      ]
+    }
+  ]
+}

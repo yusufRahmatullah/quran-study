@@ -1,0 +1,414 @@
+{
+  "chapter": 99,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "99:1",
+      "surah": 99,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "When"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "زُلْزِلَتِ",
+          "transliteration": "zul'zilati",
+          "id": "digoncangkan",
+          "en": "is shaken"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضُ",
+          "transliteration": "l-arḍu",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "زِلْزَالَهَا",
+          "transliteration": "zil'zālahā",
+          "id": "goncangan",
+          "en": "(with) its earthquake"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "99:2",
+      "surah": 99,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَخْرَجَتِ",
+          "transliteration": "wa-akhrajati",
+          "id": "dan mengeluarkan",
+          "en": "And brings forth"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْأَرْضُ",
+          "transliteration": "l-arḍu",
+          "id": "bumi",
+          "en": "the earth"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَثْقَالَهَا",
+          "transliteration": "athqālahā",
+          "id": "beban beratnya",
+          "en": "its burdens"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "99:3",
+      "surah": 99,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَقَالَ",
+          "transliteration": "waqāla",
+          "id": "dan berkata",
+          "en": "And says"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنُ",
+          "transliteration": "l-insānu",
+          "id": "manusia",
+          "en": "man"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "What"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَهَا",
+          "transliteration": "lahā",
+          "id": "ia",
+          "en": "(is) with it"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "99:4",
+      "surah": 99,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَوْمَئِذٍۢ",
+          "transliteration": "yawma-idhin",
+          "id": "pada hari itu",
+          "en": "That Day"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "تُحَدِّثُ",
+          "transliteration": "tuḥaddithu",
+          "id": "ia menceritakan",
+          "en": "it will report"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَخْبَارَهَا",
+          "transliteration": "akhbārahā",
+          "id": "beritanya",
+          "en": "its news"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "99:5",
+      "surah": 99,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "بِأَنَّ",
+          "transliteration": "bi-anna",
+          "id": "karena sesungguhnya",
+          "en": "Because"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَبَّكَ",
+          "transliteration": "rabbaka",
+          "id": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَوْحَىٰ",
+          "transliteration": "awḥā",
+          "id": "talah mewahyukan/memerintahkan",
+          "en": "inspired"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَهَا",
+          "transliteration": "lahā",
+          "id": "padanya",
+          "en": "[to] it"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "99:6",
+      "surah": 99,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَوْمَئِذٍۢ",
+          "transliteration": "yawma-idhin",
+          "id": "pada hari itu",
+          "en": "That Day"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَصْدُرُ",
+          "transliteration": "yaṣduru",
+          "id": "keluar",
+          "en": "will proceed"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلنَّاسُ",
+          "transliteration": "l-nāsu",
+          "id": "manusia",
+          "en": "the mankind"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "أَشْتَاتًۭا",
+          "transliteration": "ashtātan",
+          "id": "bermacam-macam",
+          "en": "(in) scattered groups"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "لِّيُرَوْا۟",
+          "transliteration": "liyuraw",
+          "id": "untuk mereka lihat",
+          "en": "to be shown"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "أَعْمَـٰلَهُمْ",
+          "transliteration": "aʿmālahum",
+          "id": "amal-amal mereka",
+          "en": "their deeds"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "99:7",
+      "surah": 99,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَمَن",
+          "transliteration": "faman",
+          "id": "maka barang siapa",
+          "en": "So whoever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَعْمَلْ",
+          "transliteration": "yaʿmal",
+          "id": "dia mengerjakan/beramal",
+          "en": "does"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِثْقَالَ",
+          "transliteration": "mith'qāla",
+          "id": "seberat",
+          "en": "(equal to the) weight"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ذَرَّةٍ",
+          "transliteration": "dharratin",
+          "id": "zarrah/atom",
+          "en": "(of) an atom"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "خَيْرًۭا",
+          "transliteration": "khayran",
+          "id": "kebaikan",
+          "en": "good"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَرَهُۥ",
+          "transliteration": "yarahu",
+          "id": "dia melihatnya",
+          "en": "will see it"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "99:8",
+      "surah": 99,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَن",
+          "transliteration": "waman",
+          "id": "dan barang siapa",
+          "en": "And whoever"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَعْمَلْ",
+          "transliteration": "yaʿmal",
+          "id": "dia mengerjakan/beramal",
+          "en": "does"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِثْقَالَ",
+          "transliteration": "mith'qāla",
+          "id": "seberat",
+          "en": "(equal to the) weight"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ذَرَّةٍۢ",
+          "transliteration": "dharratin",
+          "id": "zarrah/atom",
+          "en": "(of) an atom"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "شَرًّۭا",
+          "transliteration": "sharran",
+          "id": "kejahatan",
+          "en": "evil"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "يَرَهُۥ",
+          "transliteration": "yarahu",
+          "id": "dia melihatnya",
+          "en": "will see it"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    }
+  ]
+}

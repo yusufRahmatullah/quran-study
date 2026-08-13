@@ -1,0 +1,459 @@
+{
+  "chapter": 101,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "101:1",
+      "surah": 101,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ٱلْقَارِعَةُ",
+          "transliteration": "al-qāriʿatu",
+          "id": "hari kiamat",
+          "en": "The Striking Calamity"
+        },
+        {
+          "position": 2,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:2",
+      "surah": 101,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apakah",
+          "en": "What"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْقَارِعَةُ",
+          "transliteration": "l-qāriʿatu",
+          "id": "hari kiamat",
+          "en": "(is) the Striking Calamity"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:3",
+      "surah": 101,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan apakah",
+          "en": "And what"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَدْرَىٰكَ",
+          "transliteration": "adrāka",
+          "id": "kamu tahu",
+          "en": "will make you know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْقَارِعَةُ",
+          "transliteration": "l-qāriʿatu",
+          "id": "hari kiamat",
+          "en": "(is) the Striking Calamity"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:4",
+      "surah": 101,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "يَوْمَ",
+          "transliteration": "yawma",
+          "id": "hari",
+          "en": "(The) Day"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَكُونُ",
+          "transliteration": "yakūnu",
+          "id": "adalah",
+          "en": "will be"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلنَّاسُ",
+          "transliteration": "l-nāsu",
+          "id": "manusia",
+          "en": "the mankind"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "كَٱلْفَرَاشِ",
+          "transliteration": "kal-farāshi",
+          "id": "seperti anai-anai",
+          "en": "like moths"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْمَبْثُوثِ",
+          "transliteration": "l-mabthūthi",
+          "id": "bertebaran",
+          "en": "scattered"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:5",
+      "surah": 101,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَتَكُونُ",
+          "transliteration": "watakūnu",
+          "id": "dan adalah",
+          "en": "And will be"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْجِبَالُ",
+          "transliteration": "l-jibālu",
+          "id": "gunung-gunung",
+          "en": "the mountains"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كَٱلْعِهْنِ",
+          "transliteration": "kal-ʿih'ni",
+          "id": "seperti bulu",
+          "en": "like wool"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْمَنفُوشِ",
+          "transliteration": "l-manfūshi",
+          "id": "dihambur-hamburkan",
+          "en": "fluffed up"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:6",
+      "surah": 101,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَأَمَّا",
+          "transliteration": "fa-ammā",
+          "id": "maka adapun",
+          "en": "Then as for"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa/orang",
+          "en": "(him) whose"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ثَقُلَتْ",
+          "transliteration": "thaqulat",
+          "id": "berat",
+          "en": "(are) heavy"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَوَٰزِينُهُۥ",
+          "transliteration": "mawāzīnuhu",
+          "id": "timbangannya",
+          "en": "his scales"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:7",
+      "surah": 101,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَهُوَ",
+          "transliteration": "fahuwa",
+          "id": "maka dia",
+          "en": "Then he"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "(will be) in"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عِيشَةٍۢ",
+          "transliteration": "ʿīshatin",
+          "id": "kehidupan",
+          "en": "a life"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "رَّاضِيَةٍۢ",
+          "transliteration": "rāḍiyatin",
+          "id": "memuaskan",
+          "en": "pleasant"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:8",
+      "surah": 101,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَمَّا",
+          "transliteration": "wa-ammā",
+          "id": "dan adapun",
+          "en": "But as for"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "مَنْ",
+          "transliteration": "man",
+          "id": "orang",
+          "en": "(him) whose"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "خَفَّتْ",
+          "transliteration": "khaffat",
+          "id": "ringan",
+          "en": "(are) light"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَوَٰزِينُهُۥ",
+          "transliteration": "mawāzīnuhu",
+          "id": "timbangannya",
+          "en": "his scales"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:9",
+      "surah": 101,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَأُمُّهُۥ",
+          "transliteration": "fa-ummuhu",
+          "id": "maka tempat kembalinya",
+          "en": "His abode"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "هَاوِيَةٌۭ",
+          "transliteration": "hāwiyatun",
+          "id": "jurang yang dalam/neraka Hawiyah",
+          "en": "(will be the) Pit"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:10",
+      "surah": 101,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan apakah",
+          "en": "And what"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَدْرَىٰكَ",
+          "transliteration": "adrāka",
+          "id": "kamu tahu",
+          "en": "will make you know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "هِيَهْ",
+          "transliteration": "hiyah",
+          "id": "itu",
+          "en": "it is"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "101:11",
+      "surah": 101,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "نَارٌ",
+          "transliteration": "nārun",
+          "id": "api",
+          "en": "A Fire"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "حَامِيَةٌۢ",
+          "transliteration": "ḥāmiyatun",
+          "id": "sangat panas",
+          "en": "intensely hot"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "chapter": 97,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "97:1",
+      "surah": 97,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِنَّآ",
+          "transliteration": "innā",
+          "id": "sesungguhnya",
+          "en": "Indeed, We"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَنزَلْنَـٰهُ",
+          "transliteration": "anzalnāhu",
+          "id": "Kami telah menurunkannya",
+          "en": "revealed it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "in"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَيْلَةِ",
+          "transliteration": "laylati",
+          "id": "malam",
+          "en": "(the) Night"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْقَدْرِ",
+          "transliteration": "l-qadri",
+          "id": "kemuliaan",
+          "en": "(of) Power"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "97:2",
+      "surah": 97,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَمَآ",
+          "transliteration": "wamā",
+          "id": "dan apakah",
+          "en": "And what"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَدْرَىٰكَ",
+          "transliteration": "adrāka",
+          "id": "kamu tahu",
+          "en": "can make you know"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَا",
+          "transliteration": "mā",
+          "id": "apa",
+          "en": "what"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَيْلَةُ",
+          "transliteration": "laylatu",
+          "id": "malam",
+          "en": "(the) Night"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْقَدْرِ",
+          "transliteration": "l-qadri",
+          "id": "kemuliaan",
+          "en": "(of) Power (is)"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "97:3",
+      "surah": 97,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَيْلَةُ",
+          "transliteration": "laylatu",
+          "id": "malam",
+          "en": "(The) Night"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْقَدْرِ",
+          "transliteration": "l-qadri",
+          "id": "kemuliaan",
+          "en": "(of) Power"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "خَيْرٌۭ",
+          "transliteration": "khayrun",
+          "id": "lebih baik",
+          "en": "(is) better"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِّنْ",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "than"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَلْفِ",
+          "transliteration": "alfi",
+          "id": "seribu",
+          "en": "a thousand"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "شَهْرٍۢ",
+          "transliteration": "shahrin",
+          "id": "bulan",
+          "en": "month(s)"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "97:4",
+      "surah": 97,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "تَنَزَّلُ",
+          "transliteration": "tanazzalu",
+          "id": "turun",
+          "en": "Descend"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْمَلَـٰٓئِكَةُ",
+          "transliteration": "l-malāikatu",
+          "id": "para malaikat",
+          "en": "the Angels"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَٱلرُّوحُ",
+          "transliteration": "wal-rūḥu",
+          "id": "dan Roh/Jibril",
+          "en": "and the Spirit"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِيهَا",
+          "transliteration": "fīhā",
+          "id": "padanya/pada malam",
+          "en": "therein"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "بِإِذْنِ",
+          "transliteration": "bi-idh'ni",
+          "id": "dengan izin",
+          "en": "by (the) permission"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "رَبِّهِم",
+          "transliteration": "rabbihim",
+          "id": "Tuhannya",
+          "en": "(of) their Lord"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "for"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "كُلِّ",
+          "transliteration": "kulli",
+          "id": "segala",
+          "en": "every"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "أَمْرٍۢ",
+          "transliteration": "amrin",
+          "id": "urusan",
+          "en": "affair"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "97:5",
+      "surah": 97,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "سَلَـٰمٌ",
+          "transliteration": "salāmun",
+          "id": "sejahtera",
+          "en": "Peace"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "هِىَ",
+          "transliteration": "hiya",
+          "id": "ia/malam itu",
+          "en": "it (is)"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "حَتَّىٰ",
+          "transliteration": "ḥattā",
+          "id": "hingga",
+          "en": "until"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَطْلَعِ",
+          "transliteration": "maṭlaʿi",
+          "id": "terbit",
+          "en": "(the) emergence"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْفَجْرِ",
+          "transliteration": "l-fajri",
+          "id": "fajar",
+          "en": "(of) the dawn"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    }
+  ]
+}

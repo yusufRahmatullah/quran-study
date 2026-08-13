@@ -1,0 +1,26 @@
+[project]
+name = "quran-study"
+version = "0.1.0"
+description = "Local Quran + Hadith reader (web UI, CLI, MCP)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.27.0",
+    "jinja2>=3.1.0",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0,<2"]
+rebuild = ["requests>=2.31.0", "numpy>=1.26.0"]
+
+[project.scripts]
+quran-cli = "quran.cli:main"
+quran-mcp = "quran_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["quran*", "quran_mcp*"]
+
+[tool.uv]
+package = false

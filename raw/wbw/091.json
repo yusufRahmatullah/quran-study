@@ -1,0 +1,663 @@
+{
+  "chapter": 91,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "91:1",
+      "surah": 91,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلشَّمْسِ",
+          "transliteration": "wal-shamsi",
+          "id": "demi matahari",
+          "en": "By the sun"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَضُحَىٰهَا",
+          "transliteration": "waḍuḥāhā",
+          "id": "dan cahayanya pagi hari",
+          "en": "and its brightness"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:2",
+      "surah": 91,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْقَمَرِ",
+          "transliteration": "wal-qamari",
+          "id": "dan bulan",
+          "en": "And the moon"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تَلَىٰهَا",
+          "transliteration": "talāhā",
+          "id": "mengiringinya",
+          "en": "it follows it"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:3",
+      "surah": 91,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلنَّهَارِ",
+          "transliteration": "wal-nahāri",
+          "id": "dan siang",
+          "en": "And the day"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "جَلَّىٰهَا",
+          "transliteration": "jallāhā",
+          "id": "menampakkannya",
+          "en": "it displays it"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:4",
+      "surah": 91,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلَّيْلِ",
+          "transliteration": "wa-al-layli",
+          "id": "dan malam",
+          "en": "And the night"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "when"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَغْشَىٰهَا",
+          "transliteration": "yaghshāhā",
+          "id": "menutupinya",
+          "en": "it covers it"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:5",
+      "surah": 91,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلسَّمَآءِ",
+          "transliteration": "wal-samāi",
+          "id": "dan langit",
+          "en": "And the heaven"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and (He) Who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بَنَىٰهَا",
+          "transliteration": "banāhā",
+          "id": "pembinaannya",
+          "en": "constructed it"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:6",
+      "surah": 91,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلْأَرْضِ",
+          "transliteration": "wal-arḍi",
+          "id": "dan bumi",
+          "en": "And the earth"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and by (He) Who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "طَحَىٰهَا",
+          "transliteration": "ṭaḥāhā",
+          "id": "penghamparannya",
+          "en": "spread it"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:7",
+      "surah": 91,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَنَفْسٍۢ",
+          "transliteration": "wanafsin",
+          "id": "dan manusia/jiwa",
+          "en": "And (the) soul"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and (He) Who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "سَوَّىٰهَا",
+          "transliteration": "sawwāhā",
+          "id": "penyempurnaanya",
+          "en": "proportioned it"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:8",
+      "surah": 91,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَأَلْهَمَهَا",
+          "transliteration": "fa-alhamahā",
+          "id": "maka Dia mengilhamkan padanya",
+          "en": "And He inspired it"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فُجُورَهَا",
+          "transliteration": "fujūrahā",
+          "id": "kedurhakaanya",
+          "en": "(to distinguish) its wickedness"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "وَتَقْوَىٰهَا",
+          "transliteration": "wataqwāhā",
+          "id": "dan ketaqwaannya",
+          "en": "and its righteousness"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:9",
+      "surah": 91,
+      "ayah": 9,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "قَدْ",
+          "transliteration": "qad",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَفْلَحَ",
+          "transliteration": "aflaḥa",
+          "id": "beruntung",
+          "en": "he succeeds"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "siapa/orang",
+          "en": "who"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "زَكَّىٰهَا",
+          "transliteration": "zakkāhā",
+          "id": "mensucikannya",
+          "en": "purifies it"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٩",
+          "transliteration": null,
+          "id": "(9)",
+          "en": "(9)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:10",
+      "surah": 91,
+      "ayah": 10,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَقَدْ",
+          "transliteration": "waqad",
+          "id": "dan sesungguhnya",
+          "en": "And indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَابَ",
+          "transliteration": "khāba",
+          "id": "celaka/rugi",
+          "en": "he fails"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَن",
+          "transliteration": "man",
+          "id": "orang",
+          "en": "who"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "دَسَّىٰهَا",
+          "transliteration": "dassāhā",
+          "id": "mengotorinya",
+          "en": "buries it"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "١٠",
+          "transliteration": null,
+          "id": "(10)",
+          "en": "(10)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:11",
+      "surah": 91,
+      "ayah": 11,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَذَّبَتْ",
+          "transliteration": "kadhabat",
+          "id": "telah mendustakan",
+          "en": "Denied"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ثَمُودُ",
+          "transliteration": "thamūdu",
+          "id": "Samud",
+          "en": "Thamud"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِطَغْوَىٰهَآ",
+          "transliteration": "biṭaghwāhā",
+          "id": "dan melampui batas",
+          "en": "by their transgression"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١١",
+          "transliteration": null,
+          "id": "(11)",
+          "en": "(11)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:12",
+      "surah": 91,
+      "ayah": 12,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِذِ",
+          "transliteration": "idhi",
+          "id": "ketika",
+          "en": "When"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱنۢبَعَثَ",
+          "transliteration": "inbaʿatha",
+          "id": "bangkit",
+          "en": "(was) sent forth"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَشْقَىٰهَا",
+          "transliteration": "ashqāhā",
+          "id": "orang yang lebih celaka diantaranya",
+          "en": "(the) most wicked of them"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٢",
+          "transliteration": null,
+          "id": "(12)",
+          "en": "(12)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:13",
+      "surah": 91,
+      "ayah": 13,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَقَالَ",
+          "transliteration": "faqāla",
+          "id": "dan berkata",
+          "en": "But said"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَهُمْ",
+          "transliteration": "lahum",
+          "id": "kepada mereka",
+          "en": "to them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَسُولُ",
+          "transliteration": "rasūlu",
+          "id": "rasul",
+          "en": "(the) Messenger"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "(of) Allah"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "نَاقَةَ",
+          "transliteration": "nāqata",
+          "id": "unta betina",
+          "en": "(It is the) she-camel"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "(of) Allah"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "وَسُقْيَـٰهَا",
+          "transliteration": "wasuq'yāhā",
+          "id": "dan minumannya",
+          "en": "and her drink"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "١٣",
+          "transliteration": null,
+          "id": "(13)",
+          "en": "(13)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:14",
+      "surah": 91,
+      "ayah": 14,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَكَذَّبُوهُ",
+          "transliteration": "fakadhabūhu",
+          "id": "dan mendustakan",
+          "en": "But they denied him"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "فَعَقَرُوهَا",
+          "transliteration": "faʿaqarūhā",
+          "id": "maka mereka melukai/menyembelih",
+          "en": "and they hamstrung her"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "فَدَمْدَمَ",
+          "transliteration": "fadamdama",
+          "id": "maka menurunkan azab/membinasakan",
+          "en": "So destroyed"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "id": "atas mereka",
+          "en": "them"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "رَبُّهُم",
+          "transliteration": "rabbuhum",
+          "id": "Tuhan mereka",
+          "en": "their Lord"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "بِذَنۢبِهِمْ",
+          "transliteration": "bidhanbihim",
+          "id": "dengan dosa-dosa mereka",
+          "en": "for their sin"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "فَسَوَّىٰهَا",
+          "transliteration": "fasawwāhā",
+          "id": "dan Dia meratakannya",
+          "en": "and leveled them"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "١٤",
+          "transliteration": null,
+          "id": "(14)",
+          "en": "(14)"
+        }
+      ]
+    },
+    {
+      "verse_key": "91:15",
+      "surah": 91,
+      "ayah": 15,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَلَا",
+          "transliteration": "walā",
+          "id": "dan tidak",
+          "en": "And not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَخَافُ",
+          "transliteration": "yakhāfu",
+          "id": "takut",
+          "en": "He fears"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عُقْبَـٰهَا",
+          "transliteration": "ʿuq'bāhā",
+          "id": "akibatnya",
+          "en": "its consequences"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "١٥",
+          "transliteration": null,
+          "id": "(15)",
+          "en": "(15)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "chapter": 102,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "102:1",
+      "surah": 102,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلْهَىٰكُمُ",
+          "transliteration": "alhākumu",
+          "id": "telah melalaikan kamu",
+          "en": "Diverts you"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلتَّكَاثُرُ",
+          "transliteration": "l-takāthuru",
+          "id": "berbanyak-banyak/bermegah-megah",
+          "en": "the competition to increase"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "102:2",
+      "surah": 102,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "حَتَّىٰ",
+          "transliteration": "ḥattā",
+          "id": "hingga",
+          "en": "Until"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "زُرْتُمُ",
+          "transliteration": "zur'tumu",
+          "id": "kamu melewati/masuk",
+          "en": "you visit"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْمَقَابِرَ",
+          "transliteration": "l-maqābira",
+          "id": "kuburan-kuburan",
+          "en": "the graves"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "102:3",
+      "surah": 102,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَلَّا",
+          "transliteration": "kallā",
+          "id": "sekali-kali tidak",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "سَوْفَ",
+          "transliteration": "sawfa",
+          "id": "kelak",
+          "en": "Soon"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تَعْلَمُونَ",
+          "transliteration": "taʿlamūna",
+          "id": "(kalian) mengetahui",
+          "en": "you will know"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "102:4",
+      "surah": 102,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ثُمَّ",
+          "transliteration": "thumma",
+          "id": "kemudian",
+          "en": "Then"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَلَّا",
+          "transliteration": "kallā",
+          "id": "sekali-kali tidak",
+          "en": "nay"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "سَوْفَ",
+          "transliteration": "sawfa",
+          "id": "kelak",
+          "en": "Soon"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "تَعْلَمُونَ",
+          "transliteration": "taʿlamūna",
+          "id": "(kalian) mengetahui",
+          "en": "you will know"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "102:5",
+      "surah": 102,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "كَلَّا",
+          "transliteration": "kallā",
+          "id": "sekali-kali tidak",
+          "en": "Nay"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَوْ",
+          "transliteration": "law",
+          "id": "jika",
+          "en": "If"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "تَعْلَمُونَ",
+          "transliteration": "taʿlamūna",
+          "id": "(kalian) mengetahui",
+          "en": "you know"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عِلْمَ",
+          "transliteration": "ʿil'ma",
+          "id": "pengetahuan",
+          "en": "(with) a knowledge"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلْيَقِينِ",
+          "transliteration": "l-yaqīni",
+          "id": "pasti/yakin",
+          "en": "(of) certainty"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "102:6",
+      "surah": 102,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَتَرَوُنَّ",
+          "transliteration": "latarawunna",
+          "id": "sungguh kamu akan melihat",
+          "en": "Surely you will see"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْجَحِيمَ",
+          "transliteration": "l-jaḥīma",
+          "id": "neraka Jahim",
+          "en": "the Hellfire"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "102:7",
+      "surah": 102,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ثُمَّ",
+          "transliteration": "thumma",
+          "id": "kemudian",
+          "en": "Then"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَتَرَوُنَّهَا",
+          "transliteration": "latarawunnahā",
+          "id": "sungguh kamu akan melihatnya",
+          "en": "surely you will see it"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَيْنَ",
+          "transliteration": "ʿayna",
+          "id": "mata/penglihatan",
+          "en": "(with the) eye"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْيَقِينِ",
+          "transliteration": "l-yaqīni",
+          "id": "pasti/yakin",
+          "en": "(of) certainty"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "102:8",
+      "surah": 102,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ثُمَّ",
+          "transliteration": "thumma",
+          "id": "kemudian",
+          "en": "Then"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "لَتُسْـَٔلُنَّ",
+          "transliteration": "latus'alunna",
+          "id": "sungguh kamu akan ditanya",
+          "en": "surely you will be asked"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَوْمَئِذٍ",
+          "transliteration": "yawma-idhin",
+          "id": "pada hari itu",
+          "en": "that Day"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "عَنِ",
+          "transliteration": "ʿani",
+          "id": "dari/tetang",
+          "en": "about"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلنَّعِيمِ",
+          "transliteration": "l-naʿīmi",
+          "id": "kenikmatan",
+          "en": "the pleasures"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    }
+  ]
+}

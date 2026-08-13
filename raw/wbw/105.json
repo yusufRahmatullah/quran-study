@@ -1,0 +1,265 @@
+{
+  "chapter": 105,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "105:1",
+      "surah": 105,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَمْ",
+          "transliteration": "alam",
+          "id": "apakah tidak",
+          "en": "Have not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "تَرَ",
+          "transliteration": "tara",
+          "id": "kamu perhatikan",
+          "en": "you seen"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كَيْفَ",
+          "transliteration": "kayfa",
+          "id": "bagaimana",
+          "en": "how"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فَعَلَ",
+          "transliteration": "faʿala",
+          "id": "berbuat/bertindak",
+          "en": "dealt"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "رَبُّكَ",
+          "transliteration": "rabbuka",
+          "id": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "بِأَصْحَـٰبِ",
+          "transliteration": "bi-aṣḥābi",
+          "id": "terhadap golongan (tentara)",
+          "en": "with (the) Companions"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "ٱلْفِيلِ",
+          "transliteration": "l-fīli",
+          "id": "gajah",
+          "en": "(of the) Elephant"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "105:2",
+      "surah": 105,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَمْ",
+          "transliteration": "alam",
+          "id": "apakah tidak",
+          "en": "Did not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَجْعَلْ",
+          "transliteration": "yajʿal",
+          "id": "Dia jadikan",
+          "en": "He make"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "كَيْدَهُمْ",
+          "transliteration": "kaydahum",
+          "id": "tipu daya mereka",
+          "en": "their plan"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "go"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "تَضْلِيلٍۢ",
+          "transliteration": "taḍlīlin",
+          "id": "kesesatan/sia-sia",
+          "en": "astray"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "105:3",
+      "surah": 105,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَأَرْسَلَ",
+          "transliteration": "wa-arsala",
+          "id": "dan Dia mengirimkan",
+          "en": "And He sent"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "id": "kepada mereka",
+          "en": "against them"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "طَيْرًا",
+          "transliteration": "ṭayran",
+          "id": "burung",
+          "en": "birds"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "أَبَابِيلَ",
+          "transliteration": "abābīla",
+          "id": "yang berbondong-bondong",
+          "en": "(in) flocks"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "105:4",
+      "surah": 105,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "تَرْمِيهِم",
+          "transliteration": "tarmīhim",
+          "id": "yang melempari mereka",
+          "en": "Striking them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِحِجَارَةٍۢ",
+          "transliteration": "biḥijāratin",
+          "id": "dengan batu-batu",
+          "en": "with stones"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "سِجِّيلٍۢ",
+          "transliteration": "sijjīlin",
+          "id": "tanah keras/terbakar",
+          "en": "baked clay"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "105:5",
+      "surah": 105,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَجَعَلَهُمْ",
+          "transliteration": "fajaʿalahum",
+          "id": "lalu Dia menjadikan mereka",
+          "en": "Then He made them"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "كَعَصْفٍۢ",
+          "transliteration": "kaʿaṣfin",
+          "id": "seperti daun",
+          "en": "like straw"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "مَّأْكُولٍۭ",
+          "transliteration": "makūlin",
+          "id": "dimakan",
+          "en": "eaten up"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "chapter": 110,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "110:1",
+      "surah": 110,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِذَا",
+          "transliteration": "idhā",
+          "id": "apabila",
+          "en": "When"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "جَآءَ",
+          "transliteration": "jāa",
+          "id": "datang",
+          "en": "comes"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "نَصْرُ",
+          "transliteration": "naṣru",
+          "id": "pertolongan",
+          "en": "(the) Help"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "(of) Allah"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَٱلْفَتْحُ",
+          "transliteration": "wal-fatḥu",
+          "id": "dan kemenangan",
+          "en": "and the Victory"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "110:2",
+      "surah": 110,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَرَأَيْتَ",
+          "transliteration": "wara-ayta",
+          "id": "dan kamu lihat",
+          "en": "And you see"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلنَّاسَ",
+          "transliteration": "l-nāsa",
+          "id": "manusia",
+          "en": "the people"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "يَدْخُلُونَ",
+          "transliteration": "yadkhulūna",
+          "id": "masuk",
+          "en": "entering"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "kedalam",
+          "en": "into"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "دِينِ",
+          "transliteration": "dīni",
+          "id": "agama",
+          "en": "(the) religion"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "ٱللَّهِ",
+          "transliteration": "l-lahi",
+          "id": "Allah",
+          "en": "(of) Allah"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "أَفْوَاجًۭا",
+          "transliteration": "afwājan",
+          "id": "berbondong-bondong",
+          "en": "(in) multitudes"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "110:3",
+      "surah": 110,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَسَبِّحْ",
+          "transliteration": "fasabbiḥ",
+          "id": "maka bertasbihlah",
+          "en": "Then glorify"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "بِحَمْدِ",
+          "transliteration": "biḥamdi",
+          "id": "dengan memuji",
+          "en": "with (the) praises"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "رَبِّكَ",
+          "transliteration": "rabbika",
+          "id": "Tuhanmu",
+          "en": "(of) your Lord"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَٱسْتَغْفِرْهُ ۚ",
+          "transliteration": "wa-is'taghfir'hu",
+          "id": "dan mohonlah ampun",
+          "en": "and ask His forgiveness"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "إِنَّهُۥ",
+          "transliteration": "innahu",
+          "id": "sesungguhnya Dia",
+          "en": "Indeed, He"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كَانَ",
+          "transliteration": "kāna",
+          "id": "adalah Dia",
+          "en": "is"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "تَوَّابًۢا",
+          "transliteration": "tawwāban",
+          "id": "Maha Penerima Taubat",
+          "en": "Oft-Returning"
+        },
+        {
+          "position": 8,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    }
+  ]
+}

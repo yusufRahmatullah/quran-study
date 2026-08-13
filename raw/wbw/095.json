@@ -1,0 +1,398 @@
+{
+  "chapter": 95,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "95:1",
+      "surah": 95,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱلتِّينِ",
+          "transliteration": "wal-tīni",
+          "id": "demi tin",
+          "en": "By the fig"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "وَٱلزَّيْتُونِ",
+          "transliteration": "wal-zaytūni",
+          "id": "dan zaitun",
+          "en": "and the olive"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "95:2",
+      "surah": 95,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَطُورِ",
+          "transliteration": "waṭūri",
+          "id": "dan bukit",
+          "en": "And (the) Mount"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "سِينِينَ",
+          "transliteration": "sīnīna",
+          "id": "Sinai",
+          "en": "Sinai"
+        },
+        {
+          "position": 3,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "95:3",
+      "surah": 95,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَهَـٰذَا",
+          "transliteration": "wahādhā",
+          "id": "dan ini",
+          "en": "And this"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلْبَلَدِ",
+          "transliteration": "l-baladi",
+          "id": "negri",
+          "en": "[the] city"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْأَمِينِ",
+          "transliteration": "l-amīni",
+          "id": "aman",
+          "en": "[the] secure"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "95:4",
+      "surah": 95,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "لَقَدْ",
+          "transliteration": "laqad",
+          "id": "sesungguhnya",
+          "en": "Indeed"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "خَلَقْنَا",
+          "transliteration": "khalaqnā",
+          "id": "Kami telah menciptakan",
+          "en": "We created"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْإِنسَـٰنَ",
+          "transliteration": "l-insāna",
+          "id": "manusia",
+          "en": "man"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "فِىٓ",
+          "transliteration": "fī",
+          "id": "dalam",
+          "en": "in"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "أَحْسَنِ",
+          "transliteration": "aḥsani",
+          "id": "sebaik-baik",
+          "en": "(the) best"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "تَقْوِيمٍۢ",
+          "transliteration": "taqwīmin",
+          "id": "bentuk",
+          "en": "mould"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "95:5",
+      "surah": 95,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "ثُمَّ",
+          "transliteration": "thumma",
+          "id": "kemudian",
+          "en": "Then"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "رَدَدْنَـٰهُ",
+          "transliteration": "radadnāhu",
+          "id": "Kami kembalikan",
+          "en": "We returned him"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَسْفَلَ",
+          "transliteration": "asfala",
+          "id": "lebih rendah/paling rendah",
+          "en": "(to the) lowest"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "سَـٰفِلِينَ",
+          "transliteration": "sāfilīna",
+          "id": "tempat yang rendah",
+          "en": "(of the) low"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    },
+    {
+      "verse_key": "95:6",
+      "surah": 95,
+      "ayah": 6,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "إِلَّا",
+          "transliteration": "illā",
+          "id": "kecuali",
+          "en": "Except"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱلَّذِينَ",
+          "transliteration": "alladhīna",
+          "id": "orang-orang yang",
+          "en": "those who"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ءَامَنُوا۟",
+          "transliteration": "āmanū",
+          "id": "beriman",
+          "en": "believe"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "وَعَمِلُوا۟",
+          "transliteration": "waʿamilū",
+          "id": "dan mereka berbuat/beramal",
+          "en": "and do"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "ٱلصَّـٰلِحَـٰتِ",
+          "transliteration": "l-ṣāliḥāti",
+          "id": "kebajikan/saleh",
+          "en": "righteous deeds"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "فَلَهُمْ",
+          "transliteration": "falahum",
+          "id": "maka bagi mereka",
+          "en": "then for them"
+        },
+        {
+          "position": 7,
+          "char_type": "word",
+          "ar": "أَجْرٌ",
+          "transliteration": "ajrun",
+          "id": "pahala",
+          "en": "(is a) reward"
+        },
+        {
+          "position": 8,
+          "char_type": "word",
+          "ar": "غَيْرُ",
+          "transliteration": "ghayru",
+          "id": "bukan/tidak",
+          "en": "never"
+        },
+        {
+          "position": 9,
+          "char_type": "word",
+          "ar": "مَمْنُونٍۢ",
+          "transliteration": "mamnūnin",
+          "id": "terputus",
+          "en": "ending"
+        },
+        {
+          "position": 10,
+          "char_type": "end",
+          "ar": "٦",
+          "transliteration": null,
+          "id": "(6)",
+          "en": "(6)"
+        }
+      ]
+    },
+    {
+      "verse_key": "95:7",
+      "surah": 95,
+      "ayah": 7,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فَمَا",
+          "transliteration": "famā",
+          "id": "maka apakah",
+          "en": "Then what"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يُكَذِّبُكَ",
+          "transliteration": "yukadhibuka",
+          "id": "mendustakanmu",
+          "en": "causes you to deny"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بَعْدُ",
+          "transliteration": "baʿdu",
+          "id": "sesudah",
+          "en": "after (this)"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "بِٱلدِّينِ",
+          "transliteration": "bil-dīni",
+          "id": "hari pembalasan/agama",
+          "en": "the judgment"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٧",
+          "transliteration": null,
+          "id": "(7)",
+          "en": "(7)"
+        }
+      ]
+    },
+    {
+      "verse_key": "95:8",
+      "surah": 95,
+      "ayah": 8,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "أَلَيْسَ",
+          "transliteration": "alaysa",
+          "id": "bukankah",
+          "en": "Is not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "ٱللَّهُ",
+          "transliteration": "l-lahu",
+          "id": "Allah",
+          "en": "Allah"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "بِأَحْكَمِ",
+          "transliteration": "bi-aḥkami",
+          "id": "lebih bijaksana/seadil-adilnya",
+          "en": "(the) Most Just"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "ٱلْحَـٰكِمِينَ",
+          "transliteration": "l-ḥākimīna",
+          "id": "para hakim",
+          "en": "(of) the Judges"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٨",
+          "transliteration": null,
+          "id": "(8)",
+          "en": "(8)"
+        }
+      ]
+    }
+  ]
+}

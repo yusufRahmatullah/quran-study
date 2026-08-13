@@ -1,0 +1,265 @@
+{
+  "chapter": 111,
+  "source": "https://api.quran.com/api/v4/verses/by_chapter",
+  "verses": [
+    {
+      "verse_key": "111:1",
+      "surah": 111,
+      "ayah": 1,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "تَبَّتْ",
+          "transliteration": "tabbat",
+          "id": "binasalah",
+          "en": "Perish"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "يَدَآ",
+          "transliteration": "yadā",
+          "id": "kedua tangan",
+          "en": "(the) hands"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "أَبِى",
+          "transliteration": "abī",
+          "id": "Abu",
+          "en": "(of) Abu"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَهَبٍۢ",
+          "transliteration": "lahabin",
+          "id": "Lahab",
+          "en": "Lahab"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَتَبَّ",
+          "transliteration": "watabba",
+          "id": "sebenar-benar binasa",
+          "en": "and perish he"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "١",
+          "transliteration": null,
+          "id": "(1)",
+          "en": "(1)"
+        }
+      ]
+    },
+    {
+      "verse_key": "111:2",
+      "surah": 111,
+      "ayah": 2,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "مَآ",
+          "transliteration": "mā",
+          "id": "tidak",
+          "en": "Not"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "أَغْنَىٰ",
+          "transliteration": "aghnā",
+          "id": "berguna",
+          "en": "(will) avail"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "عَنْهُ",
+          "transliteration": "ʿanhu",
+          "id": "dari padanya/kepadanya",
+          "en": "him"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مَالُهُۥ",
+          "transliteration": "māluhu",
+          "id": "hartanya",
+          "en": "his wealth"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "وَمَا",
+          "transliteration": "wamā",
+          "id": "dan apa",
+          "en": "and what"
+        },
+        {
+          "position": 6,
+          "char_type": "word",
+          "ar": "كَسَبَ",
+          "transliteration": "kasaba",
+          "id": "yang ia usahakan",
+          "en": "he earned"
+        },
+        {
+          "position": 7,
+          "char_type": "end",
+          "ar": "٢",
+          "transliteration": null,
+          "id": "(2)",
+          "en": "(2)"
+        }
+      ]
+    },
+    {
+      "verse_key": "111:3",
+      "surah": 111,
+      "ayah": 3,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "سَيَصْلَىٰ",
+          "transliteration": "sayaṣlā",
+          "id": "kelak ia akan masuk",
+          "en": "He will be burnt"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "نَارًۭا",
+          "transliteration": "nāran",
+          "id": "api",
+          "en": "(in) a Fire"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ذَاتَ",
+          "transliteration": "dhāta",
+          "id": "mempunyai",
+          "en": "of"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "لَهَبٍۢ",
+          "transliteration": "lahabin",
+          "id": "begejolak",
+          "en": "Blazing Flames"
+        },
+        {
+          "position": 5,
+          "char_type": "end",
+          "ar": "٣",
+          "transliteration": null,
+          "id": "(3)",
+          "en": "(3)"
+        }
+      ]
+    },
+    {
+      "verse_key": "111:4",
+      "surah": 111,
+      "ayah": 4,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "وَٱمْرَأَتُهُۥ",
+          "transliteration": "wa-im'ra-atuhu",
+          "id": "dan istrinya",
+          "en": "And his wife"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "حَمَّالَةَ",
+          "transliteration": "ḥammālata",
+          "id": "pembawa",
+          "en": "(the) carrier"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "ٱلْحَطَبِ",
+          "transliteration": "l-ḥaṭabi",
+          "id": "kayu bakar",
+          "en": "(of) firewood"
+        },
+        {
+          "position": 4,
+          "char_type": "end",
+          "ar": "٤",
+          "transliteration": null,
+          "id": "(4)",
+          "en": "(4)"
+        }
+      ]
+    },
+    {
+      "verse_key": "111:5",
+      "surah": 111,
+      "ayah": 5,
+      "words": [
+        {
+          "position": 1,
+          "char_type": "word",
+          "ar": "فِى",
+          "transliteration": "fī",
+          "id": "pada",
+          "en": "In"
+        },
+        {
+          "position": 2,
+          "char_type": "word",
+          "ar": "جِيدِهَا",
+          "transliteration": "jīdihā",
+          "id": "lehernya",
+          "en": "her neck"
+        },
+        {
+          "position": 3,
+          "char_type": "word",
+          "ar": "حَبْلٌۭ",
+          "transliteration": "ḥablun",
+          "id": "tali",
+          "en": "(will be) a rope"
+        },
+        {
+          "position": 4,
+          "char_type": "word",
+          "ar": "مِّن",
+          "transliteration": "min",
+          "id": "dari",
+          "en": "of"
+        },
+        {
+          "position": 5,
+          "char_type": "word",
+          "ar": "مَّسَدٍۭ",
+          "transliteration": "masadin",
+          "id": "sabut",
+          "en": "palm-fiber"
+        },
+        {
+          "position": 6,
+          "char_type": "end",
+          "ar": "٥",
+          "transliteration": null,
+          "id": "(5)",
+          "en": "(5)"
+        }
+      ]
+    }
+  ]
+}
