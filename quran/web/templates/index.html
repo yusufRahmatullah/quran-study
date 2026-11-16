@@ -52,66 +52,88 @@
       </header>
 
       <section id="view-ayah" class="view active">
-        <div class="ayah-header">
-          <span id="ayah-ref" class="ref-badge">1:1</span>
-          <span id="ayah-surah-name" class="surah-name">Al-Fatihah</span>
-          <button type="button" id="ayah-page-link" class="link-btn hidden" title="Open mushaf page">Page —</button>
-          <div class="ayah-actions">
-            <a id="ayah-corpus-link" class="link-btn" href="#" target="_blank" rel="noopener" title="Word-by-word grammar on corpus.quran.com">Corpus grammar →</a>
-            <button type="button" id="btn-bookmark" class="link-btn" aria-pressed="false" title="Bookmark this ayah">☆ Save</button>
-            <button type="button" id="btn-export-ayah" class="link-btn" title="Copy ayah data to clipboard">Export</button>
+        <div id="ayah-single">
+          <div class="ayah-header">
+            <span id="ayah-ref" class="ref-badge">1:1</span>
+            <span id="ayah-surah-name" class="surah-name">Al-Fatihah</span>
+            <button type="button" id="ayah-page-link" class="link-btn hidden" title="Open mushaf page">Page —</button>
+            <div class="ayah-actions">
+              <a id="ayah-corpus-link" class="link-btn" href="#" target="_blank" rel="noopener" title="Word-by-word grammar on corpus.quran.com">Corpus grammar →</a>
+              <button type="button" id="btn-bookmark" class="link-btn" aria-pressed="false" title="Bookmark this ayah">☆ Save</button>
+              <button type="button" id="btn-export-ayah" class="link-btn" title="Copy ayah data to clipboard">Export</button>
+            </div>
+          </div>
+          <p id="ayah-arabic" class="ayah-arabic" dir="rtl" lang="ar"></p>
+          <details id="ayah-treebank-panel" class="ayah-treebank-panel hidden">
+            <summary>Syntax tree</summary>
+            <p id="ayah-treebank-meta" class="ayah-treebank-meta muted"></p>
+            <div id="ayah-treebank" class="ayah-treebank" aria-label="Dependency tree"></div>
+          </details>
+          <details id="ayah-wbw-panel" class="ayah-wbw-panel">
+            <summary>Word-by-word</summary>
+            <div id="wbw-flow" class="wbw-flow" dir="rtl" lang="ar"></div>
+            <div class="wbw-footer">
+              <div class="meta-block">
+                <span class="label">English gloss</span>
+                <p id="wbw-ayah-en" class="muted"></p>
+              </div>
+            </div>
+          </details>
+          <div class="ayah-meta">
+            <div class="meta-block">
+              <span class="label">Indonesian</span>
+              <p id="ayah-id"></p>
+            </div>
+            <div class="meta-block">
+              <span class="label">Transliteration</span>
+              <p id="ayah-en" class="mono"></p>
+            </div>
+            <div class="meta-block">
+              <span class="label">My translit (search)</span>
+              <p id="ayah-translit-my" class="mono muted"></p>
+            </div>
+            <div class="meta-block" id="ayah-note-block">
+              <span class="label">My note <span id="ayah-note-status" class="note-status muted"></span></span>
+              <textarea id="ayah-note" class="note-input" rows="3" placeholder="Private note for this ayah (stored in this browser only)"></textarea>
+            </div>
+            <div class="meta-block hidden" id="ayah-roots-block">
+              <span class="label">Roots in this ayah</span>
+              <div id="ayah-roots" class="ayah-roots"></div>
+            </div>
+            <div class="meta-block" id="ayah-index-block">
+              <span class="label">Index topics</span>
+              <ul id="ayah-index-tags" class="index-tags"></ul>
+            </div>
+            <div class="meta-block hidden" id="ayah-related-block">
+              <div class="label-row">
+                <div>
+                  <span class="label">Related ayahs</span>
+                  <p id="ayah-related-summary" class="related-panel-summary muted"></p>
+                </div>
+                <button type="button" id="btn-ayah-graph" class="link-btn">View graph →</button>
+              </div>
+              <ul id="ayah-related-list" class="related-ayah-list"></ul>
+            </div>
+            <div class="meta-block hidden" id="ayah-hadith-block">
+              <span class="label">Hadith citing this ayah</span>
+              <p id="ayah-hadith-summary" class="related-panel-summary muted"></p>
+              <ul id="ayah-hadith-list" class="related-ayah-list"></ul>
+            </div>
           </div>
         </div>
-        <p id="ayah-arabic" class="ayah-arabic" dir="rtl" lang="ar"></p>
-        <details id="ayah-treebank-panel" class="ayah-treebank-panel hidden">
-          <summary>Syntax tree</summary>
-          <p id="ayah-treebank-meta" class="ayah-treebank-meta muted"></p>
-          <div id="ayah-treebank" class="ayah-treebank" aria-label="Dependency tree"></div>
-        </details>
-        <details id="ayah-wbw-panel" class="ayah-wbw-panel">
-          <summary>Word-by-word</summary>
-          <div id="wbw-flow" class="wbw-flow" dir="rtl" lang="ar"></div>
-          <div class="wbw-footer">
-            <div class="meta-block">
-              <span class="label">English gloss</span>
-              <p id="wbw-ayah-en" class="muted"></p>
+        <div id="ayah-range" class="hidden">
+          <div class="ayah-header">
+            <span id="range-ref" class="ref-badge">—</span>
+            <span id="range-surah-name" class="surah-name"></span>
+            <span id="range-note" class="muted range-note"></span>
+          </div>
+          <div id="range-list" class="range-list"></div>
+          <div class="ayah-meta">
+            <div class="meta-block hidden" id="range-hadith-block">
+              <span class="label">Hadith citing this passage</span>
+              <p id="range-hadith-summary" class="related-panel-summary muted"></p>
+              <ul id="range-hadith-list" class="related-ayah-list"></ul>
             </div>
-          </div>
-        </details>
-        <div class="ayah-meta">
-          <div class="meta-block">
-            <span class="label">Indonesian</span>
-            <p id="ayah-id"></p>
-          </div>
-          <div class="meta-block">
-            <span class="label">Transliteration</span>
-            <p id="ayah-en" class="mono"></p>
-          </div>
-          <div class="meta-block">
-            <span class="label">My translit (search)</span>
-            <p id="ayah-translit-my" class="mono muted"></p>
-          </div>
-          <div class="meta-block" id="ayah-note-block">
-            <span class="label">My note <span id="ayah-note-status" class="note-status muted"></span></span>
-            <textarea id="ayah-note" class="note-input" rows="3" placeholder="Private note for this ayah (stored in this browser only)"></textarea>
-          </div>
-          <div class="meta-block hidden" id="ayah-roots-block">
-            <span class="label">Roots in this ayah</span>
-            <div id="ayah-roots" class="ayah-roots"></div>
-          </div>
-          <div class="meta-block" id="ayah-index-block">
-            <span class="label">Index topics</span>
-            <ul id="ayah-index-tags" class="index-tags"></ul>
-          </div>
-          <div class="meta-block hidden" id="ayah-related-block">
-            <div class="label-row">
-              <div>
-                <span class="label">Related ayahs</span>
-                <p id="ayah-related-summary" class="related-panel-summary muted"></p>
-              </div>
-              <button type="button" id="btn-ayah-graph" class="link-btn">View graph →</button>
-            </div>
-            <ul id="ayah-related-list" class="related-ayah-list"></ul>
           </div>
         </div>
       </section>
@@ -317,6 +339,10 @@
           <div class="meta-block">
             <span class="label">Indonesian</span>
             <p id="hadith-id"></p>
+          </div>
+          <div class="meta-block hidden" id="hadith-ayahs-block">
+            <span class="label">Ayahs cited in this hadith</span>
+            <ul id="hadith-ayahs-list" class="related-ayah-list"></ul>
           </div>
         </div>
         <details id="hadith-search-panel" class="hadith-search-panel">

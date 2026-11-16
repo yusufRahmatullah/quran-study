@@ -1,6 +1,7 @@
 const state = {
   surah: 1,
   ayah: 1,
+  ayahEnd: 0, // >ayah means range view (?a=..&ae=..)
   ayahCount: 7,
   view: 'ayah',
   surahs: [],
@@ -77,21 +78,29 @@ function showError(msg) {
   el.classList.remove('hidden');
 }
 
+// Accepts "2:255", "2 255" and the range form "5:44-47".
 function parseRef(text) {
-  const parts = text.trim().replace(':', ' ').split(/\s+/);
-  if (parts.length !== 2) throw new Error('Use surah:ayah format');
-  const surah = parseInt(parts[0], 10);
-  const ayah = parseInt(parts[1], 10);
-  if (Number.isNaN(surah) || Number.isNaN(ayah)) throw new Error('Invalid reference');
-  return { surah, ayah };
+  const m = text.trim().match(/^(\d+)\s*[:\s]\s*(\d+)(?:\s*[-–]\s*(\d+))?$/);
+  if (!m) throw new Error('Use surah:ayah or surah:ayah-ayah format');
+  const surah = parseInt(m[1], 10);
+  const ayah = parseInt(m[2], 10);
+  const end = m[3] ? parseInt(m[3], 10) : 0;
+  if (end && end < ayah) throw new Error('Range end must be after its start');
+  return { surah, ayah, end: end > ayah ? end : 0 };
 }
 
-function setRef(surah, ayah, pushUrl = true) {
+function refLabel(surah, ayah, end) {
+  return end > ayah ? `${surah}:${ayah}-${end}` : `${surah}:${ayah}`;
+}
+
+// `end` > ayah selects the range view. Every caller that omits it gets a single ayah.
+function setRef(surah, ayah, pushUrl = true, end = 0) {
   state.surah = surah;
   state.ayah = ayah;
+  state.ayahEnd = end > ayah ? end : 0;
   const meta = state.surahs.find((s) => s.number === surah);
   state.ayahCount = meta ? meta.ayah_count : 999;
-  $('#ref-input').value = `${surah}:${ayah}`;
+  $('#ref-input').value = refLabel(surah, ayah, state.ayahEnd);
   highlightSurah(surah);
   if (pushUrl) syncUrl();
 }
@@ -102,6 +111,7 @@ function syncUrl({ replace = false, immediate = false } = {}) {
     const params = new URLSearchParams();
     params.set('s', String(state.surah));
     params.set('a', String(state.ayah));
+    if (state.view === 'ayah' && state.ayahEnd > state.ayah) params.set('ae', String(state.ayahEnd));
     if (state.view !== 'ayah') params.set('view', state.view);
     if (state.view === 'page') params.set('page', String(state.page.number));
     if (state.view === 'words' && state.words.key) {
@@ -182,6 +192,13 @@ function renderSurahList(filter = '') {
 
 async function loadAyah() {
   showError('');
+  const isRange = state.ayahEnd > state.ayah;
+  $('#ayah-single').classList.toggle('hidden', isRange);
+  $('#ayah-range').classList.toggle('hidden', !isRange);
+  if (isRange) {
+    await loadAyahRange();
+    return;
+  }
   resetWbwPanel();
   renderAyahSaved();
   const res = await fetch(`/api/ayah/${state.surah}/${state.ayah}`);
@@ -205,6 +222,7 @@ async function loadAyah() {
   renderAyahIndexTags(data.index_tags || []);
   renderAyahRoots(data.roots);
   renderAyahRelated(data.related);
+  loadCitingHadith('ayah-hadith', state.surah, state.ayah, 0);
   resetTreebankPanel();
   const pageLink = $('#ayah-page-link');
   if (pageLink) {
@@ -217,6 +235,209 @@ async function loadAyah() {
       pageLink.onclick = null;
     }
   }
+}
+
+// "44,45,46,47,50" -> "44–47, 50"
+function compressRanges(nums) {
+  const out = [];
+  let i = 0;
+  while (i < nums.length) {
+    let j = i;
+    while (j + 1 < nums.length && nums[j + 1] === nums[j] + 1) j += 1;
+    out.push(j > i ? `${nums[i]}–${nums[j]}` : String(nums[i]));
+    i = j + 1;
+  }
+  return out.join(', ');
+}
+
+const CITING_HADITH_SHOWN = 10;
+
+// Hadith that explicitly cite an ayah (or a range). prefix: 'ayah-hadith' | 'range-hadith'.
+async function loadCitingHadith(prefix, surah, ayah, end) {
+  const block = $(`#${prefix}-block`);
+  const ul = $(`#${prefix}-list`);
+  block.classList.add('hidden');
+  ul.innerHTML = '';
+  if (!state.hadith.available) return;
+  let data;
+  try {
+    const qs = end > ayah ? `?end=${end}` : '';
+    const res = await fetch(`/api/ayah/${surah}/${ayah}/hadith${qs}`);
+    if (!res.ok) return;
+    data = await res.json();
+  } catch {
+    return;
+  }
+  // The user may have moved on while the request was in flight.
+  if (state.surah !== surah || state.ayah !== ayah) return;
+  if (!data.available || !data.total) return;
+
+  block.classList.remove('hidden');
+  const isRange = end > ayah;
+  $(`#${prefix}-summary`).textContent =
+    `${data.total} hadith · explicit citations only (e.g. "Qs. Al Baqarah: 187")`;
+
+  const renderItem = (h) => {
+    const li = document.createElement('li');
+    li.className = 'related-ayah-item hadith-cite-item';
+    const main = document.createElement('button');
+    main.type = 'button';
+    main.className = 'related-ayah-main';
+    const cites = isRange
+      ? `<span class="related-ayah-weight">ayah ${escapeHtml(compressRanges(h.cites))}</span>`
+      : '';
+    main.innerHTML = `
+      <div class="related-ayah-head">
+        <span class="related-ayah-ref">${escapeHtml(h.book_name_short)} ${h.number}</span>
+        ${cites}
+      </div>
+      <p class="related-ayah-snippet">${escapeHtml(h.snippet)}</p>
+    `;
+    main.addEventListener('click', () => openHadithView(h.book, h.number));
+    li.appendChild(main);
+    return li;
+  };
+
+  data.hadith.slice(0, CITING_HADITH_SHOWN).forEach((h) => ul.appendChild(renderItem(h)));
+  if (data.total > CITING_HADITH_SHOWN) {
+    const more = document.createElement('li');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'related-ayah-more';
+    btn.textContent = `Show all ${data.total} →`;
+    btn.addEventListener('click', () => {
+      more.remove();
+      data.hadith.slice(CITING_HADITH_SHOWN).forEach((h) => ul.appendChild(renderItem(h)));
+    });
+    more.appendChild(btn);
+    ul.appendChild(more);
+  }
+}
+
+// Range view: ?s=5&a=44&ae=47 stacks ayahs 44..47 of surah 5.
+async function loadAyahRange() {
+  const { surah, ayah, ayahEnd } = state;
+  const res = await fetch(`/api/range/${surah}/${ayah}/${ayahEnd}`);
+  if (!res.ok) {
+    showError((await res.json()).detail || 'Failed to load ayahs');
+    return;
+  }
+  const data = await res.json();
+  if (state.surah !== surah || state.ayah !== ayah || state.ayahEnd !== ayahEnd) return;
+  state.ayahCount = data.ayah_count;
+
+  if (data.end <= data.start) {
+    // The end was clamped to the surah's last ayah, so only one ayah is left.
+    setRef(surah, ayah, false);
+    syncUrl({ replace: true, immediate: true });
+    await loadAyah();
+    return;
+  }
+  if (data.end !== ayahEnd) {
+    state.ayahEnd = data.end;
+    $('#ref-input').value = refLabel(surah, ayah, data.end);
+    syncUrl({ replace: true, immediate: true });
+  }
+
+  $('#range-ref').textContent = refLabel(surah, data.start, data.end);
+  $('#range-surah-name').textContent = data.surah_name;
+  const capped = ayahEnd > data.end && data.ayahs.length >= data.max_range;
+  $('#range-note').textContent = capped
+    ? `Showing the first ${data.ayahs.length} ayahs (limit per view).`
+    : `${data.ayahs.length} ayahs`;
+
+  const list = $('#range-list');
+  list.innerHTML = '';
+  data.ayahs.forEach((item) => list.appendChild(buildRangeCard(item)));
+  loadCitingHadith('range-hadith', surah, ayah, data.end);
+}
+
+function buildRangeCard(item) {
+  const key = item.ref;
+  const card = document.createElement('article');
+  card.className = 'range-card';
+
+  const head = document.createElement('div');
+  head.className = 'range-card-head';
+  const open = document.createElement('button');
+  open.type = 'button';
+  open.className = 'ref-badge range-open';
+  open.title = 'Open this ayah on its own';
+  open.textContent = item.ref;
+  open.addEventListener('click', () => goToAyah(item.surah, item.ayah));
+  const save = document.createElement('button');
+  save.type = 'button';
+  save.className = 'link-btn range-save';
+  head.append(open, save);
+
+  const arabic = document.createElement('p');
+  arabic.className = 'ayah-arabic range-arabic';
+  arabic.dir = 'rtl';
+  arabic.lang = 'ar';
+  arabic.textContent = item.text;
+
+  const idText = document.createElement('p');
+  idText.className = 'range-id';
+  idText.textContent = item.id;
+
+  const details = document.createElement('details');
+  details.className = 'range-note-box';
+  const summary = document.createElement('summary');
+  summary.textContent = 'My note';
+  const note = document.createElement('textarea');
+  note.className = 'note-input';
+  note.rows = 3;
+  note.placeholder = 'Private note for this ayah (stored in this browser only)';
+  details.append(summary, note);
+
+  const paint = () => {
+    const entry = readSaved()[key];
+    const on = Boolean(entry?.bookmarked);
+    save.textContent = on ? '★ Saved' : '☆ Save';
+    save.setAttribute('aria-pressed', String(on));
+    save.classList.toggle('active', on);
+  };
+  const entry = readSaved()[key];
+  note.value = entry?.note || '';
+  if (note.value) details.open = true;
+  paint();
+  save.addEventListener('click', () => {
+    if (updateSaved(key, { bookmarked: !readSaved()[key]?.bookmarked })) paint();
+  });
+  note.addEventListener('input', () => {
+    if (updateSaved(key, { note: note.value })) paint();
+  });
+
+  card.append(head, arabic, idText, details);
+  return card;
+}
+
+function renderHadithAyahs(ayahs) {
+  const block = $('#hadith-ayahs-block');
+  const ul = $('#hadith-ayahs-list');
+  ul.innerHTML = '';
+  if (!ayahs || !ayahs.length) {
+    block.classList.add('hidden');
+    return;
+  }
+  block.classList.remove('hidden');
+  ayahs.forEach((a) => {
+    const li = document.createElement('li');
+    li.className = 'related-ayah-item hadith-cite-item';
+    const main = document.createElement('button');
+    main.type = 'button';
+    main.className = 'related-ayah-main';
+    main.innerHTML = `
+      <div class="related-ayah-head">
+        <span class="related-ayah-ref">${escapeHtml(a.ref)}</span>
+        <span class="related-ayah-weight">${escapeHtml(a.surah_name)}</span>
+      </div>
+      <p class="related-ayah-snippet">${escapeHtml(a.id)}</p>
+    `;
+    main.addEventListener('click', () => goToAyah(a.surah, a.ayah, a.end));
+    li.appendChild(main);
+    ul.appendChild(li);
+  });
 }
 
 function renderAyahRoots(roots) {
@@ -2184,8 +2405,8 @@ function toArabicNumeral(n) {
   return String(n).replace(/\d/g, (d) => digits[Number(d)]);
 }
 
-function goToAyah(surah, ayah) {
-  setRef(surah, ayah, false);
+function goToAyah(surah, ayah, end = 0) {
+  setRef(surah, ayah, false, end);
   setView('ayah');
 }
 
@@ -2204,7 +2425,7 @@ async function restoreFromUrl() {
   try {
     initFromUrl();
     applyViewDom(state.view);
-    setRef(state.surah, state.ayah, false);
+    setRef(state.surah, state.ayah, false, state.ayahEnd);
     highlightSurah(state.surah);
     await loadCurrentView();
   } finally {
@@ -2457,6 +2678,7 @@ async function loadHadithView() {
   $('#hadith-book-name').textContent = data.book_name;
   $('#hadith-arabic').textContent = data.arab;
   $('#hadith-id').textContent = data.id;
+  renderHadithAyahs(data.ayahs);
 }
 
 function goToHadithRef() {
@@ -2731,8 +2953,8 @@ async function importSaved(file) {
 
 function goToRef() {
   try {
-    const { surah, ayah } = parseRef($('#ref-input').value);
-    setRef(surah, ayah);
+    const { surah, ayah, end } = parseRef($('#ref-input').value);
+    setRef(surah, ayah, true, end);
     loadCurrentView();
   } catch (e) {
     showError(e.message);
@@ -2805,6 +3027,8 @@ async function exportCurrentAyah() {
 
 function navAyah(delta) {
   let { surah, ayah } = state;
+  // From a range, "next" continues after its last ayah and "prev" before its first.
+  if (state.ayahEnd > state.ayah && delta > 0) ayah = state.ayahEnd;
   ayah += delta;
   if (ayah > state.ayahCount) {
     surah += 1;
@@ -2827,8 +3051,10 @@ function initFromUrl() {
   if (!Number.isNaN(s) && !Number.isNaN(a)) {
     state.surah = s;
     state.ayah = a;
+    const ae = parseInt(params.get('ae') || '0', 10);
+    state.ayahEnd = !Number.isNaN(ae) && ae > a ? ae : 0;
     const refInput = $('#ref-input');
-    if (refInput) refInput.value = `${s}:${a}`;
+    if (refInput) refInput.value = refLabel(s, a, state.ayahEnd);
   }
 
   state.view = params.get('view') || 'ayah';
@@ -2886,7 +3112,7 @@ function initFromUrl() {
 document.addEventListener('DOMContentLoaded', async () => {
   initFromUrl();
   await loadMeta();
-  setRef(state.surah, state.ayah, false);
+  setRef(state.surah, state.ayah, false, state.ayahEnd);
   setView(state.view, false);
   syncUrl({ replace: true, immediate: true });
 

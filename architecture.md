@@ -110,6 +110,21 @@ Helpers: `quran/gloss_group.py` (Indonesian gloss grouping), `quran/ar_norm.py` 
 
 Build: `scripts/build_treebank.py`
 
+### `HadithStore` (`quran/hadith_store.py`) — Hadith tab + Quran ↔ Hadith links
+
+| File | Used for |
+|------|----------|
+| `hadith/meta.json`, `hadith/books/*.json` | Hadith text (Arabic + Indonesian) |
+| `hadith/xref.json` | Ayah ↔ hadith links: `by_ayah` (`"2:187"` → `[book, number]`), `by_hadith` (`"bukhari:1"` → `[{s, a, ae?}]`) |
+
+Build: `scripts/fetch_hadith.py`, then `scripts/build_hadith_xref.py` for `xref.json`.
+
+The xref covers **explicit citations only** (`Qs. Al Baqarah: 187`, `surat Al-Baqarah ayat 255`). A hadith that quotes an ayah without naming the surah is not linked. The script resolves the surah **name**; a numeric prefix is only used to flag conflicts. Spelling variants live in `ALIASES`, and `OVERRIDES` fixes citations that are wrong in the source (each checked against the quoted ayah text). Re-run the script after editing either table; it prints unresolved names, invalid ayahs and prefix conflicts.
+
+## Ayah URL: single ayah and range
+
+`/?s=5&a=44` shows one ayah. Add `ae` (ayah end) for a range: `/?s=5&a=44&ae=47` stacks ayahs 44–47 of that surah, each with Save and a note. The ref box accepts `5:44-47` too. The server caps a range at 50 ayahs and at the end of the surah. Cross-surah ranges are not supported. Every code path that calls `setRef()` without `end` gets a single ayah.
+
 ## API routes → store
 
 | Route | Store | UI tab / feature |
@@ -126,6 +141,9 @@ Build: `scripts/build_treebank.py`
 | `GET /api/wbw/word/{field}/{key}` | `WbwStatsStore` + `CorpusStore` enrich | Words detail |
 | `GET /api/corpus/*` | `CorpusStore` | Roots / Meanings |
 | `GET /api/treebank/{s}/{a}` | `TreebankStore` | Ayah syntax tree |
+| `GET /api/range/{s}/{start}/{end}` | `QuranStore` | Ayah range view (`ae`) |
+| `GET /api/ayah/{s}/{a}/hadith?end=` | `HadithStore` xref | "Hadith citing this ayah" |
+| `GET /api/hadith/{book}/{n}` | `HadithStore` + xref | Hadith view, incl. `ayahs` it cites |
 
 ## Optional data (503 if missing)
 
@@ -136,6 +154,7 @@ Build: `scripts/build_treebank.py`
 | Roots / Meanings | `corpus/*` (see above) |
 | Related graph | `graph/meta.json`, `graph/neighbors.json` |
 | Syntax tree panel | `treebank/ayahs.json` |
+| Hadith ↔ ayah links | `hadith/xref.json` (the panels stay hidden if missing) |
 
 Core ayah + WBW work with only `quran.json`, `wbw.json`, and translit files.
 
@@ -150,6 +169,7 @@ wbw.json + index     → build_ayah_graph.py         → graph/
 wbw.json             → build_wbw_stats.py          → wbw/
 corpus morphology    → fetch + build_corpus.py     → corpus/
 corpus + wbw         → build_treebank.py           → treebank/
+hadith books         → build_hadith_xref.py        → hadith/xref.json
 ```
 
 Details: `info.md` (data catalog), `HUMAN.md` (usage).

@@ -81,6 +81,25 @@ def _ayah_payload(surah: int, ayah: int, *, related_limit: int = 15) -> dict:
     return payload
 
 
+def _hadith_ayahs(book: str, number: int) -> list[dict]:
+    """Ayahs a hadith cites, with surah name and a translation snippet."""
+    out = []
+    for c in hadith_store.ayahs_cited_by(book, number):
+        start = int(c['a'])
+        end = int(c.get('ae', start))
+        first = store.get_ayah(c['s'], start) or {}
+        text = first.get('id', '')
+        out.append({
+            'surah': c['s'],
+            'ayah': start,
+            'end': end,
+            'ref': f"{c['s']}:{start}" + (f'-{end}' if end != start else ''),
+            'surah_name': surah_name(c['s']),
+            'id': text if len(text) <= 160 else text[:159] + '…',
+        })
+    return out
+
+
 @app.get('/', response_class=HTMLResponse)
 async def index(request: Request) -> HTMLResponse:
     return templates.TemplateResponse(request, 'index.html', {})
@@ -104,6 +123,68 @@ async def meta() -> JSONResponse:
 @app.get('/api/ayah/{surah}/{ayah}')
 async def api_ayah(surah: int, ayah: int) -> JSONResponse:
     return JSONResponse(_ayah_payload(surah, ayah))
+
+
+MAX_RANGE = 50
+
+
+@app.get('/api/range/{surah}/{start}/{end}')
+async def api_range(surah: int, start: int, end: int) -> JSONResponse:
+    """Consecutive ayahs of one surah, for the `?s=&a=&ae=` range view."""
+    count = store.ayah_count(surah)
+    if not count or start < 1 or start > count:
+        raise HTTPException(status_code=404, detail='ayah not found')
+    if end < start:
+        raise HTTPException(status_code=400, detail='end must be >= start')
+    end = min(end, count, start + MAX_RANGE - 1)
+    ayahs = []
+    for n in range(start, end + 1):
+        data = store.get_ayah(surah, n) or {}
+        ayahs.append({
+            'surah': surah,
+            'ayah': n,
+            'ref': f'{surah}:{n}',
+            'text': data.get('text', ''),
+            'id': data.get('id', ''),
+            'en': data.get('en', '') or store.get_translit(surah, n),
+            'translit_my': store.get_translit(surah, n),
+        })
+    return JSONResponse({
+        'surah': surah,
+        'surah_name': surah_name(surah),
+        'start': start,
+        'end': end,
+        'ayah_count': count,
+        'max_range': MAX_RANGE,
+        'ayahs': ayahs,
+    })
+
+
+@app.get('/api/ayah/{surah}/{ayah}/hadith')
+async def api_ayah_hadith(
+    surah: int,
+    ayah: int,
+    end: int = Query(0, ge=0),
+) -> JSONResponse:
+    """Hadith that explicitly cite this ayah (or any ayah up to `end`)."""
+    count = store.ayah_count(surah)
+    if not count or ayah < 1 or ayah > count:
+        raise HTTPException(status_code=404, detail='ayah not found')
+    last = min(max(end, ayah), count, ayah + MAX_RANGE - 1)
+    if not hadith_store.available() or not hadith_store.xref_available():
+        return JSONResponse({
+            'available': False, 'surah': surah, 'ayah': ayah, 'end': last,
+            'total': 0, 'hadith': [],
+        })
+    rows = hadith_store.hadith_citing(surah, ayah, last)
+    return JSONResponse({
+        'available': True,
+        'surah': surah,
+        'ayah': ayah,
+        'end': last,
+        'total': len(rows),
+        'hadith': rows,
+    })
 
 
 @app.get('/api/wbw/{surah}/{ayah}')
@@ -588,4 +669,5 @@ async def api_hadith_item(book: str, number: int) -> JSONResponse:
     payload = hadith_store.get(book, number)
     if not payload:
         raise HTTPException(status_code=404, detail='hadith not found')
+    payload['ayahs'] = _hadith_ayahs(book, number)
     return JSONResponse(payload)

@@ -2435,3 +2435,67 @@ html, body {
   color: var(--muted);
   white-space: pre-wrap;
 }
+
+/* --- Range view (?s=&a=&ae=) and Quran <-> Hadith cross-links ------------ */
+
+.hadith-cite-item {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.range-note {
+  font-size: 0.85rem;
+}
+
+.range-list {
+  display: grid;
+  gap: 1rem;
+  max-width: 52rem;
+  margin-bottom: 1.5rem;
+}
+
+.range-card {
+  padding: 0.85rem 1rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.range-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.range-open {
+  margin-right: 0;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.range-open:hover {
+  border-color: var(--accent);
+}
+
+.range-arabic {
+  font-size: 1.9rem;
+  line-height: 1.9;
+  margin: 0 0 0.75rem;
+}
+
+.range-id {
+  margin: 0 0 0.5rem;
+  line-height: 1.55;
+}
+
+.range-note-box summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.range-note-box .note-input {
+  margin-top: 0.4rem;
+}

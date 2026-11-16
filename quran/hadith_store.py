@@ -8,6 +8,7 @@ from typing import Any
 _HADITH_DIR = Path(__file__).resolve().parents[1] / 'processed' / 'hadith'
 _META_PATH = _HADITH_DIR / 'meta.json'
 _BOOKS_DIR = _HADITH_DIR / 'books'
+_XREF_PATH = _HADITH_DIR / 'xref.json'
 _TOKEN_RE = re.compile(r"[\w']+", re.UNICODE)
 _REF_RE = re.compile(r'^\s*([a-z][a-z0-9-]*)\s*:\s*(\d+)\s*$', re.IGNORECASE)
 
@@ -17,6 +18,24 @@ def _snippet(text: str, max_len: int = 160) -> str:
     if len(text) <= max_len:
         return text
     return text[: max_len - 1] + '…'
+
+
+_CITE_RE = re.compile(r'\bQ\.?\s?S\b|\b(?:surat|surah)\b', re.IGNORECASE)
+
+
+def _cite_snippet(text: str, max_len: int = 220) -> str:
+    """Text around the first ayah citation (a hadith starts with its isnad)."""
+    text = text.replace('\n', ' ').strip()
+    m = _CITE_RE.search(text)
+    if not m:
+        return _snippet(text, max_len)
+    start = max(0, m.start() - max_len * 2 // 3)
+    if start:
+        # begin at a word boundary so the cut does not land mid-word
+        space = text.find(' ', start)
+        start = space + 1 if 0 <= space < m.start() else start
+    chunk = text[start:start + max_len]
+    return ('…' if start else '') + chunk + ('…' if start + max_len < len(text) else '')
 
 
 def _match_text(query: str, text: str, *, exact: bool) -> bool:
@@ -41,9 +60,55 @@ class HadithStore:
         self._books: dict[str, list[dict[str, Any]]] = {}
         self._by_number: dict[str, dict[int, dict[str, Any]]] = {}
         self._slug_set: set[str] = set()
+        self._xref: dict[str, Any] | None = None
 
     def available(self) -> bool:
         return _META_PATH.is_file()
+
+    # -- Quran <-> Hadith cross-reference (built by scripts/build_hadith_xref.py)
+
+    def xref_available(self) -> bool:
+        return _XREF_PATH.is_file()
+
+    def _ensure_xref(self) -> dict[str, Any]:
+        if self._xref is None:
+            if self.xref_available():
+                self._xref = json.loads(_XREF_PATH.read_text(encoding='utf-8'))
+            else:
+                self._xref = {'by_ayah': {}, 'by_hadith': {}}
+        return self._xref
+
+    def hadith_citing(
+        self, surah: int, ayah: int, end: int | None = None,
+    ) -> list[dict[str, Any]]:
+        """Hadith that cite any ayah in surah:ayah..end (end defaults to ayah).
+
+        Each row lists, in `cites`, which ayahs of that range it cites.
+        """
+        by_ayah = self._ensure_xref()['by_ayah']
+        found: dict[tuple[str, int], list[int]] = {}
+        for x in range(ayah, (end or ayah) + 1):
+            for book, number in by_ayah.get(f'{surah}:{x}', []):
+                found.setdefault((book, int(number)), []).append(x)
+        self._ensure_meta()
+        rows: list[dict[str, Any]] = []
+        for (book, number), cites in sorted(found.items()):
+            meta = self.book_meta(book) or {}
+            self._load_book(book)
+            row = self._by_number[book].get(number, {})
+            rows.append({
+                'book': book,
+                'book_name_short': meta.get('name_short', book),
+                'number': number,
+                'ref': f'{book}:{number}',
+                'snippet': _cite_snippet(row.get('id', '')),
+                'cites': cites,
+            })
+        return rows
+
+    def ayahs_cited_by(self, book: str, number: int) -> list[dict[str, int]]:
+        """Ayah citations of one hadith as [{'s': surah, 'a': start, 'ae'?: end}]."""
+        return list(self._ensure_xref()['by_hadith'].get(f'{book.lower()}:{number}', []))
 
     def _ensure_meta(self) -> None:
         if self._meta is not None:
