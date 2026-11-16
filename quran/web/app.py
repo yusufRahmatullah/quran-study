@@ -131,7 +131,7 @@ async def api_find(
     limit: int = Query(20, ge=1, le=50),
     offset: int = Query(0, ge=0),
     exact: bool = Query(False),
-    field: str = Query('all', pattern='^(all|my|en|wbw|id|wbw_id)$'),
+    field: str = Query('all', pattern='^(all|ar|my|en|wbw|id|wbw_id)$'),
 ) -> JSONResponse:
     matches = search(store, q, field=field, exact=exact)
     page = matches[offset:offset + limit]

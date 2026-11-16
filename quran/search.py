@@ -2,7 +2,9 @@ import re
 from dataclasses import dataclass
 from typing import Literal
 
-SearchField = Literal['all', 'my', 'en', 'wbw', 'id', 'wbw_id']
+from .ar_norm import ar_match_spans, has_arabic
+
+SearchField = Literal['all', 'ar', 'my', 'en', 'wbw', 'id', 'wbw_id']
 
 _TOKEN_RE = re.compile(r"[\w']+", re.UNICODE)
 
@@ -78,6 +80,12 @@ def search(
             return
         seen.add(key)
         results.append(FindMatch(surah, ayah, match_field, snippet))
+
+    # In 'all' mode only try Arabic text when the query has Arabic letters.
+    if field == 'ar' or (field == 'all' and has_arabic(query)):
+        for (surah, ayah), text in store.iter_arabic():
+            if ar_match_spans(text, query, exact=exact):
+                add(surah, ayah, 'ar', text)
 
     if field in ('all', 'my'):
         for (surah, ayah), text in store.iter_my_translit():

@@ -183,6 +183,7 @@ function renderSurahList(filter = '') {
 async function loadAyah() {
   showError('');
   resetWbwPanel();
+  renderAyahSaved();
   const res = await fetch(`/api/ayah/${state.surah}/${state.ayah}`);
   if (!res.ok) {
     showError((await res.json()).detail || 'Failed to load ayah');
@@ -876,8 +877,43 @@ function fieldWordTokens(field) {
   return field === 'id';
 }
 
+// Mirrors ar_match_spans in quran/ar_norm.py: word-level spans of `text` matching `query`.
+function arMatchSpans(text, query, exact) {
+  const q = query.split(/\s+/).map(normalizeAr).filter(Boolean);
+  if (!q.length) return [];
+  const toks = [...text.matchAll(/\S+/g)]
+    .map((m) => ({ start: m.index, end: m.index + m[0].length, norm: normalizeAr(m[0]) }))
+    .filter((t) => t.norm);
+  const n = q.length;
+  const spans = [];
+  for (let i = 0; i + n <= toks.length; i += 1) {
+    const w = toks.slice(i, i + n).map((t) => t.norm);
+    let ok;
+    if (exact) ok = w.every((x, j) => x === q[j]);
+    else if (n === 1) ok = w[0].includes(q[0]);
+    else {
+      ok = w[0].endsWith(q[0]) && w[n - 1].startsWith(q[n - 1])
+        && w.slice(1, -1).every((x, j) => x === q[j + 1]);
+    }
+    if (ok) spans.push([toks[i].start, toks[i + n - 1].end]);
+  }
+  return spans;
+}
+
 function highlightHtml(text, query, exact, field) {
   if (!text || !query) return escapeHtml(text);
+
+  if (field === 'ar') {
+    let out = '';
+    let last = 0;
+    arMatchSpans(text, query, exact).forEach(([start, end]) => {
+      if (start < last) return;
+      out += escapeHtml(text.slice(last, start));
+      out += `<mark class="hl">${escapeHtml(text.slice(start, end))}</mark>`;
+      last = end;
+    });
+    return out + escapeHtml(text.slice(last));
+  }
 
   const ci = fieldCaseInsensitive(field);
   const wordTokens = fieldWordTokens(field);
@@ -2539,6 +2575,158 @@ async function loadCurrentView() {
   else if (state.view === 'index') await loadIndexTopics();
   else if (state.view === 'related') await loadRelatedGraph();
   else if (state.view === 'hadith') await loadHadithView();
+  else if (state.view === 'saved') renderSavedView();
+}
+
+// --- Bookmarks + personal notes (browser localStorage only) ---------------
+
+const SAVED_KEY = 'quran-study:saved:v1';
+const SAVED_REF_RE = /^(\d{1,3}):(\d{1,3})$/;
+
+function readSaved() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(SAVED_KEY) || '{}');
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeSaved(map) {
+  try {
+    localStorage.setItem(SAVED_KEY, JSON.stringify(map));
+    return true;
+  } catch {
+    showError('Could not save: browser storage is unavailable');
+    return false;
+  }
+}
+
+function currentRefKey() {
+  return `${state.surah}:${state.ayah}`;
+}
+
+// Merge a change into one entry; drop the entry once it has neither bookmark nor note.
+function updateSaved(key, patch) {
+  const map = readSaved();
+  const next = { bookmarked: false, note: '', ...map[key], ...patch, updated: new Date().toISOString() };
+  if (!next.bookmarked && !next.note.trim()) delete map[key];
+  else map[key] = next;
+  return writeSaved(map);
+}
+
+function renderAyahSaved() {
+  const entry = readSaved()[currentRefKey()];
+  const bookmarked = Boolean(entry?.bookmarked);
+  const btn = $('#btn-bookmark');
+  btn.textContent = bookmarked ? '★ Saved' : '☆ Save';
+  btn.setAttribute('aria-pressed', String(bookmarked));
+  btn.classList.toggle('active', bookmarked);
+  $('#ayah-note').value = entry?.note || '';
+  $('#ayah-note-status').textContent = '';
+}
+
+function toggleBookmark() {
+  const key = currentRefKey();
+  const bookmarked = !readSaved()[key]?.bookmarked;
+  if (updateSaved(key, { bookmarked })) renderAyahSaved();
+}
+
+function onNoteInput() {
+  if (updateSaved(currentRefKey(), { note: $('#ayah-note').value })) {
+    $('#ayah-note-status').textContent = '· saved';
+    // The entry may have just been created or removed, so refresh the bookmark button.
+    const bookmarked = Boolean(readSaved()[currentRefKey()]?.bookmarked);
+    $('#btn-bookmark').textContent = bookmarked ? '★ Saved' : '☆ Save';
+  }
+}
+
+function renderSavedView() {
+  const map = readSaved();
+  const keys = Object.keys(map).sort((a, b) => (map[b].updated || '').localeCompare(map[a].updated || ''));
+  const list = $('#saved-list');
+  list.replaceChildren();
+  $('#saved-summary').textContent = keys.length ? `${keys.length} saved` : 'Nothing saved yet';
+  keys.forEach((key) => {
+    const [surah, ayah] = key.split(':').map(Number);
+    const entry = map[key];
+    const name = state.surahs.find((s) => s.number === surah)?.name || '';
+
+    const li = document.createElement('li');
+    li.className = 'saved-item';
+
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.className = 'saved-open';
+    const head = document.createElement('span');
+    head.className = 'saved-ref';
+    head.textContent = `${entry.bookmarked ? '★ ' : ''}${key} ${name}`.trim();
+    open.appendChild(head);
+    if (entry.note) {
+      const note = document.createElement('span');
+      note.className = 'saved-note';
+      note.textContent = truncateText(entry.note, 200);
+      open.appendChild(note);
+    }
+    open.addEventListener('click', () => goToAyah(surah, ayah));
+
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'link-btn';
+    remove.textContent = 'Remove';
+    remove.title = entry.note ? 'Delete bookmark and note' : 'Delete bookmark';
+    remove.addEventListener('click', () => {
+      if (entry.note && !confirm(`Delete bookmark and note for ${key}?`)) return;
+      const current = readSaved();
+      delete current[key];
+      if (writeSaved(current)) renderSavedView();
+    });
+
+    li.append(open, remove);
+    list.appendChild(li);
+  });
+}
+
+function exportSaved() {
+  const payload = { version: 1, exported_at: new Date().toISOString(), items: readSaved() };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `quran-study-saved-${payload.exported_at.slice(0, 10)}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+async function importSaved(file) {
+  showError('');
+  try {
+    const parsed = JSON.parse(await file.text());
+    const items = parsed && typeof parsed === 'object' && parsed.items ? parsed.items : parsed;
+    if (!items || typeof items !== 'object' || Array.isArray(items)) throw new Error('bad shape');
+    const map = readSaved();
+    let merged = 0;
+    Object.entries(items).forEach(([key, raw]) => {
+      const m = SAVED_REF_RE.exec(key);
+      if (!m || Number(m[1]) < 1 || Number(m[1]) > 114 || Number(m[2]) < 1) return;
+      if (!raw || typeof raw !== 'object') return;
+      const entry = {
+        bookmarked: Boolean(raw.bookmarked),
+        note: typeof raw.note === 'string' ? raw.note : '',
+        updated: typeof raw.updated === 'string' ? raw.updated : '',
+      };
+      if (!entry.bookmarked && !entry.note.trim()) return;
+      // On conflict the more recently updated entry wins.
+      if (map[key] && (map[key].updated || '') >= entry.updated) return;
+      map[key] = entry;
+      merged += 1;
+    });
+    if (writeSaved(map)) {
+      renderSavedView();
+      $('#saved-summary').textContent += ` · imported ${merged}`;
+    }
+  } catch {
+    showError('Import failed: not a valid saved-items JSON file');
+  }
 }
 
 function goToRef() {
@@ -2707,6 +2895,15 @@ document.addEventListener('DOMContentLoaded', async () => {
   $('#btn-go').addEventListener('click', goToRef);
   $('#btn-random').addEventListener('click', goRandomAyah);
   $('#btn-export-ayah').addEventListener('click', exportCurrentAyah);
+  $('#btn-bookmark').addEventListener('click', toggleBookmark);
+  $('#ayah-note').addEventListener('input', onNoteInput);
+  $('#saved-export').addEventListener('click', exportSaved);
+  $('#saved-import').addEventListener('click', () => $('#saved-import-file').click());
+  $('#saved-import-file').addEventListener('change', (e) => {
+    const file = e.target.files[0];
+    e.target.value = '';
+    if (file) importSaved(file);
+  });
   $('#ref-input').addEventListener('keydown', (e) => {
     if (e.key === 'Enter') goToRef();
   });

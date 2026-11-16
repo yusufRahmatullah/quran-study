@@ -56,6 +56,8 @@ def _parse_find_args(args: list[str]) -> tuple[str, int, int, str, bool]:
         arg = args[i]
         if arg in ('-e', '--exact'):
             exact = True
+        elif arg in ('--ar',):
+            field = 'ar'
         elif arg in ('--my',):
             field = 'my'
         elif arg in ('--en',):
@@ -74,7 +76,7 @@ def _parse_find_args(args: list[str]) -> tuple[str, int, int, str, bool]:
 
     if not rest:
         raise ValueError(
-            'usage: find <word> [limit] [offset] [--exact] [--my|--en|--wbw|--id|--wbw-id|--all]'
+            'usage: find <word> [limit] [offset] [--exact] [--ar|--my|--en|--wbw|--id|--wbw-id|--all]'
         )
 
     word = rest[0]

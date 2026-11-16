@@ -1,5 +1,7 @@
 import re
 
+from .ar_norm import ar_match_spans
+
 _TOKEN_RE = re.compile(r"[\w']+", re.UNICODE)
 _ANSI = '\033[1;33m'
 _RESET = '\033[0m'
@@ -28,6 +30,20 @@ def highlight_text(
     """Wrap matching query occurrences for terminal or plain-text output."""
     if not text or not query:
         return text
+
+    if field == 'ar':
+        spans = ar_match_spans(text, query, exact=exact)
+        out: list[str] = []
+        last = 0
+        for start, end in spans:
+            if start < last:
+                continue
+            hit = text[start:end]
+            out.append(text[last:start])
+            out.append(f'{_ANSI}{hit}{_RESET}' if ansi else f'>>{hit}<<')
+            last = end
+        out.append(text[last:])
+        return ''.join(out)
 
     case_insensitive = field_case_insensitive(field)
     word_tokens = _field_word_tokens(field)

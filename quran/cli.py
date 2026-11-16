@@ -32,7 +32,7 @@ def _build_parser() -> argparse.ArgumentParser:
     p_find.add_argument('-e', '--exact', action='store_true', help='match whole word/token only')
     p_find.add_argument(
         '--field',
-        choices=['all', 'my', 'en', 'wbw', 'id', 'wbw_id'],
+        choices=['all', 'ar', 'my', 'en', 'wbw', 'id', 'wbw_id'],
         default='all',
         help='which field to search (default: all)',
     )

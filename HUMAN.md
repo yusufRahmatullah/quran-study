@@ -30,6 +30,7 @@ Features:
 - WBW panel — click word tile → Words; click root badge → Roots
 - Index ayah grid has ◎ graph shortcut
 - Ayah view shows related index tags (clickable)
+- **Save** button + **My note** box per ayah; **Saved** tab lists them, with Export/Import JSON (stored in browser `localStorage`, so clear-site-data deletes them)
 - Prev/next navigation, shareable URLs (`?s=2&a=255`)
 
 ## CLI
@@ -48,12 +49,13 @@ Default is **substring** match across these sources:
 
 | Field | Source | Example query |
 |-------|--------|---------------|
+| `ar` | Arabic ayah text, diacritics and alef/hamza variants ignored | `الرحمن`, `الله الرحمن` |
 | `id` | Indonesian ayah translation | `rahmat`, `beriman` |
 | `wbw_id` | Indonesian word gloss (WBW) | `Maha Pengasih`, `Allah` |
 | `my` | Custom buckwalter (ayah) | `R^hM`, `ALL^H` |
 | `en` | English ayah transliteration | `Rahmaan`, `Bismillah` |
 | `wbw` | Word-by-word translit | `raḥmāni`, `l-lahi` |
-| `all` | All of the above | any of the above |
+| `all` | All of the above (`ar` is only tried when the query has Arabic letters) | any of the above |
 
 Use `--exact` / `-e` for **whole word/token** match only (space-separated tokens on ayah text; single word on WBW).
 
@@ -61,6 +63,7 @@ Use `--exact` / `-e` for **whole word/token** match only (space-separated tokens
 quran-cli find rahmat --field id       # Indonesian ayah translation
 quran-cli find -e Allah --field id     # exact Indonesian word
 quran-cli find "Maha Pengasih" --field wbw_id
+quran-cli find الرحمن --field ar       # Arabic, matches الرَّحْمٰنِ
 quran-cli find R^hM 5                  # substring, all fields
 ```
 
@@ -115,6 +118,6 @@ Rebuild pipeline: `info.md`. After editing index CSVs, run `python scripts/index
 
 ## Notes
 
-- Search matches **transliteration and Indonesian translation** — not Arabic text.
+- Search matches Arabic text (`ar`), transliteration and Indonesian translation. Arabic matching is word-level: a multi-word query must match consecutive words, and a match highlights the whole word.
 - Default mode is **substring**; add `--exact` for whole-word/token match.
 - WBW Arabic (Quran.com) may differ slightly from ayah Arabic (Tanzil).

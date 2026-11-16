@@ -33,7 +33,7 @@ log = logging.getLogger("quran-mcp")
 
 mcp = FastMCP("quran")
 
-SearchField = Literal["all", "my", "en", "wbw", "id", "wbw_id"]
+SearchField = Literal["all", "ar", "my", "en", "wbw", "id", "wbw_id"]
 IndexSource = Literal["v1", "v2"]
 
 
@@ -164,7 +164,7 @@ def find_ayah(
     limit: int = 20,
     offset: int = 0,
 ) -> dict[str, Any]:
-    """Search Quran text. Fields: all | id (Indonesian) | my | en | wbw | wbw_id. Substring by default; exact=True for whole-token match."""
+    """Search Quran text. Fields: all | ar (Arabic, diacritics ignored) | id (Indonesian) | my | en | wbw | wbw_id. Substring by default; exact=True for whole-token match."""
     from quran.search import search
 
     q = (query or "").strip()

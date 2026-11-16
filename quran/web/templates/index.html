@@ -46,6 +46,7 @@
           <button type="button" class="tab" data-view="index" role="tab">Index</button>
           <button type="button" class="tab" data-view="hadith" role="tab" id="tab-hadith">Hadits</button>
           <button type="button" class="tab" data-view="related" role="tab">Related</button>
+          <button type="button" class="tab" data-view="saved" role="tab">Saved</button>
           <button type="button" class="tab" data-view="search" role="tab">Search</button>
         </div>
       </header>
@@ -57,6 +58,7 @@
           <button type="button" id="ayah-page-link" class="link-btn hidden" title="Open mushaf page">Page —</button>
           <div class="ayah-actions">
             <a id="ayah-corpus-link" class="link-btn" href="#" target="_blank" rel="noopener" title="Word-by-word grammar on corpus.quran.com">Corpus grammar →</a>
+            <button type="button" id="btn-bookmark" class="link-btn" aria-pressed="false" title="Bookmark this ayah">☆ Save</button>
             <button type="button" id="btn-export-ayah" class="link-btn" title="Copy ayah data to clipboard">Export</button>
           </div>
         </div>
@@ -88,6 +90,10 @@
           <div class="meta-block">
             <span class="label">My translit (search)</span>
             <p id="ayah-translit-my" class="mono muted"></p>
+          </div>
+          <div class="meta-block" id="ayah-note-block">
+            <span class="label">My note <span id="ayah-note-status" class="note-status muted"></span></span>
+            <textarea id="ayah-note" class="note-input" rows="3" placeholder="Private note for this ayah (stored in this browser only)"></textarea>
           </div>
           <div class="meta-block hidden" id="ayah-roots-block">
             <span class="label">Roots in this ayah</span>
@@ -332,11 +338,23 @@
         <p id="hadith-unavailable" class="muted hidden">Hadith data missing. Run <code>python scripts/fetch_hadith.py</code>.</p>
       </section>
 
+      <section id="view-saved" class="view hidden">
+        <div class="saved-toolbar">
+          <button type="button" id="saved-export">Export JSON</button>
+          <button type="button" id="saved-import">Import JSON</button>
+          <input type="file" id="saved-import-file" accept="application/json,.json" hidden>
+          <span id="saved-summary" class="muted"></span>
+        </div>
+        <p class="search-hint">Bookmarks and notes live in this browser's <code>localStorage</code>. Clearing site data deletes them — use Export to back up.</p>
+        <ul id="saved-list" class="saved-list"></ul>
+      </section>
+
       <section id="view-search" class="view hidden">
         <form id="search-form" class="search-form">
           <input type="text" id="search-input" placeholder="e.g. R^hM, Rahmaan, rahmat, Maha Pengasih" spellcheck="false">
           <select id="search-field" aria-label="Search field">
             <option value="all">All</option>
+            <option value="ar">Arabic</option>
             <option value="id">ID ayah</option>
             <option value="wbw_id">ID word</option>
             <option value="my">My translit</option>
@@ -349,7 +367,7 @@
           </label>
           <button type="submit">Search</button>
         </form>
-        <p class="search-hint">Substring match by default. Searches transliteration and Indonesian translation. Enable “Exact word” for whole-token matches.</p>
+        <p class="search-hint">Substring match by default. Searches Arabic (diacritics ignored), transliteration and Indonesian translation. Enable “Exact word” for whole-token matches.</p>
         <p id="search-summary" class="search-summary"></p>
         <ul id="search-results" class="search-results"></ul>
       </section>

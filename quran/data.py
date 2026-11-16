@@ -74,6 +74,14 @@ class QuranStore:
         for key, text in self._translit_my.items():
             yield key, text
 
+    def iter_arabic(self) -> Iterator[tuple[tuple[int, int], str]]:
+        for surah_s, ayahs in self._quran.items():
+            surah = int(surah_s)
+            for ayah_s, data in ayahs.items():
+                text = data.get('text') or ''
+                if text:
+                    yield (surah, int(ayah_s)), text
+
     def iter_en_translit(self) -> Iterator[tuple[tuple[int, int], str]]:
         for key, text in self._translit_en.items():
             yield key, text
