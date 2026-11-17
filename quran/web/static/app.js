@@ -37,6 +37,13 @@ const state = {
     number: 1,
     pageCount: 604,
   },
+  memorize: {
+    level: 'some',
+    seed: 1,
+    data: null,
+    revealed: new Set(),
+    active: null,
+  },
   roots: {
     key: '',
     lemmaKey: '',
@@ -113,7 +120,7 @@ function syncUrl({ replace = false, immediate = false } = {}) {
     params.set('a', String(state.ayah));
     if (state.view === 'ayah' && state.ayahEnd > state.ayah) params.set('ae', String(state.ayahEnd));
     if (state.view !== 'ayah') params.set('view', state.view);
-    if (state.view === 'page') params.set('page', String(state.page.number));
+    if (state.view === 'page' || state.view === 'memorize') params.set('page', String(state.page.number));
     if (state.view === 'words' && state.words.key) {
       params.set('field', state.words.field);
       params.set('word', state.words.key);
@@ -2397,6 +2404,8 @@ function setPageNumber(page, pushUrl = true) {
   state.page.number = Math.max(1, Math.min(state.page.pageCount, page));
   const input = $('#page-input');
   if (input) input.value = String(state.page.number);
+  const memInput = $('#mem-page-input');
+  if (memInput) memInput.value = String(state.page.number);
   if (pushUrl) syncUrl();
 }
 
@@ -2798,6 +2807,190 @@ async function loadCurrentView() {
   else if (state.view === 'related') await loadRelatedGraph();
   else if (state.view === 'hadith') await loadHadithView();
   else if (state.view === 'saved') renderSavedView();
+  else if (state.view === 'memorize') await loadMemorizeView();
+}
+
+// --- Memorize tab: hide words on a mushaf page ----------------------------
+
+const MEMORIZE_RATIO = { some: 0.25, most: 0.75, all: 1.01 };
+
+// Small seeded PRNG so "Some" ⊂ "Most" ⊂ "All" for one seed.
+function seededRandoms(seed, n) {
+  let a = seed >>> 0;
+  const out = [];
+  for (let i = 0; i < n; i += 1) {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    out.push(((t ^ (t >>> 14)) >>> 0) / 4294967296);
+  }
+  return out;
+}
+
+async function loadMemorizeView() {
+  showError('');
+  await ensurePageMeta();
+  const countEl = $('#mem-page-count');
+  if (countEl) countEl.textContent = String(state.page.pageCount);
+  const input = $('#mem-page-input');
+  if (input) input.max = String(state.page.pageCount);
+  setPageNumber(state.page.number, false);
+  const res = await fetch(`/api/pages/${state.page.number}/words`);
+  if (!res.ok) {
+    showError((await res.json()).detail || 'Failed to load page');
+    return;
+  }
+  state.memorize.data = await res.json();
+  state.memorize.revealed = new Set();
+  state.memorize.active = null;
+  setMemorizeSeed(state.page.number * 7919 + 1);
+}
+
+function memorizeWordKey(surah, ayah, position) {
+  return `${surah}:${ayah}:${position}`;
+}
+
+function renderMemorize() {
+  const data = state.memorize.data;
+  const mushaf = $('#mem-mushaf');
+  if (!data || !mushaf) return;
+  const ratio = MEMORIZE_RATIO[state.memorize.level];
+  const total = data.ayahs.reduce((n, a) => n + a.words.length, 0);
+  const rand = seededRandoms(state.memorize.seed, total);
+  mushaf.innerHTML = '';
+  let idx = 0;
+  let hidden = 0;
+  let blank = 0;
+  let prevSurah = null;
+  data.ayahs.forEach((row) => {
+    if (row.surah !== prevSurah) {
+      const banner = document.createElement('div');
+      banner.className = 'page-surah-banner';
+      banner.textContent = row.surah_name;
+      mushaf.appendChild(banner);
+      prevSurah = row.surah;
+    }
+    row.words.forEach((w) => {
+      const key = memorizeWordKey(row.surah, row.ayah, w.position);
+      const isHidden = rand[idx] < ratio && !state.memorize.revealed.has(key);
+      if (rand[idx] < ratio) hidden += 1;
+      idx += 1;
+      const el = document.createElement(isHidden ? 'button' : 'span');
+      el.className = 'mem-word';
+      el.dataset.key = key;
+      if (w.id) el.title = w.id;
+      if (isHidden) {
+        blank += 1;
+        el.type = 'button';
+        el.classList.add('mem-blank');
+        el.style.minWidth = `${Math.max(2.2, Math.min(7, (w.ar || "").replace(/[^\u0621-\u064A]/g, "").length * 0.8))}em`;
+        el.setAttribute('aria-label', 'Hidden word');
+        if (state.memorize.active === key) el.classList.add('active');
+        el.addEventListener('click', () => onMemorizeBlankClick(key));
+      } else {
+        el.textContent = w.ar;
+        if (rand[idx - 1] < ratio) el.classList.add('mem-revealed');
+      }
+      mushaf.appendChild(el);
+      mushaf.appendChild(document.createTextNode(' '));
+    });
+    const marker = document.createElement('span');
+    marker.className = 'page-ayah-marker';
+    marker.setAttribute('aria-label', `Ayah ${row.ayah}`);
+    marker.textContent = toArabicNumeral(row.ayah);
+    mushaf.appendChild(marker);
+    mushaf.appendChild(document.createTextNode(' '));
+  });
+  const juz = (data.juz || []).join(', ');
+  const meta = $('#mem-meta');
+  if (meta) {
+    meta.textContent = `Page ${data.page} · Juz ${juz || '—'} · ${blank} of ${hidden} hidden word(s) still blank`;
+  }
+  document.querySelectorAll('.mem-level').forEach((b) => {
+    b.classList.toggle('active', b.dataset.level === state.memorize.level);
+  });
+}
+
+function onMemorizeBlankClick(key) {
+  const warning = $('#mem-warning');
+  if (state.memorize.active === key) {
+    state.memorize.revealed.add(key);
+    state.memorize.active = null;
+    if (warning) warning.textContent = '';
+  } else {
+    state.memorize.active = key;
+    if (warning) warning.textContent = 'Try to recall it first. Click the same blank again to reveal.';
+  }
+  renderMemorize();
+}
+
+function setMemorizeSeed(seed) {
+  state.memorize.seed = seed;
+  state.memorize.revealed = new Set();
+  state.memorize.active = null;
+  const input = $('#mem-seed');
+  if (input) input.value = String(seed);
+  const warning = $('#mem-warning');
+  if (warning) warning.textContent = '';
+  renderMemorize();
+}
+
+function setMemorizeLevel(level) {
+  state.memorize.level = level;
+  state.memorize.revealed = new Set();
+  state.memorize.active = null;
+  const warning = $('#mem-warning');
+  if (warning) warning.textContent = '';
+  renderMemorize();
+}
+
+function navMemorizePage(delta) {
+  setPageNumber(state.page.number + delta);
+  loadMemorizeView();
+}
+
+function initMemorizeEvents() {
+  $('#mem-prev').addEventListener('click', () => navMemorizePage(-1));
+  $('#mem-next').addEventListener('click', () => navMemorizePage(1));
+  const go = () => {
+    const p = parseInt($('#mem-page-input').value, 10);
+    if (!Number.isNaN(p)) {
+      setPageNumber(p);
+      loadMemorizeView();
+    }
+  };
+  $('#mem-go').addEventListener('click', go);
+  $('#mem-page-input').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') go();
+  });
+  document.querySelectorAll('.mem-level').forEach((b) => {
+    b.addEventListener('click', () => setMemorizeLevel(b.dataset.level));
+  });
+  $('#mem-shuffle').addEventListener('click', () => {
+    setMemorizeSeed(Math.floor(Math.random() * 2147483647) + 1);
+  });
+  const applySeed = () => {
+    const n = parseInt($('#mem-seed').value, 10);
+    if (!Number.isNaN(n) && n >= 1) setMemorizeSeed(n);
+  };
+  $('#mem-seed').addEventListener('change', applySeed);
+  $('#mem-seed').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') applySeed();
+  });
+  $('#mem-reveal-all').addEventListener('click', () => {
+    const data = state.memorize.data;
+    if (!data) return;
+    data.ayahs.forEach((row) => row.words.forEach((w) => {
+      state.memorize.revealed.add(memorizeWordKey(row.surah, row.ayah, w.position));
+    }));
+    renderMemorize();
+  });
+  $('#mem-hide-all').addEventListener('click', () => {
+    state.memorize.revealed = new Set();
+    state.memorize.active = null;
+    renderMemorize();
+  });
 }
 
 // --- Bookmarks + personal notes (browser localStorage only) ---------------
@@ -3066,7 +3259,7 @@ function initFromUrl() {
     state.words.key = params.get('word') || '';
   }
 
-  if (state.view === 'page') {
+  if (state.view === 'page' || state.view === 'memorize') {
     const p = parseInt(params.get('page') || '1', 10);
     if (!Number.isNaN(p)) state.page.number = p;
   }
@@ -3136,6 +3329,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   $('#btn-prev').addEventListener('click', () => navAyah(-1));
   $('#btn-next').addEventListener('click', () => navAyah(1));
 
+  initMemorizeEvents();
   $('#page-prev').addEventListener('click', () => navPage(-1));
   $('#page-next').addEventListener('click', () => navPage(1));
   $('#page-go').addEventListener('click', () => {

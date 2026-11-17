@@ -2499,3 +2499,69 @@ html, body {
 .range-note-box .note-input {
   margin-top: 0.4rem;
 }
+
+/* Memorize tab */
+.mem-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.mem-levels {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.mem-level.active {
+  border-color: var(--accent);
+  background: var(--panel-2);
+  color: var(--gold);
+}
+
+.mem-seed-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.mem-seed-label input {
+  width: 7rem;
+}
+
+.mem-warning {
+  min-height: 1.2em;
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  color: var(--gold);
+}
+
+.mem-word {
+  display: inline;
+}
+
+.mem-blank {
+  display: inline-block;
+  height: 1.1em;
+  padding: 0;
+  margin: 0 0.1em;
+  vertical-align: middle;
+  border: none;
+  border-bottom: 2px dashed var(--gold-dim);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--gold-dim) 12%, transparent);
+  cursor: pointer;
+}
+
+.mem-blank:hover,
+.mem-blank.active {
+  border-bottom-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.mem-revealed {
+  color: var(--gold);
+}

@@ -608,6 +608,34 @@ async def api_pages_page(page: int) -> JSONResponse:
     return JSONResponse({**data, 'ayahs': ayahs})
 
 
+@app.get('/api/pages/{page}/words')
+async def api_pages_words(page: int) -> JSONResponse:
+    """Word-by-word text for every ayah on a mushaf page (Memorize tab)."""
+    if not page_store.available():
+        raise HTTPException(status_code=503, detail='pages data missing')
+    if page < 1 or page > page_store.page_count():
+        raise HTTPException(status_code=404, detail='page out of range')
+    data = page_store.get_page(page)
+    if not data:
+        raise HTTPException(status_code=404, detail='page not found')
+    ayahs = []
+    for row in data['ayahs']:
+        words = store.get_wbw(row['surah'], row['ayah']) or []
+        ayahs.append({
+            **row,
+            'words': [
+                {
+                    'position': w.get('position'),
+                    'ar': w.get('ar', ''),
+                    'id': w.get('id', ''),
+                    'translit': w.get('translit', ''),
+                }
+                for w in words
+            ],
+        })
+    return JSONResponse({**data, 'ayahs': ayahs})
+
+
 @app.get('/api/hadith/meta')
 async def api_hadith_meta() -> JSONResponse:
     if not hadith_store.available():

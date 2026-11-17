@@ -47,6 +47,7 @@
           <button type="button" class="tab" data-view="hadith" role="tab" id="tab-hadith">Hadits</button>
           <button type="button" class="tab" data-view="related" role="tab">Related</button>
           <button type="button" class="tab" data-view="saved" role="tab">Saved</button>
+          <button type="button" class="tab" data-view="memorize" role="tab">Memorize</button>
           <button type="button" class="tab" data-view="search" role="tab">Search</button>
         </div>
       </header>
@@ -163,6 +164,32 @@
             <div id="page-ayah-nav" class="page-ayah-nav"></div>
           </div>
         </div>
+      </section>
+
+      <section id="view-memorize" class="view hidden">
+        <div class="page-toolbar">
+          <button type="button" id="mem-prev" title="Previous page">‹</button>
+          <input type="number" id="mem-page-input" min="1" max="604" value="1" aria-label="Page number">
+          <span class="page-of">/ <span id="mem-page-count">604</span></span>
+          <button type="button" id="mem-go" title="Go to page">Go</button>
+          <button type="button" id="mem-next" title="Next page">›</button>
+        </div>
+        <div class="mem-controls">
+          <div class="mem-levels" role="group" aria-label="Hide level">
+            <button type="button" class="mem-level active" data-level="some">Some</button>
+            <button type="button" class="mem-level" data-level="most">Most</button>
+            <button type="button" class="mem-level" data-level="all">All</button>
+          </div>
+          <button type="button" id="mem-shuffle" title="Random new seed">Shuffle</button>
+          <button type="button" id="mem-reveal-all">Reveal all</button>
+          <button type="button" id="mem-hide-all">Hide all</button>
+          <label class="mem-seed-label">Seed
+            <input type="number" id="mem-seed" min="1" step="1" value="1" aria-label="Seed for hidden words">
+          </label>
+        </div>
+        <p id="mem-warning" class="mem-warning" aria-live="polite"></p>
+        <p id="mem-meta" class="page-meta muted"></p>
+        <div id="mem-mushaf" class="page-mushaf mem-mushaf" dir="rtl" lang="ar" aria-label="Memorization page"></div>
       </section>
 
       <section id="view-words" class="view hidden">

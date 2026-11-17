@@ -8,11 +8,14 @@ Status: `idea` → `in progress` → `done`.
 
 | # | Idea | Status | Notes |
 |---|------|--------|-------|
-| 3 | Memorization mode | idea | Hide some words / guess next word using WBW data. Optional simple spaced repetition, progress per ayah. |
 | 4 | Compare ayahs side by side | idea | Two or more ayahs next to each other. "Compare with top neighbor" button can reuse `graph/neighbors.json`. |
 | 6 | Tafsir | idea | Needs new data + license check. Not cheap. |
+| 7 | Memorize: self-rating per ayah | idea | `Hafal` / `Belum` buttons per ayah, with last-practiced timestamp. Left out of Memorization mode v1. Store in `localStorage` (e.g. `quran-study:memorize:v1`). |
+| 8 | Memorize: progress list | idea | List of ayahs marked `Hafal`, with Export/Import JSON like the Saved tab. Depends on #7. |
 
 ## Done
+
+- **Memorization mode** — new `Memorize` tab. Page picker like the Page tab (mimics the printed mushaf), hide levels `Some`/`Most`/`All`, `Shuffle` plus a `Seed` input (same seed = same hidden words), `Reveal all`/`Hide all`. Click a blank once for a warning, click it again to reveal. Hover shows the WBW meaning as a hint (no transliteration, it would give the answer away). Text comes from WBW `ar` (Uthmani), so it can differ slightly from the Page tab. New endpoint `/api/pages/{page}/words`. URL: `?view=memorize&page=N`. Not done: guess next word, spaced repetition, audio, type-to-check (no RTL keyboard), see #7 and #8.
 
 - **Cross-link Quran ↔ Hadith** — the Ayah view lists hadith that cite the ayah; the Hadith view lists the ayahs a hadith cites. Built by `scripts/build_hadith_xref.py` into `processed/hadith/xref.json` (1,105 explicit citations in 936 hadith, 634 ayahs). Only explicit citations such as `Qs. Al Baqarah: 187` are linked; a hadith that quotes an ayah without naming the surah is not. Same change adds the range URL `?s=5&a=44&ae=47` (and `5:44-47` in the ref box).
 
