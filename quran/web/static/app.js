@@ -65,7 +65,8 @@ const state = {
     books: [],
     book: 'bukhari',
     number: 1,
-    bookCount: 1,
+    prev: null,
+    next: null,
   },
 };
 
@@ -2601,8 +2602,6 @@ function parseHadithRef(text) {
 function setHadithRef(book, number, pushUrl = true) {
   state.hadith.book = book;
   state.hadith.number = number;
-  const meta = state.hadith.books.find((b) => b.slug === book);
-  state.hadith.bookCount = meta ? meta.count : 99999;
   const input = $('#hadith-ref-input');
   if (input) input.value = `${book}:${number}`;
   highlightHadithBook(book);
@@ -2638,7 +2637,6 @@ async function ensureHadithMeta() {
   if (!state.hadith.books.some((b) => b.slug === state.hadith.book) && state.hadith.books.length) {
     state.hadith.book = state.hadith.books[0].slug;
     state.hadith.number = 1;
-    state.hadith.bookCount = state.hadith.books[0].count;
   }
 }
 
@@ -2682,7 +2680,11 @@ async function loadHadithView() {
     return;
   }
   const data = await res.json();
-  state.hadith.bookCount = data.book_count || state.hadith.bookCount;
+  // Hadith numbers have gaps: step with the server's prev/next, not number ± 1.
+  state.hadith.prev = data.prev;
+  state.hadith.next = data.next;
+  $('#hadith-prev').disabled = !data.prev;
+  $('#hadith-next').disabled = !data.next;
   $('#hadith-ref').textContent = data.ref;
   $('#hadith-book-name').textContent = data.book_name;
   $('#hadith-arabic').textContent = data.arab;
@@ -2704,27 +2706,9 @@ function goToHadithRef() {
 }
 
 function navHadith(delta) {
-  let { book, number } = state.hadith;
-  number += delta;
-  if (number > state.hadith.bookCount) {
-    const idx = state.hadith.books.findIndex((b) => b.slug === book);
-    if (idx >= 0 && idx < state.hadith.books.length - 1) {
-      const nextBook = state.hadith.books[idx + 1];
-      setHadithRef(nextBook.slug, 1);
-      loadHadithView();
-    }
-    return;
-  }
-  if (number < 1) {
-    const idx = state.hadith.books.findIndex((b) => b.slug === book);
-    if (idx > 0) {
-      const prevBook = state.hadith.books[idx - 1];
-      setHadithRef(prevBook.slug, prevBook.count);
-      loadHadithView();
-    }
-    return;
-  }
-  setHadithRef(book, number);
+  const ref = delta < 0 ? state.hadith.prev : state.hadith.next;
+  if (!ref) return;
+  setHadithRef(ref.book, ref.number);
   loadHadithView();
 }
 

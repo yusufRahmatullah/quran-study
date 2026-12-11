@@ -59,6 +59,7 @@ class HadithStore:
         self._meta: dict[str, Any] | None = None
         self._books: dict[str, list[dict[str, Any]]] = {}
         self._by_number: dict[str, dict[int, dict[str, Any]]] = {}
+        self._pos: dict[str, dict[int, int]] = {}
         self._slug_set: set[str] = set()
         self._xref: dict[str, Any] | None = None
 
@@ -146,6 +147,7 @@ class HadithStore:
         rows = json.loads(path.read_text(encoding='utf-8'))
         self._books[slug] = rows
         self._by_number[slug] = {int(row['number']): row for row in rows}
+        self._pos[slug] = {int(row['number']): i for i, row in enumerate(rows)}
 
     def get(self, slug: str, number: int) -> dict[str, Any] | None:
         self._ensure_meta()
@@ -158,12 +160,16 @@ class HadithStore:
             return None
         meta = self.book_meta(slug) or {}
         count = int(meta.get('count', len(self._books[slug])))
+        # Hadith numbers have gaps, so step to the neighbouring rows instead of
+        # number ± 1, which can point at a number that does not exist.
+        rows = self._books[slug]
+        idx = self._pos[slug][number]
         prev_ref = None
         next_ref = None
-        if number > 1:
-            prev_ref = {'book': slug, 'number': number - 1}
-        if number < count:
-            next_ref = {'book': slug, 'number': number + 1}
+        if idx > 0:
+            prev_ref = {'book': slug, 'number': int(rows[idx - 1]['number'])}
+        if idx < len(rows) - 1:
+            next_ref = {'book': slug, 'number': int(rows[idx + 1]['number'])}
         return {
             'book': slug,
             'book_name': meta.get('name', slug),
@@ -245,5 +251,9 @@ class HadithStore:
             pick -= weight
         slug = chosen['slug']
         self._load_book(slug)
-        number = random.randint(1, int(chosen['count']))
-        return self.get(slug, number)
+        # Hadith numbers have gaps, so pick one of the rows that exist instead of
+        # a number in 1..count.
+        rows = self._books[slug]
+        if not rows:
+            return None
+        return self.get(slug, int(random.choice(rows)['number']))
