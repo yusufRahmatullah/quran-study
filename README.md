@@ -55,7 +55,7 @@ Runtime only needs `processed/`. `raw/` is for rebuild scripts:
 python scripts/fetch_wbw.py
 python scripts/fetch_corpus.py && python scripts/build_corpus.py
 python scripts/fetch_hadith.py && python scripts/build_hadith_xref.py
-python scripts/fetch_pages.py
+python scripts/fetch_pages.py && python scripts/fetch_page_lines.py
 ```
 
 See [info.md](info.md) for the full pipeline.

@@ -9,6 +9,7 @@ from .data import parse_ref
 from .surahs import name as surah_name
 
 _PAGES_PATH = Path(__file__).resolve().parents[1] / 'processed' / 'pages.json'
+_LINES_PATH = Path(__file__).resolve().parents[1] / 'processed' / 'page_lines.json'
 _REF_RE = re.compile(r'^\s*(\d{1,3})\s*:\s*(\d{1,3})\s*$')
 
 
@@ -17,6 +18,7 @@ class PageStore:
         self._pages: dict[str, dict[str, Any]] = {}
         self._ref_to_page: dict[tuple[int, int], int] = {}
         self._surah_to_pages: dict[int, set[int]] = {}
+        self._lines: dict[str, list[dict[str, Any]]] | None = None
         self._loaded = False
 
     def available(self) -> bool:
@@ -59,6 +61,12 @@ class PageStore:
     def get_page(self, page: int) -> dict | None:
         self._ensure()
         return self._pages.get(str(page))
+
+    def lines(self, page: int) -> list[dict[str, Any]]:
+        """The page's 15-line layout from page_lines.json (scripts/fetch_page_lines.py)."""
+        if self._lines is None:
+            self._lines = json.loads(_LINES_PATH.read_text()) if _LINES_PATH.is_file() else {}
+        return self._lines.get(str(page), [])
 
     def page_for_ref(self, surah: int, ayah: int) -> int | None:
         self._ensure()

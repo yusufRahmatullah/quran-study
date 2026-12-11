@@ -238,3 +238,18 @@ Produce `processed/corpus/` from morphology + `wbw.json`:
 - root/lemma catalogs, per-token morphology, inverted indexes
 
 Run after `fetch_corpus.py` and `wbw.json` are present.
+
+## Mushaf page lines
+file: processed/page_lines.json
+source: https://api.quran.com/api/v4/verses/by_page/:page?words=true&word_fields=line_number,page_number&mushaf=1
+
+The 15-line layout of the 604-page Madani mushaf. Keyed by page; each page is a list of lines `{line, type, ...}`:
+- `type: surah` / `type: basmalah` with `surah` — the title and basmalah lines before a surah starts (surah 1 and 9 have no basmalah line). They can straddle two pages: title on line 15, basmalah on line 1 of the next page.
+- `type: text` with `tokens` — `"s:a:p"` is word `p` of ayah `s:a` (same position as `wbw.json`), `"s:a"` is the ayah-end marker. The marker can sit on the line after the ayah's last word.
+
+Lines not listed are blank; only pages 1 and 2 (8 lines) have them. Processed by `scripts/fetch_page_lines.py`, which checks the result against `pages.json` and `wbw.json`.
+
+notes:
+- the script does not request `text_uthmani`: with it, the API returns the wrong `page_number` for some ayahs (e.g. 5:90 on page 122)
+- text comes from `wbw.json`, so the Page tab shows the quran.com Uthmani text, which can differ slightly from Tanzil (`quran.json`)
+

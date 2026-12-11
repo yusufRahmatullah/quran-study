@@ -15,6 +15,8 @@ Status: `idea` → `in progress` → `done`.
 
 ## Done
 
+- **Mushaf lines** — the Page and Memorize tabs lay a page out on its printed 15 lines (Madani mushaf), with the surah title and basmalah lines. Data: `processed/page_lines.json` from `scripts/fetch_page_lines.py` (quran.com `line_number`). The Page tab now shows WBW Uthmani text instead of Tanzil. Lines never wrap: the font shrinks with the box.
+
 - **Memorization mode** — new `Memorize` tab. Page picker like the Page tab (mimics the printed mushaf), hide levels `Some`/`Most`/`All`, `Shuffle` plus a `Seed` input (same seed = same hidden words), `Reveal all`/`Hide all`. Click a blank once for a warning, click it again to reveal. Hover shows the WBW meaning as a hint (no transliteration, it would give the answer away). Text comes from WBW `ar` (Uthmani), so it can differ slightly from the Page tab. New endpoint `/api/pages/{page}/words`. URL: `?view=memorize&page=N`. Not done: guess next word, spaced repetition, audio, type-to-check (no RTL keyboard), see #7 and #8.
 
 - **Cross-link Quran ↔ Hadith** — the Ayah view lists hadith that cite the ayah; the Hadith view lists the ayahs a hadith cites. Built by `scripts/build_hadith_xref.py` into `processed/hadith/xref.json` (1,105 explicit citations in 936 hadith, 634 ayahs). Only explicit citations such as `Qs. Al Baqarah: 187` are linked; a hadith that quotes an ayah without naming the surah is not. Same change adds the range URL `?s=5&a=44&ae=47` (and `5:44-47` in the ref box).

@@ -2459,6 +2459,41 @@ async function ensurePageMeta() {
   if (input) input.max = String(state.page.pageCount);
 }
 
+const BASMALAH = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ';
+
+// Lay a mushaf page out on its printed lines (15, or fewer on pages 1-2).
+// renderWord(item) returns the element for one word; ayah-end markers and the
+// surah title / basmalah lines are drawn here.
+function renderMushafLines(container, page, lines, renderWord) {
+  container.innerHTML = '';
+  container.classList.toggle('mushaf-opening', page <= 2);
+  (lines || []).forEach((line) => {
+    const row = document.createElement('div');
+    row.className = `mushaf-line mushaf-line-${line.type}`;
+    if (line.type === 'surah') {
+      const title = document.createElement('span');
+      title.className = 'mushaf-surah-title';
+      title.textContent = line.surah_name;
+      row.appendChild(title);
+    } else if (line.type === 'basmalah') {
+      row.textContent = BASMALAH;
+    } else {
+      line.items.forEach((item) => {
+        if (item.end) {
+          const marker = document.createElement('span');
+          marker.className = 'page-ayah-marker';
+          marker.setAttribute('aria-label', `Ayah ${item.ayah}`);
+          marker.textContent = toArabicNumeral(item.ayah);
+          row.appendChild(marker);
+        } else {
+          row.appendChild(renderWord(item));
+        }
+      });
+    }
+    container.appendChild(row);
+  });
+}
+
 async function loadPageView() {
   showError('');
   await ensurePageMeta();
@@ -2486,37 +2521,16 @@ async function loadPageView() {
   translations.innerHTML = '';
   nav.innerHTML = '';
 
-  let prevSurah = null;
+  renderMushafLines(mushaf, data.page, data.lines, (item) => {
+    const el = document.createElement('span');
+    el.className = 'page-ayah-word';
+    if (item.surah === state.surah && item.ayah === state.ayah) el.classList.add('active');
+    if (item.id) el.title = item.id;
+    el.textContent = item.ar;
+    return el;
+  });
+
   data.ayahs.forEach((row) => {
-    if (row.surah !== prevSurah) {
-      const banner = document.createElement('div');
-      banner.className = 'page-surah-banner';
-      banner.textContent = row.surah_name;
-      mushaf.appendChild(banner);
-      prevSurah = row.surah;
-    }
-
-    const segment = document.createElement('span');
-    segment.className = 'page-ayah-segment';
-    if (row.surah === state.surah && row.ayah === state.ayah) {
-      segment.classList.add('active');
-    }
-
-    const text = document.createElement('span');
-    text.className = 'page-ayah-text';
-    text.textContent = row.text || '';
-
-    const marker = document.createElement('span');
-    marker.className = 'page-ayah-marker';
-    marker.setAttribute('aria-label', `Ayah ${row.ayah}`);
-    marker.textContent = toArabicNumeral(row.ayah);
-
-    segment.appendChild(text);
-    segment.appendChild(document.createTextNode(' '));
-    segment.appendChild(marker);
-    segment.appendChild(document.createTextNode(' '));
-    mushaf.appendChild(segment);
-
     const tr = document.createElement('div');
     tr.className = 'page-translation-item';
     tr.innerHTML =
@@ -2842,49 +2856,34 @@ function renderMemorize() {
   const ratio = MEMORIZE_RATIO[state.memorize.level];
   const total = data.ayahs.reduce((n, a) => n + a.words.length, 0);
   const rand = seededRandoms(state.memorize.seed, total);
-  mushaf.innerHTML = '';
+  // Words come in reading order, the same order as data.ayahs, so a seed hides
+  // the same words as before the line layout.
   let idx = 0;
   let hidden = 0;
   let blank = 0;
-  let prevSurah = null;
-  data.ayahs.forEach((row) => {
-    if (row.surah !== prevSurah) {
-      const banner = document.createElement('div');
-      banner.className = 'page-surah-banner';
-      banner.textContent = row.surah_name;
-      mushaf.appendChild(banner);
-      prevSurah = row.surah;
+  renderMushafLines(mushaf, data.page, data.lines, (w) => {
+    const key = memorizeWordKey(w.surah, w.ayah, w.position);
+    const pick = rand[idx] < ratio;
+    idx += 1;
+    if (pick) hidden += 1;
+    const isHidden = pick && !state.memorize.revealed.has(key);
+    const el = document.createElement(isHidden ? 'button' : 'span');
+    el.className = 'mem-word';
+    el.dataset.key = key;
+    if (w.id) el.title = w.id;
+    if (isHidden) {
+      blank += 1;
+      el.type = 'button';
+      el.classList.add('mem-blank');
+      el.style.minWidth = `${Math.max(2.2, Math.min(7, (w.ar || "").replace(/[^\u0621-\u064A]/g, "").length * 0.8))}em`;
+      el.setAttribute('aria-label', 'Hidden word');
+      if (state.memorize.active === key) el.classList.add('active');
+      el.addEventListener('click', () => onMemorizeBlankClick(key));
+    } else {
+      el.textContent = w.ar;
+      if (pick) el.classList.add('mem-revealed');
     }
-    row.words.forEach((w) => {
-      const key = memorizeWordKey(row.surah, row.ayah, w.position);
-      const isHidden = rand[idx] < ratio && !state.memorize.revealed.has(key);
-      if (rand[idx] < ratio) hidden += 1;
-      idx += 1;
-      const el = document.createElement(isHidden ? 'button' : 'span');
-      el.className = 'mem-word';
-      el.dataset.key = key;
-      if (w.id) el.title = w.id;
-      if (isHidden) {
-        blank += 1;
-        el.type = 'button';
-        el.classList.add('mem-blank');
-        el.style.minWidth = `${Math.max(2.2, Math.min(7, (w.ar || "").replace(/[^\u0621-\u064A]/g, "").length * 0.8))}em`;
-        el.setAttribute('aria-label', 'Hidden word');
-        if (state.memorize.active === key) el.classList.add('active');
-        el.addEventListener('click', () => onMemorizeBlankClick(key));
-      } else {
-        el.textContent = w.ar;
-        if (rand[idx - 1] < ratio) el.classList.add('mem-revealed');
-      }
-      mushaf.appendChild(el);
-      mushaf.appendChild(document.createTextNode(' '));
-    });
-    const marker = document.createElement('span');
-    marker.className = 'page-ayah-marker';
-    marker.setAttribute('aria-label', `Ayah ${row.ayah}`);
-    marker.textContent = toArabicNumeral(row.ayah);
-    mushaf.appendChild(marker);
-    mushaf.appendChild(document.createTextNode(' '));
+    return el;
   });
   const juz = (data.juz || []).join(', ');
   const meta = $('#mem-meta');

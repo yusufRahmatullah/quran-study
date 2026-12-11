@@ -588,6 +588,32 @@ async def api_pages_lookup(surah: int, ayah: int) -> JSONResponse:
     return JSONResponse({'page': page, 'ref': f'{surah}:{ayah}'})
 
 
+def _page_lines(page: int) -> list[dict]:
+    """The page's mushaf lines, with each token resolved to its WBW word or ayah-end marker."""
+    out = []
+    for line in page_store.lines(page):
+        row = {'line': line['line'], 'type': line['type']}
+        if line['type'] != 'text':
+            row['surah'] = line['surah']
+            row['surah_name'] = surah_name(line['surah'])
+            out.append(row)
+            continue
+        items = []
+        for tok in line['tokens']:
+            parts = [int(x) for x in tok.split(':')]
+            surah, ayah = parts[0], parts[1]
+            item = {'surah': surah, 'ayah': ayah, 'ref': f'{surah}:{ayah}'}
+            if len(parts) == 2:
+                item['end'] = True
+            else:
+                w = store.get_wbw(surah, ayah)[parts[2] - 1]
+                item.update(position=parts[2], ar=w.get('ar', ''), id=w.get('id', ''))
+            items.append(item)
+        row['items'] = items
+        out.append(row)
+    return out
+
+
 @app.get('/api/pages/{page}')
 async def api_pages_page(page: int) -> JSONResponse:
     if not page_store.available():
@@ -605,7 +631,7 @@ async def api_pages_page(page: int) -> JSONResponse:
             'text': ayah_data.get('text', ''),
             'id': ayah_data.get('id', ''),
         })
-    return JSONResponse({**data, 'ayahs': ayahs})
+    return JSONResponse({**data, 'ayahs': ayahs, 'lines': _page_lines(page)})
 
 
 @app.get('/api/pages/{page}/words')
@@ -633,7 +659,7 @@ async def api_pages_words(page: int) -> JSONResponse:
                 for w in words
             ],
         })
-    return JSONResponse({**data, 'ayahs': ayahs})
+    return JSONResponse({**data, 'ayahs': ayahs, 'lines': _page_lines(page)})
 
 
 @app.get('/api/hadith/meta')

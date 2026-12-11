@@ -2195,10 +2195,8 @@ html, body {
 }
 
 .page-mushaf {
+  container-type: inline-size;
   font-family: var(--arabic);
-  font-size: 1.75rem;
-  line-height: 2.15;
-  text-align: justify;
   padding: 1.25rem 1.5rem;
   margin: 0 0 1.5rem;
   border: 2px solid color-mix(in srgb, var(--gold-dim) 55%, var(--border));
@@ -2208,25 +2206,38 @@ html, body {
   max-width: 52rem;
 }
 
-.page-surah-banner {
-  display: block;
+/* One printed mushaf line: words spread edge to edge, never wrapped, so a
+   page keeps its 15 lines. The font shrinks with the box to fit the longest line. */
+.mushaf-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.15em;
+  height: 2.1em;
+  white-space: nowrap;
+  font-size: min(1.75rem, 4.6cqi);
+}
+
+.mushaf-line-surah,
+.mushaf-line-basmalah,
+.mushaf-opening .mushaf-line {
+  justify-content: center;
+}
+
+.mushaf-surah-title {
   width: 100%;
   text-align: center;
-  font-size: 1.05rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.55em;
   font-weight: 700;
   color: var(--gold);
-  margin: 0.5rem 0 1rem;
-  padding: 0.35rem 0.75rem;
+  padding: 0.35em 0.75em;
   border: 1px solid var(--gold-dim);
   border-radius: 4px;
   background: color-mix(in srgb, var(--panel-2) 80%, transparent);
 }
 
-.page-ayah-segment {
-  display: inline;
-}
-
-.page-ayah-segment.active .page-ayah-text {
+.page-ayah-word.active {
   background: color-mix(in srgb, var(--accent) 22%, transparent);
   border-radius: 3px;
 }

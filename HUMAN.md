@@ -25,7 +25,7 @@ Features:
 - **Words** tab — search WBW glosses / Arabic forms → list ayahs containing that word
 - **Roots** tab — corpus-style dictionary: Arabic letter index → root dropdown → lemmas + occurrences; **Meanings** browse (Indonesian gloss groups → roots); search by Arabic word or Indonesian meaning
 - **Stats** tab — ayah/word/char counts, top words, per-surah table
-- **Page** tab — mushaf layout with sequential Arabic ayahs and verse markers; Indonesian translation below; `x:y` buttons open ayah detail; ayah view links back to page
+- **Page** tab — mushaf page on its printed 15 lines (Madani mushaf), with surah title and basmalah lines and verse markers; Indonesian translation below; `x:y` buttons open ayah detail; ayah view links back to page
 - **Related** tab — interactive ego-network graph; click nodes to explore
 - WBW panel — click word tile → Words; click root badge → Roots
 - Index ayah grid has ◎ graph shortcut
@@ -113,8 +113,9 @@ quran-cli index-ayahs "Ibadah - Shalat" "Waktu shalat"
 | `corpus/` | Arabic roots & lemmas (Corpus morphology) |
 | `treebank/` | Per-ayah morphology segment trees |
 | `pages.json` | Mushaf page → ayah mapping (604 pages) |
+| `page_lines.json` | 15-line layout of each mushaf page (Page + Memorize tabs) |
 
-Rebuild pipeline: `info.md`. After editing index CSVs, run `python scripts/index_build.py`. For ayah graph: `python scripts/build_ayah_graph.py`. For word index: `python scripts/build_wbw_stats.py`. For roots: `python scripts/fetch_corpus.py` then `python scripts/build_corpus.py`. For treebank: `python scripts/build_treebank.py`. For mushaf pages: `python scripts/fetch_pages.py`.
+Rebuild pipeline: `info.md`. After editing index CSVs, run `python scripts/index_build.py`. For ayah graph: `python scripts/build_ayah_graph.py`. For word index: `python scripts/build_wbw_stats.py`. For roots: `python scripts/fetch_corpus.py` then `python scripts/build_corpus.py`. For treebank: `python scripts/build_treebank.py`. For mushaf pages: `python scripts/fetch_pages.py`, then `python scripts/fetch_page_lines.py` for the line layout.
 
 ## Notes
 

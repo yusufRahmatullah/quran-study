@@ -110,6 +110,15 @@ Helpers: `quran/gloss_group.py` (Indonesian gloss grouping), `quran/ar_norm.py` 
 
 Build: `scripts/build_treebank.py`
 
+### `PageStore` (`quran/page_store.py`) — Page + Memorize tabs
+
+| File | Used for |
+|------|----------|
+| `pages.json` | Page → ayahs, juz, page search |
+| `page_lines.json` | 15-line layout; `/api/pages/{page}` and `/api/pages/{page}/words` return it as `lines`, with tokens resolved to WBW words |
+
+Build: `scripts/fetch_pages.py`, then `scripts/fetch_page_lines.py`
+
 ### `HadithStore` (`quran/hadith_store.py`) — Hadith tab + Quran ↔ Hadith links
 
 | File | Used for |
