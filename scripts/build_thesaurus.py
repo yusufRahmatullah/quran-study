@@ -9,10 +9,13 @@ both words.
 A shared translation is a lead, not proof: Indonesian often has one word where
 Arabic has several.
 
+Also writes counts.csv: how many branches each word has in the graph.
+
 Usage:
     python scripts/build_thesaurus.py
 """
 
+import csv
 import json
 import os
 import re
@@ -106,6 +109,32 @@ def english(gloss: str) -> set[str]:
     }
 
 
+def write_counts(lemmas: dict[str, dict], links: list[dict]) -> None:
+    """One row per word: branch 1 is its meanings plus its root, branch 2 the words behind them."""
+    near: dict[str, set] = defaultdict(set)
+    shared: dict[str, set] = defaultdict(set)
+    for link in links:
+        a, b = link['words']
+        near[a].add(b)
+        near[b].add(a)
+        shared[a].update(link['meanings'])
+        shared[b].update(link['meanings'])
+    family = Counter(entry['root'] for entry in lemmas.values())
+    rows = []
+    for word, entry in lemmas.items():
+        same_root = family[entry['root']] - 1
+        rows.append([
+            word, entry['root'], entry['count'],
+            len(shared[word]) + bool(same_root), len(near[word]) + same_root,
+            len(shared[word]), len(near[word]), same_root,
+        ])
+    rows.sort(key=lambda r: (-r[4], -r[3], r[0]))
+    with open(processed_path('thesaurus/counts.csv'), 'w', encoding='utf-8', newline='') as f:
+        out = csv.writer(f, lineterminator='\n')
+        out.writerow(['word', 'root', 'count', 'branch_1', 'branch_2', 'meanings', 'near_synonyms', 'same_root'])
+        out.writerows(rows)
+
+
 def main() -> None:
     tokens = load('corpus/tokens.json')
     wbw = load('wbw.json')
@@ -125,7 +154,7 @@ def main() -> None:
             entry = lemmas.setdefault(lemma, {'root': token['root'], 'pos': token['pos'], 'count': 0})
             entry['count'] += 1
             places[lemma][key.replace('|', ':')].append(w['position'])
-            for meaning in clean.meanings(w['id']):
+            for meaning in sorted(clean.meanings(w['id'])):
                 raw[lemma][meaning] += 1
                 en[lemma, meaning].update(english(w['en']))
                 refs[lemma, meaning].append([key.replace('|', ':'), w['position']])
@@ -178,6 +207,7 @@ def main() -> None:
     os.makedirs(processed_path('thesaurus'), exist_ok=True)
     with open(processed_path('thesaurus/words.json'), 'w', encoding='utf-8') as f:
         json.dump({'words': lemmas, 'links': links}, f, ensure_ascii=False, separators=(',', ':'))
+    write_counts(lemmas, links)
     strong = sum(x['strong'] for x in links)
     linked = {w for x in links for w in x['words']}
     print(f'{len(lemmas)} words, {len(links)} near-synonym links ({strong} strong), {len(linked)} words linked')

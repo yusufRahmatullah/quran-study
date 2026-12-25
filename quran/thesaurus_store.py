@@ -5,7 +5,7 @@ from quran.ar_norm import has_arabic, normalize_ar
 from quran.data import QuranStore
 from quran.study_store import excerpt
 
-_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), 'processed', 'thesaurus', 'words.json')
+_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), 'processed', 'thesaurus')
 _EXAMPLES = 3
 
 
@@ -17,12 +17,19 @@ class ThesaurusStore:
         self._words: dict[str, dict] | None = None
         self._links: dict[str, list[tuple[str, dict]]] = {}
         self._by_root: dict[str, list[str]] = {}
+        self._differences: dict[frozenset, dict] = {}  # two roots -> what the book says
 
     def _ensure(self) -> None:
         if self._words is not None:
             return
-        with open(_PATH, encoding='utf-8') as f:
+        with open(os.path.join(_DIR, 'words.json'), encoding='utf-8') as f:
             data = json.load(f)
+        with open(os.path.join(_DIR, 'differences.json'), encoding='utf-8') as f:
+            differences = json.load(f)
+        for entry in differences['entries']:
+            found = {'text': entry['text'], 'quote': entry['quote'], 'page': entry['page'], 'book': differences['book']}
+            for roots in entry['roots']:
+                self._differences[frozenset(roots)] = found
         for link in data['links']:
             a, b = link['words']
             self._links.setdefault(a, []).append((b, link))
@@ -85,6 +92,7 @@ class ThesaurusStore:
             'meaning_count': next(m['count'] for m in self._words[other]['meanings'] if m['id'] == meaning),
             'strong': link['strong'],
             'share': link['share'],
+            'difference': self._differences.get(frozenset((self._words[word]['root'], self._words[other]['root']))),
             'together_count': link['together_count'],
             'together': [
                 {**excerpt(self._quran, ref, {a, b}), 'other': a if flip else b}

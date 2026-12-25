@@ -25,7 +25,7 @@ Features:
 - Ayah view — collapsible **tafsir** (4 Indonesian tafsirs), **word switches**, **oaths** and **paper findings** panels; the last three show only when the ayah has data
 - **Words** tab — search WBW glosses / Arabic forms → list ayahs containing that word
 - **Roots** tab — corpus-style dictionary: Arabic letter index → root dropdown → lemmas + occurrences; **Meanings** browse (Indonesian gloss groups → roots); search by Arabic word or Indonesian meaning
-- **Thesaurus** tab — for one Arabic word: words of another root that Indonesian translates the same way, ayahs that use both, and the other words of its root; search by Arabic, root or Indonesian meaning
+- **Thesaurus** tab — for one Arabic word: words of another root that Indonesian translates the same way, ayahs that use both, how they differ (al-Askari, when he covers the pair), and the other words of its root; search by Arabic, root or Indonesian meaning
 - **Stats** tab — ayah/word/char counts, top words, per-surah table
 - **Page** tab — mushaf page on its printed 15 lines (Madani mushaf), with surah title and basmalah lines and verse markers; Indonesian translation below; `x:y` buttons open ayah detail; ayah view links back to page
 - **Related** tab — interactive ego-network graph; click nodes to explore
@@ -123,6 +123,8 @@ quran-cli index-ayahs "Ibadah - Shalat" "Waktu shalat"
 | `wbw/catalog.json` | word frequency catalog |
 | `corpus/` | Arabic roots & lemmas (Corpus morphology) |
 | `thesaurus/words.json` | Near-synonyms and root families |
+| `thesaurus/differences.json` | How near-synonyms differ, from a classical book |
+| `thesaurus/counts.csv` | Number of branches per word |
 | `treebank/` | Per-ayah morphology segment trees |
 | `pages.json` | Mushaf page → ayah mapping (604 pages) |
 | `page_lines.json` | 15-line layout of each mushaf page (Page + Memorize tabs) |

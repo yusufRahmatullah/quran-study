@@ -203,6 +203,13 @@ files:
 - `words.json` — built by `scripts/build_thesaurus.py`, do not edit
   - `words` — lemma → `root`, `pos`, `count`, `meanings[]` (`id` cleaned Indonesian meaning, `count`, up to 5 `refs` as `["s:a", position]`)
   - `links[]` — two lemmas of different roots that share a meaning: `words`, `meanings`, `share` (overlap of their meanings, higher is closer), `strong` (the English translation agrees too), `together` (up to 3 ayahs that use both, closest first, as `["s:a", position, position]`), `together_count`
+- `differences.json` — written by hand: what al-Askari's *al-Furuq al-Lughawiyya* says about 150 pairs of roots
+  - `book` — title, author, edition, link
+  - `entries[]` — `roots` (one or more pairs), `page`, `quote` (Arabic, from the OpenITI text), `text` (our summary in Indonesian)
+- `counts.csv` — built by `scripts/build_thesaurus.py`: branches per word in the graph, numbers only
+  - `count` — occurrences in the Quran
+  - `branch_1` = `meanings` + 1 if the word has a root family; `branch_2` = `near_synonyms` + `same_root`
+  - `meanings` counts only meanings shared with a word of another root. The graph on screen shows at most 5 meanings with 5 words each; the CSV counts all
 
 notes:
 - a shared translation is a lead, not proof that two words mean the same
@@ -342,7 +349,7 @@ Check word positions, tafsir quotes, and paper claim and book ids in `processed/
 Run after editing `switches.json`, or after `fetch_tafsir.py` or `build_papers.py` changes the data it quotes. Requires `corpus/tokens.json`, `processed/tafsir/` and `papers/papers.json`.
 
 ## build_thesaurus.py
-Produce `processed/thesaurus/words.json`. Requires `wbw.json` and `corpus/tokens.json`.
+Produce `processed/thesaurus/words.json` and `counts.csv`. Requires `wbw.json` and `corpus/tokens.json`.
 
 ## build_oaths.py
 Check words, tafsir quotes and paper claim ids in `processed/oaths/oaths.json`, and that every oath letter in the corpus is listed, then produce `by_ayah.json`.

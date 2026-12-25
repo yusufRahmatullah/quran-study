@@ -523,6 +523,13 @@ function renderThesaurusWord(data) {
     <button type="button" class="link-btn" data-lemma="${escapeHtml(data.word)}">All ${data.count} occurrences</button>`;
 
   const linked = data.meanings.filter((m) => m.near.length);
+  const shown = new Set(); // one explanation covers every word of a root: open it once
+  const differenceHtml = (n) => {
+    if (!n.difference) return '';
+    const open = shown.has(n.root) ? '' : ' open';
+    shown.add(n.root);
+    return `<details class="thes-together"${open}><summary>How ${escapeHtml(n.root.split('').join('·'))} differs</summary><ul class="thes-difference">${bookHtml(n.difference)}</ul></details>`;
+  };
   const nearHtml = (n, meaning) => {
     const uses = `${escapeHtml(meaning)} in ${n.meaning_count} of ${n.count}`;
     const together = n.together.length
@@ -530,6 +537,7 @@ function renderThesaurusWord(data) {
       : '';
     return `<li class="${n.strong ? '' : 'thes-weak'}">
       <button type="button" class="thes-word" data-word="${escapeHtml(n.word)}"><span class="thes-ar" dir="rtl" lang="ar">${escapeHtml(n.word)}</span><span class="muted">${uses}</span></button>
+      ${differenceHtml(n)}
       ${together}</li>`;
   };
   const examples = (m) => `<details><summary>Examples of ${escapeHtml(data.word)} as "${escapeHtml(m.id)}"</summary>${m.examples.map(excerptHtml).join('')}</details>`;

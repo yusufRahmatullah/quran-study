@@ -5,11 +5,14 @@ Usage:
 """
 
 import asyncio
+import csv
 import json
 import unittest
 
 from quran.data import QuranStore
-from quran.thesaurus_store import ThesaurusStore
+from quran.thesaurus_store import _DIR, ThesaurusStore
+
+COUNTS = _DIR + '/counts.csv'
 
 
 class ThesaurusTest(unittest.TestCase):
@@ -38,6 +41,29 @@ class ThesaurusTest(unittest.TestCase):
         for query in ('takut', 'خوف', 'خاف'):
             self.assertIn('خافَ', [w['word'] for w in self.store.search(query)])
         self.assertEqual(self.store.search(''), [])
+
+    def test_differences_belong_to_linked_words(self) -> None:
+        self.store._ensure()
+        words, links = self.store._words, self.store._links
+        linked = {frozenset((words[a]['root'], words[b]['root'])) for a in links for b, _ in links[a]}
+        self.assertLessEqual(self.store._differences.keys(), linked)
+        self.assertEqual(self.near('خافَ')['خَشِيَ']['difference']['page'], 241)
+        self.assertIsNone(self.near('قَلْب')['فُؤاد']['difference'])
+
+    def test_counts_match_the_graph(self) -> None:
+        self.store._ensure()
+        with open(COUNTS, encoding='utf-8') as f:
+            rows = {row['word']: row for row in csv.DictReader(f)}
+        self.assertEqual(rows.keys(), self.store._words.keys())
+        for word in ('خافَ', 'قَلْب', 'أَخَذَ', 'صَدْر'):
+            data = self.store.word(word)
+            meanings = [m for m in data['meanings'] if m['near']]
+            near = {n['word'] for m in meanings for n in m['near']}
+            family = len(data['family'])
+            self.assertEqual(
+                [int(rows[word][k]) for k in ('branch_1', 'branch_2', 'meanings', 'near_synonyms', 'same_root')],
+                [len(meanings) + bool(family), len(near) + family, len(meanings), len(near), family],
+            )
 
 
 class WordByWordTest(unittest.TestCase):

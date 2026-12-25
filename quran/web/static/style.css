@@ -2854,6 +2854,18 @@ html, body {
   line-height: 1.9;
 }
 
+.thes-difference {
+  max-width: 44rem;
+  margin: 0.3rem 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+}
+
+.thes-difference a {
+  color: var(--gold);
+}
+
 .wbw-near {
   display: block;
   color: var(--accent-hover);

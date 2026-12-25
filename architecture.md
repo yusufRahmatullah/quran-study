@@ -146,6 +146,7 @@ All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/
 | File | Used for |
 |------|----------|
 | `thesaurus/words.json` | `words`: meanings and example positions per lemma; `links`: near-synonym pairs |
+| `thesaurus/differences.json` | How two roots differ, from a classical book; attached to every linked pair of those roots |
 
 Build: `scripts/build_thesaurus.py`. Root families are not stored: the store groups lemmas by root on load.
 
@@ -184,7 +185,7 @@ Build: `scripts/build_thesaurus.py`. Root families are not stored: the store gro
 | Words / Stats | `wbw/stats.json`, `wbw/catalog.json`, indexes |
 | Roots / Meanings | `corpus/*` (see above) |
 | Related graph | `graph/meta.json`, `graph/neighbors.json` |
-| Thesaurus tab | `thesaurus/words.json` |
+| Thesaurus tab | `thesaurus/words.json`, `thesaurus/differences.json` |
 | Syntax tree panel | `treebank/ayahs.json` |
 | Hadith ↔ ayah links | `hadith/xref.json` (the panels stay hidden if missing) |
 
