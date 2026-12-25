@@ -92,8 +92,9 @@ Classical books on near-identical ayahs and near-synonyms
 Source: OpenITI corpus — https://github.com/OpenITI (CC BY-NC-SA 4.0), texts
         from al-Maktaba al-Shamela; title, author and edition of each book are
         listed under "books" in processed/switches/switches.json and "book" in
-        processed/thesaurus/differences.json
-Files: processed/switches/switches.json, processed/thesaurus/differences.json
+        processed/thesaurus/differences.json and roots.json
+Files: processed/switches/switches.json, processed/thesaurus/differences.json,
+       processed/thesaurus/roots.json
 
 Summaries are written in our own words with short Arabic quotations. The books
 themselves are not redistributed.

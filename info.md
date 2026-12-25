@@ -206,6 +206,7 @@ files:
 - `differences.json` — written by hand: what al-Askari's *al-Furuq al-Lughawiyya* says about 150 pairs of roots
   - `book` — title, author, edition, link
   - `entries[]` — `roots` (one or more pairs), `page`, `quote` (Arabic, from the OpenITI text), `text` (our summary in Indonesian)
+- `roots.json` — written by hand: what al-Raghib's *Mufradat* says about 214 roots. Same fields, with one `root` instead of `roots`
 - `counts.csv` — built by `scripts/build_thesaurus.py`: branches per word in the graph, numbers only
   - `count` — occurrences in the Quran
   - `branch_1` = `meanings` + 1 if the word has a root family; `branch_2` = `near_synonyms` + `same_root`

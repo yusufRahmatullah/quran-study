@@ -444,7 +444,7 @@ function quoteHtml(t) {
 
 function bookHtml(b) {
   return `<li>${studyText(b.text)} <span class="muted">— classical book: <a href="${escapeHtml(b.book.url)}" target="_blank" rel="noopener">${escapeHtml(b.book.author)} (d. ${escapeHtml(b.book.died)})</a>, p. ${b.page}</span>
-    <p class="muted">“${studyText(b.quote)}”</p></li>`;
+    <p class="muted">“<bdi class="study-ar" dir="rtl" lang="ar">${escapeHtml(b.quote)}</bdi>”</p></li>`;
 }
 
 const OATH_SPEAKERS = { allah: 'Allah', prophet: 'The Prophet, told to by Allah,' };
@@ -524,11 +524,13 @@ function renderThesaurusWord(data) {
 
   const linked = data.meanings.filter((m) => m.near.length);
   const shown = new Set(); // one explanation covers every word of a root: open it once
-  const differenceHtml = (n) => {
-    if (!n.difference) return '';
-    const open = shown.has(n.root) ? '' : ' open';
+  const notesHtml = (n) => {
+    const root = escapeHtml(n.root.split('').join('·'));
+    const note = (title, book, open) => `<details class="thes-together"${open ? ' open' : ''}><summary>${title}</summary><ul class="thes-difference">${bookHtml(book)}</ul></details>`;
+    const first = !shown.has(n.root);
     shown.add(n.root);
-    return `<details class="thes-together"${open}><summary>How ${escapeHtml(n.root.split('').join('·'))} differs</summary><ul class="thes-difference">${bookHtml(n.difference)}</ul></details>`;
+    return (n.difference ? note(`How ${root} differs`, n.difference, first) : '')
+      + (n.root_note ? note(`Root ${root}`, n.root_note, first && !n.difference) : '');
   };
   const nearHtml = (n, meaning) => {
     const uses = `${escapeHtml(meaning)} in ${n.meaning_count} of ${n.count}`;
@@ -537,7 +539,7 @@ function renderThesaurusWord(data) {
       : '';
     return `<li class="${n.strong ? '' : 'thes-weak'}">
       <button type="button" class="thes-word" data-word="${escapeHtml(n.word)}"><span class="thes-ar" dir="rtl" lang="ar">${escapeHtml(n.word)}</span><span class="muted">${uses}</span></button>
-      ${differenceHtml(n)}
+      ${notesHtml(n)}
       ${together}</li>`;
   };
   const examples = (m) => `<details><summary>Examples of ${escapeHtml(data.word)} as "${escapeHtml(m.id)}"</summary>${m.examples.map(excerptHtml).join('')}</details>`;
@@ -549,6 +551,7 @@ function renderThesaurusWord(data) {
   const others = data.meanings.filter((m) => !m.near.length).map((m) => `${escapeHtml(m.id)} (${m.count})`);
 
   $('#thes-body').innerHTML = `
+    ${data.root_note ? `<h3 class="oath-group">The root</h3><ul class="thes-difference">${bookHtml(data.root_note)}</ul>` : ''}
     <h3 class="oath-group">Same meaning, different root</h3>
     <p class="study-hint muted">Matched by the word-by-word translation. The same translation does not make two words equal: open "Both in one ayah" to see them side by side.</p>
     ${sections || '<p class="muted">No other word shares a meaning with this one.</p>'}

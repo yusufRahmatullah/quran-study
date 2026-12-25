@@ -12,11 +12,11 @@ Status: `idea` → `in progress` → `done`.
 | 7 | Memorize: self-rating per ayah | idea | `Hafal` / `Belum` buttons per ayah, with last-practiced timestamp. Left out of Memorization mode v1. Store in `localStorage` (e.g. `quran-study:memorize:v1`). |
 | 8 | Memorize: progress list | idea | List of ayahs marked `Hafal`, with Export/Import JSON like the Saved tab. Depends on #7. |
 | 12 | Papers about hadith | idea | Same shape as `processed/papers/`, but claims point to hadith refs (`bukhari:1`) instead of ayahs. On hold: Quran first. |
-| 14 | Thesaurus: more differences | idea | 150 root pairs are explained from al-Askari. al-Raghib's *Mufradat* (OpenITI) defines each root and could cover pairs he skips, such as `قَلْب` / `فُؤاد`. |
+| 14 | Thesaurus: more root notes | idea | 214 roots have a note from al-Raghib's *Mufradat*; about 1,200 more have an entry in the book. |
 
 ## Done
 
-- **Word graph (Quran thesaurus)** — the `Thesaurus` tab, also opened with `≈` in the word-by-word panel: words of another root with the same Indonesian meaning, ayahs that use both, how they differ according to al-Askari's *al-Furuq al-Lughawiyya* (150 root pairs), and the other words of the root. Data: `processed/thesaurus/`, with branch counts per word in `counts.csv`.
+- **Word graph (Quran thesaurus)** — the `Thesaurus` tab, also opened with `≈` in the word-by-word panel: words of another root with the same Indonesian meaning, ayahs that use both, how they differ according to al-Askari's *al-Furuq al-Lughawiyya* (150 root pairs), what the root means according to al-Raghib's *Mufradat* (214 roots), and the other words of the root. Data: `processed/thesaurus/`, with branch counts per word in `counts.csv`.
 
 - **Classical books in word switches** — the 13 switches the four tafsirs did not explain were looked up in four classical books on near-identical ayahs (al-Iskafi, al-Kirmani, Ibn Jama'ah, Zakariyya al-Ansari) and two papers. 12 now have a reason; `jalan-neraka` (4:137 / 4:168) is still open. The 22 `context` switches were not looked up.
 

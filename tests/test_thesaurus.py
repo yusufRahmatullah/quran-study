@@ -50,6 +50,11 @@ class ThesaurusTest(unittest.TestCase):
         self.assertEqual(self.near('خافَ')['خَشِيَ']['difference']['page'], 241)
         self.assertIsNone(self.near('قَلْب')['فُؤاد']['difference'])
 
+    def test_root_notes_belong_to_known_roots(self) -> None:
+        self.store._ensure()
+        self.assertLessEqual(self.store._root_notes.keys(), self.store._by_root.keys())
+        self.assertEqual(self.near('قَلْب')['فُؤاد']['root_note']['page'], 646)
+
     def test_counts_match_the_graph(self) -> None:
         self.store._ensure()
         with open(COUNTS, encoding='utf-8') as f:

@@ -18,6 +18,7 @@ class ThesaurusStore:
         self._links: dict[str, list[tuple[str, dict]]] = {}
         self._by_root: dict[str, list[str]] = {}
         self._differences: dict[frozenset, dict] = {}  # two roots -> what the book says
+        self._root_notes: dict[str, dict] = {}
 
     def _ensure(self) -> None:
         if self._words is not None:
@@ -30,6 +31,10 @@ class ThesaurusStore:
             found = {'text': entry['text'], 'quote': entry['quote'], 'page': entry['page'], 'book': differences['book']}
             for roots in entry['roots']:
                 self._differences[frozenset(roots)] = found
+        with open(os.path.join(_DIR, 'roots.json'), encoding='utf-8') as f:
+            notes = json.load(f)
+        for entry in notes['entries']:
+            self._root_notes[entry['root']] = {**entry, 'book': notes['book']}
         for link in data['links']:
             a, b = link['words']
             self._links.setdefault(a, []).append((b, link))
@@ -83,7 +88,17 @@ class ThesaurusStore:
                 'examples': [excerpt(self._quran, ref, {pos}) for ref, pos in m['refs'][:_EXAMPLES]],
             })
         family = sorted(self._by_root[entry['root']], key=lambda w: -self._words[w]['count'])
-        return {**self._brief(word), 'meanings': meanings, 'family': [self._brief(w) for w in family if w != word]}
+        return {
+            **self._brief(word),
+            'root_note': self._root_notes.get(entry['root']),
+            'meanings': meanings,
+            'family': [self._brief(w) for w in family if w != word],
+        }
+
+    def root_note(self, root: str) -> dict | None:
+        """What al-Raghib says about a root, or None."""
+        self._ensure()
+        return self._root_notes.get(root)
 
     def _near(self, word: str, other: str, link: dict, meaning: str) -> dict:
         flip = link['words'][0] != word
@@ -93,6 +108,7 @@ class ThesaurusStore:
             'strong': link['strong'],
             'share': link['share'],
             'difference': self._differences.get(frozenset((self._words[word]['root'], self._words[other]['root']))),
+            'root_note': self._root_notes.get(self._words[other]['root']),
             'together_count': link['together_count'],
             'together': [
                 {**excerpt(self._quran, ref, {a, b}), 'other': a if flip else b}
