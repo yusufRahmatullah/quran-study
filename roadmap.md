@@ -11,6 +11,7 @@ Status: `idea` → `in progress` → `done`.
 | 4 | Compare ayahs side by side | idea | Two or more ayahs next to each other. "Compare with top neighbor" button can reuse `graph/neighbors.json`. |
 | 7 | Memorize: self-rating per ayah | idea | `Hafal` / `Belum` buttons per ayah, with last-practiced timestamp. Left out of Memorization mode v1. Store in `localStorage` (e.g. `quran-study:memorize:v1`). |
 | 8 | Memorize: progress list | idea | List of ayahs marked `Hafal`, with Export/Import JSON like the Saved tab. Depends on #7. |
+| 12 | Papers about hadith | idea | Same shape as `processed/papers/`, but claims point to hadith refs (`bukhari:1`) instead of ayahs. On hold: Quran first. |
 
 ## Done
 
