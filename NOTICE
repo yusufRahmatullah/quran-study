@@ -1,17 +1,20 @@
 Third-party data
 ================
 
-Original application code in this repository is MIT-licensed (see LICENSE).
+Original application code in this repository is MIT-licensed (see LICENSE.md).
 Bundled Quran, morphology, translation, and hadith data keep their upstream
 licenses. Do not treat those corpora as MIT.
 
 Quran text (Uthmani) and Indonesian translations
 ------------------------------------------------
 Source: Tanzil Project — https://tanzil.net
-License: Creative Commons Attribution 3.0
+License: Creative Commons Attribution 3.0 (Quran text). The translations and
+         tafsirs are for non-commercial purposes only, see
+         https://tanzil.net/trans/
 Files: raw/uthmani.min.txt, raw/id.indonesian.txt, raw/id.jalalayn.txt,
        raw/id.muntakhab.txt, and derived processed/uthmani*.txt,
-       processed/indonesian.txt, processed/quran.json (Arabic + ID fields)
+       processed/indonesian.txt, processed/quran.json (Arabic + ID fields),
+       processed/tafsir/jalalayn.json, processed/tafsir/muntakhab.json
 
 Tanzil terms (verbatim):
   Permission is granted to copy and distribute verbatim copies of this text,
@@ -26,6 +29,26 @@ Tanzil terms (verbatim):
   containing substantial portion of this text.
 
   Please check updates at: http://tanzil.net/updates/
+
+Indonesian tafsirs from QuranEnc
+--------------------------------
+Source: QuranEnc.com — https://quranenc.com
+- Al-Mukhtashar fi Tafsir Al-Quran Al-Karim, V1.0.0, Tafsir Center for Quranic
+  Studies — https://quranenc.com/id/browse/indonesian_mokhtasar
+- Tafsir As-Sa'di, V1.0.0 — https://quranenc.com/id/browse/indonesian_saadi
+Files: processed/tafsir/mukhtashar.json, processed/tafsir/saadi.json
+
+QuranEnc terms (verbatim):
+  Contents of the translations can be downloaded and re-published, with the
+  following terms and conditions:
+  1. No modification, addition, or deletion of the content.
+  2. Clearly referring to the publisher and the source (QuranEnc.com).
+  3. Mentioning the version number when re-publishing the translation.
+  4. Notifying the source (QuranEnc.com) of any note on the translation.
+  5. Updating the translation according to the latest version issued from the
+     source (QuranEnc.com).
+  6. Inappropriate advertisements must not be included when displaying
+     translations of the meanings of the Noble Quran.
 
 Word-by-word glosses
 --------------------
@@ -63,3 +86,12 @@ Mushaf page map
 ---------------
 Source: https://api.alquran.cloud
 Files: processed/pages.json
+
+Paper analyses
+--------------
+Source: open-access journal papers; title, authors, DOI, and license of each
+        are listed in processed/papers/papers.json
+Files: processed/papers/
+
+Summaries are written in our own words with short quotations. The papers
+themselves are not redistributed.

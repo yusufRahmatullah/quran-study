@@ -1,0 +1,2145 @@
+{
+ "papers": [
+  {
+   "id": "qalb-2025",
+   "title": "A Stylistic and Semantic Analysis of the Word Qalb in the Quran: Insights from the Process of Knowledge Acquisition",
+   "authors": [
+    "Hikmah Maulani",
+    "Rohanda",
+    "Abdul Kodir",
+    "Ashinida Aladdin"
+   ],
+   "year": 2025,
+   "journal": "Arabiyat",
+   "issue": "12(2)",
+   "doi": "10.15408/a.v12i2.47014",
+   "url": "https://doi.org/10.15408/a.v12i2.47014",
+   "license": "CC BY-SA 4.0",
+   "lang": "en",
+   "roots": [
+    "قلب",
+    "صدر",
+    "عقل"
+   ],
+   "method": "Stilistika dan semantik",
+   "question": "Apa makna qalb, dan apa perannya ketika manusia memperoleh pengetahuan?",
+   "claims": [
+    {
+     "id": "qalb-2025#1",
+     "text": "Ayat ini mempertentangkan mata dan hati. Buta yang sebenarnya adalah hati yang gagal memahami kebenaran, bukan mata yang tidak melihat.",
+     "pdf_page": 4,
+     "quote": "the inability of the qalb to comprehend the truth",
+     "ayahs": [
+      "22:46"
+     ]
+    },
+    {
+     "id": "qalb-2025#2",
+     "text": "Tambahan \"yang di dalam dada\" adalah penegasan (ta'kid). Qalb di sini pusat kesadaran, bukan sekadar organ.",
+     "pdf_page": 4,
+     "quote": "that the qalb in question is not merely an organ",
+     "ayahs": [
+      "22:46"
+     ]
+    },
+    {
+     "id": "qalb-2025#3",
+     "text": "Hati yang \"terkunci\" adalah metafora untuk keadaan batin yang tertutup dari kebenaran.",
+     "pdf_page": 5,
+     "quote": "is a metaphor indicating a person's spiritual state",
+     "ayahs": [
+      "47:24"
+     ]
+    },
+    {
+     "id": "qalb-2025#4",
+     "text": "Qalb adalah kesadaran batin yang mampu menerima kebenaran, sehingga Al-Quran menjadi peringatan bagi orang yang \"punya qalb\".",
+     "pdf_page": 8,
+     "quote": "qalb refers to spiritual awareness and the ability to receive truth",
+     "ayahs": [
+      "50:37",
+      "2:7"
+     ]
+    },
+    {
+     "id": "qalb-2025#5",
+     "text": "'Aql tidak pernah muncul sebagai kata benda, selalu kata kerja. Penulis menyimpulkan akal adalah sesuatu yang aktif dipakai.",
+     "pdf_page": 8,
+     "quote": "never appears in noun form but rather as a verb",
+     "ayahs": [
+      "2:73"
+     ]
+    },
+    {
+     "id": "qalb-2025#6",
+     "text": "Shadr (dada) menggambarkan wadah perasaan dan kecenderungan awal. Qalb adalah tempat pemahaman dan keputusan.",
+     "pdf_page": 11,
+     "quote": "it points to inner predispositions, not active understanding",
+     "ayahs": [
+      "6:125",
+      "7:43",
+      "26:13"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Data utamanya hanya 22:46 (PDF p3), tetapi kesimpulannya berbicara tentang qalb di seluruh Al-Quran.",
+    "Cek corpus: klaim tentang 'aql cocok. Akar عقل muncul 49 kali, semuanya kata kerja.",
+    "Kaitan dengan epistemologi Barat (justified true belief, korespondensi, koherensi) adalah kerangka penulis, bukan isi ayat."
+   ]
+  },
+  {
+   "id": "qalb-salim-2019",
+   "title": "Pemaknaan Qalb Salīm dengan Metode Analisis Semantik Toshihiko Izutsu",
+   "authors": [
+    "Lukita Fahriana"
+   ],
+   "year": 2019,
+   "journal": "Refleksi",
+   "issue": "18(2)",
+   "doi": "10.15408/ref.v18i2.11259",
+   "url": "https://doi.org/10.15408/ref.v18i2.11259",
+   "license": "CC BY 4.0",
+   "lang": "id",
+   "roots": [
+    "قلب",
+    "سلم"
+   ],
+   "method": "Semantik Toshihiko Izutsu",
+   "question": "Apakah qalb salim tepat diartikan \"hati yang bersih\"?",
+   "claims": [
+    {
+     "id": "qalb-salim-2019#1",
+     "text": "Makna dasar qalb salim adalah \"hati yang selamat\", dan makna itu selalu terbawa di setiap pemakaian.",
+     "pdf_page": 7,
+     "quote": "akan selalu terbawa ketika kata Qalb Salīm diletakkan di mana pun",
+     "ayahs": [
+      "26:89",
+      "37:84"
+     ]
+    },
+    {
+     "id": "qalb-salim-2019#2",
+     "text": "Untuk \"hati yang bersih\", Al-Quran memakai ungkapan lain, yaitu yumahhisha. Karena itu penulis menilai terjemahan \"bersih\" kurang tepat untuk salim.",
+     "pdf_page": 2,
+     "quote": "tidak digunakan untuk menunjukkan makna bersih",
+     "ayahs": [
+      "3:154",
+      "26:89",
+      "37:84"
+     ]
+    },
+    {
+     "id": "qalb-salim-2019#3",
+     "text": "Di 37:84 qalb salim berpasangan dengan kata Rabb (yang memelihara, mendidik, mengatur). Maka maknanya hati yang terpelihara dari dosa, konsisten, dan terdidik menahan diri.",
+     "pdf_page": 9,
+     "quote": "hati yang selamat sebab terpelihara dari dosa",
+     "ayahs": [
+      "37:84"
+     ]
+    },
+    {
+     "id": "qalb-salim-2019#4",
+     "text": "Ada sepuluh sifat hati yang searti dengan qalb salim: tenang, bertaubat, bergetar, tunduk, takut, lembut, mendapat petunjuk, dipersatukan, penyayang, dan suci.",
+     "pdf_page": 9,
+     "quote": "sinonim kata Qalb Salīm menurut",
+     "ayahs": [
+      "13:28",
+      "50:33",
+      "8:2",
+      "22:54",
+      "57:16",
+      "39:23",
+      "64:11",
+      "3:103",
+      "57:27",
+      "33:53"
+     ],
+     "attributed_to": "'Abd al-'Azim"
+    },
+    {
+     "id": "qalb-salim-2019#5",
+     "text": "Dalam syair jahiliyah, frasa qalb salim tidak ditemukan sebagai satu kesatuan. Yang ada hanya qalb dan salim secara terpisah, atau qalb sālim.",
+     "pdf_page": 13,
+     "quote": "dalam syair jāhili tidak ditemukan kata Qalb Salīm dalam satu kesatuan",
+     "ayahs": [
+      "26:89",
+      "37:84"
+     ]
+    },
+    {
+     "id": "qalb-salim-2019#6",
+     "text": "Mufassir klasik memaknainya sebagai hati yang bersih dari syirik, maksiat, dan ketergantungan pada harta serta keturunan.",
+     "pdf_page": 16,
+     "quote": "hati yang bersih dari syirik dan maksiat",
+     "ayahs": [
+      "26:89"
+     ],
+     "attributed_to": "Ibn 'Atiyyah"
+    },
+    {
+     "id": "qalb-salim-2019#7",
+     "text": "Pandangan dunia qalb salim: hati yang menjaga hubungan baik dengan Allah sekaligus dengan sesama manusia.",
+     "pdf_page": 19,
+     "quote": "hati yang selalu menjalin hubungan baik dengan Allah",
+     "ayahs": [
+      "26:89",
+      "37:84"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Tafsir yang dikutip penulis (Ibn 'Atiyyah, al-Khazin, al-Maraghi) justru banyak memakai arti \"bersih\", jadi tesis utamanya masih bisa diperdebatkan.",
+    "Sebagian makna dasar diambil dari makna per huruf menurut Ibn 'Arabi (PDF p5-7). Itu pendekatan tasawuf, bukan leksikografi.",
+    "Cek corpus: rujukan 23:23 untuk \"hati yang sesat\" (PDF p10) tidak memuat akar قلب. Ayat yang dimaksud mungkin 23:63."
+   ]
+  },
+  {
+   "id": "ulul-albab-2008",
+   "title": "Tipologi Ûlû al-Bâb: Analisis Semantik Ayat-ayat Alquran dan Implementasinya dalam Pendidikan Islam",
+   "authors": [
+    "Muhammad Nur Asmawi"
+   ],
+   "year": 2008,
+   "journal": "Hunafa: Jurnal Studia Islamika",
+   "issue": "5(2)",
+   "doi": "10.24239/jsi.v5i2.170.215-226",
+   "url": "https://doi.org/10.24239/jsi.v5i2.170.215-226",
+   "license": "CC BY-NC 4.0",
+   "lang": "id",
+   "roots": [
+    "لبب",
+    "فكر",
+    "ذكر",
+    "عقل"
+   ],
+   "method": "Tafsir tematik dan semantik gramatikal",
+   "question": "Tipe manusia seperti apa yang disebut ulul albab?",
+   "claims": [
+    {
+     "id": "ulul-albab-2008#1",
+     "text": "Ulul albab punya empat tipe: yang mendalam ilmunya, yang bertafakur, ahli zikir, dan yang menggunakan akal.",
+     "pdf_page": 11,
+     "quote": "qawm yatafakkarûn, ahl al-dhikr, dan ashâb",
+     "ayahs": [
+      "3:7",
+      "3:190-191",
+      "16:43",
+      "16:12"
+     ]
+    },
+    {
+     "id": "ulul-albab-2008#2",
+     "text": "Orang yang mendalam ilmunya berkata \"kami beriman\". Jadi ilmu ulul albab harus disertai moral yang baik dan komitmen sosial.",
+     "pdf_page": 7,
+     "quote": "mereka juga harus memiliki moral yang baik dan komitmen sosial",
+     "ayahs": [
+      "3:7"
+     ]
+    },
+    {
+     "id": "ulul-albab-2008#3",
+     "text": "Tafakur ulul albab adalah berpikir analitis dan kritis tentang alam, lalu berujung pada pengakuan bahwa ciptaan ini tidak sia-sia.",
+     "pdf_page": 8,
+     "quote": "penekanan pada makna berpikir analitis dan kritis",
+     "ayahs": [
+      "3:190-191"
+     ]
+    },
+    {
+     "id": "ulul-albab-2008#4",
+     "text": "Ahli zikir bukan hanya orang yang menyebut nama Allah. Ia sampai pada hakikat pengetahuan lewat dalil.",
+     "pdf_page": 10,
+     "quote": "hakikat pengetahuan berdasarkan dalil-dalil",
+     "ayahs": [
+      "16:43",
+      "3:191"
+     ]
+    },
+    {
+     "id": "ulul-albab-2008#5",
+     "text": "Bentuk kata kerja yatadzakkaru menunjukkan perbuatan yang berulang. Artinya zikir ulul albab harus intens dan terus-menerus.",
+     "pdf_page": 6,
+     "quote": "untuk melakukan aktivitas zikir secara intens",
+     "ayahs": []
+    }
+   ],
+   "review_notes": [
+    "Cek corpus: 16:43, 16:12, dan 13:4 tidak memuat kata ulul albab. Dua dari empat tipe itu adalah perluasan penulis.",
+    "Ada salah ketik rujukan: Al-Baqarah ditulis surah (1), dan \"sifat\" dirujuk ke 3:195 (PDF p5), padahal kata albab ada di 3:190."
+   ]
+  },
+  {
+   "id": "ulul-albab-2018",
+   "title": "Makna Ūlū al-Albāb dalam al-Qur’an: Analisis Semantik Toshihiko Izutsu",
+   "authors": [
+    "Eko Zulfikar"
+   ],
+   "year": 2018,
+   "journal": "Jurnal Theologia",
+   "issue": "29(1)",
+   "doi": "10.21580/teo.2018.29.1.2273",
+   "url": "https://doi.org/10.21580/teo.2018.29.1.2273",
+   "license": null,
+   "lang": "id",
+   "roots": [
+    "لبب",
+    "بصر",
+    "علم",
+    "نهي",
+    "ذكر"
+   ],
+   "method": "Semantik Toshihiko Izutsu",
+   "question": "Bagaimana makna ulul albab terbentuk dan bergeser dari masa ke masa?",
+   "claims": [
+    {
+     "id": "ulul-albab-2018#1",
+     "text": "Makna dasarnya orang yang memiliki akal pengetahuan. Lubb adalah inti akal yang bersih dari kerancuan berpikir.",
+     "pdf_page": 5,
+     "quote": "sebagai orang yang memiliki akal pengetahuan",
+     "ayahs": []
+    },
+    {
+     "id": "ulul-albab-2018#2",
+     "text": "Hikmah hanya bisa dipetik ulul albab, yaitu orang yang mampu menempatkan sesuatu pada tempatnya.",
+     "pdf_page": 10,
+     "quote": "orang yang mampu meletakkan sesuatu sesuai dengan tempatnya",
+     "ayahs": [
+      "2:269"
+     ]
+    },
+    {
+     "id": "ulul-albab-2018#3",
+     "text": "Dalam ayat qisas, ulul albab adalah orang yang mampu melihat sisi positif di balik hukuman, yaitu terjaganya kehidupan.",
+     "pdf_page": 10,
+     "quote": "mampu melihat sisi positif dari perintah pelaksanaan hukuman",
+     "ayahs": [
+      "2:179"
+     ]
+    },
+    {
+     "id": "ulul-albab-2018#4",
+     "text": "Kisah para nabi menuntut akal: peristiwa masa lalu dianalisis supaya menjadi pedoman untuk masa depan.",
+     "pdf_page": 8,
+     "quote": "memanfaatkan potensi akal dengan menganalisis",
+     "ayahs": [
+      "12:111"
+     ]
+    },
+    {
+     "id": "ulul-albab-2018#5",
+     "text": "Tadabur dan zikir berjalan bersama. Ulul albab merenungkan ayat sambil mengingat Allah, lalu mengamalkannya.",
+     "pdf_page": 9,
+     "quote": "mampu merenungkan ayat-ayat al-Qur’an dengan mengingat Allah",
+     "ayahs": [
+      "38:29"
+     ]
+    },
+    {
+     "id": "ulul-albab-2018#6",
+     "text": "Ada lima istilah yang semakna: ulil abshar, ulama, ulin nuha, ulul 'ilm, dan ahl al-dzikr.",
+     "pdf_page": 11,
+     "quote": "Paling tidak ada lima kata yang semakna dengan ūlū al-albāb",
+     "ayahs": [
+      "24:44",
+      "38:45",
+      "35:28",
+      "20:54",
+      "3:18",
+      "16:43"
+     ]
+    },
+    {
+     "id": "ulul-albab-2018#7",
+     "text": "Ayat Makkiyah menekankan kemampuan mengambil pelajaran. Ayat Madaniyah lebih banyak berupa seruan agar ulul albab bertakwa.",
+     "pdf_page": 23,
+     "quote": "lebih mengarah kepada perintah dalam nada seruan atau panggilan",
+     "ayahs": [
+      "2:179",
+      "2:197",
+      "65:10"
+     ]
+    },
+    {
+     "id": "ulul-albab-2018#8",
+     "text": "Penulis merumuskan empat kualitas ulul albab masa kini: spiritualitas, moralitas, intelektualitas, dan profesionalitas.",
+     "pdf_page": 29,
+     "quote": "spiritualitas, moralitas, intelektualitas, dan profesionalitas",
+     "ayahs": []
+    }
+   ],
+   "review_notes": [
+    "Cek corpus: jumlah 16 kali dalam 10 surah cocok.",
+    "Rujukan ulama ke Fathir 35:38 (PDF p13) salah ketik. Kata itu ada di 35:28, yang memang dikutip penulis di halaman berikutnya.",
+    "Empat kualitas di akhir adalah rumusan penulis, tidak diturunkan langsung dari satu ayat."
+   ]
+  },
+  {
+   "id": "wahyu-2017",
+   "title": "Konsep Wahyu dalam Alquran (Kajian Semantik)",
+   "authors": [
+    "Arief Muammar"
+   ],
+   "year": 2017,
+   "journal": "Jurnal At-Tibyan",
+   "issue": "2(2)",
+   "doi": "10.32505/at-tibyan.v2i2.394",
+   "url": "https://doi.org/10.32505/at-tibyan.v2i2.394",
+   "license": "CC BY 4.0",
+   "lang": "id",
+   "roots": [
+    "وحي"
+   ],
+   "method": "Tematik per penerima wahyu, ditambah perbandingan teologi, filsafat, dan irfan",
+   "question": "Kepada siapa saja kata wahyu dipakai, dan apa bedanya dengan wahyu kenabian?",
+   "claims": [
+    {
+     "id": "wahyu-2017#1",
+     "text": "Makna dasar wahyu adalah memahamkan sesuatu dengan cepat dan tersembunyi. Makna ini ada di semua pemakaiannya.",
+     "pdf_page": 5,
+     "quote": "memahamkan sesuatu dengan cepat dan tersembunyi",
+     "ayahs": []
+    },
+    {
+     "id": "wahyu-2017#2",
+     "text": "Wahyu kepada lebah adalah naluri: lebah tahu tugasnya tanpa ucapan apa pun.",
+     "pdf_page": 5,
+     "quote": "tanpa ada ucapan tertentu, memahami dan mengetahui tugas-tugasnya",
+     "ayahs": [
+      "16:68"
+     ]
+    },
+    {
+     "id": "wahyu-2017#3",
+     "text": "Langit dan bumi juga menerima wahyu, dalam arti ketetapan hukum alam. Jadi penerima wahyu tidak harus berakal.",
+     "pdf_page": 6,
+     "quote": "penerima wahyu tidak harus sesuatu yang memiliki akal",
+     "ayahs": [
+      "41:11-12",
+      "99:1-5"
+     ]
+    },
+    {
+     "id": "wahyu-2017#4",
+     "text": "Wahyu kepada ibu Musa adalah ilham yang tertanam di hati, bukan wahyu kenabian.",
+     "pdf_page": 7,
+     "quote": "bukan wahyu pada seorang nabi melainkan sebuah bentuk pemahaman yang tersembunyi",
+     "ayahs": [
+      "20:38-39",
+      "28:7"
+     ]
+    },
+    {
+     "id": "wahyu-2017#5",
+     "text": "Pada kisah Zakariya, manusia pun \"mewahyukan\": ia memberi isyarat kepada kaumnya tanpa bicara.",
+     "pdf_page": 7,
+     "quote": "pemberi wahyu (isyarat) adalah Nabi Zakariya",
+     "ayahs": [
+      "19:10-11",
+      "3:41"
+     ]
+    },
+    {
+     "id": "wahyu-2017#6",
+     "text": "Setan juga disebut mewahyukan. Artinya bisikan atau waswas yang menyesatkan secara tersembunyi.",
+     "pdf_page": 8,
+     "quote": "wahyu juga bermakna ucapan yang tersembunyi atau waswas",
+     "ayahs": [
+      "6:112",
+      "6:121"
+     ]
+    },
+    {
+     "id": "wahyu-2017#7",
+     "text": "Wahyu kepada nabi punya makna bahasa yang sama, tetapi isinya pengetahuan dan perintah Allah untuk manusia.",
+     "pdf_page": 8,
+     "quote": "wahyu adalah para nabi yang sepanjang sejarah dipilih oleh Allah",
+     "ayahs": [
+      "4:163",
+      "12:3",
+      "6:19"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Cek corpus: jumlah 78 kali cocok.",
+    "PDF p2-4 dan p12-14 memakai kerangka irfan (Hakikat Muhammadiyah), termasuk pandangan bahwa Nabi dan para Imam lebih mulia daripada Al-Quran. Itu pandangan aliran tertentu, bukan kesepakatan ulama, jadi tidak dimasukkan sebagai klaim ayat.",
+    "Tahun terbit di PDF adalah Desember 2017. DOAJ mencatat 2018."
+   ]
+  },
+  {
+   "id": "jinn-ins-2017",
+   "title": "Relasi Jinn dan Al-Ins dalam Al-Qur’an (Kajian Semantik Toshihiko Izutsu)",
+   "authors": [
+    "Zamzam Afandi",
+    "Ja’far Shodiq"
+   ],
+   "year": 2017,
+   "journal": "International Journal Ihya' 'Ulum al-Din",
+   "issue": "19(2)",
+   "doi": "10.21580/ihya.19.2.2159",
+   "url": "https://doi.org/10.21580/ihya.19.2.2159",
+   "license": "CC BY-NC-SA 4.0",
+   "lang": "id",
+   "roots": [
+    "جنن",
+    "أنس"
+   ],
+   "method": "Semantik Toshihiko Izutsu",
+   "question": "Apa makna jinn dan ins, dan bagaimana hubungan keduanya?",
+   "claims": [
+    {
+     "id": "jinn-ins-2017#1",
+     "text": "Akar j-n-n selalu mengandung makna tertutup atau tersembunyi, seperti malam yang \"menutupi\" Ibrahim.",
+     "pdf_page": 13,
+     "quote": "mengandung makna ketersembunyian",
+     "ayahs": [
+      "6:76"
+     ]
+    },
+    {
+     "id": "jinn-ins-2017#2",
+     "text": "Dari akar yang sama lahir majnun (akalnya tertutup), jannah (kebun yang tertutup pohon), dan janin (tertutup di perut ibu).",
+     "pdf_page": 28,
+     "quote": "jin adalah makhluk yang tertutup dalam arti tak terlihat",
+     "ayahs": []
+    },
+    {
+     "id": "jinn-ins-2017#3",
+     "text": "Makna jin berubah menurut pasangan katanya: calon penghuni neraka, pasukan Sulaiman, penyesat, atau yang disekutukan dengan Allah.",
+     "pdf_page": 28,
+     "quote": "terkadang jin disebut atau bertugas sebagai penjelajah angkasa",
+     "ayahs": [
+      "72:9",
+      "7:38",
+      "27:17",
+      "41:29",
+      "6:100"
+     ]
+    },
+    {
+     "id": "jinn-ins-2017#4",
+     "text": "Kata ins dan insan berasal dari akar yang berarti lawan dari kebuasan: jinak dan harmonis.",
+     "pdf_page": 19,
+     "quote": "menunjukkan arti lawan dari kebuasan",
+     "ayahs": []
+    },
+    {
+     "id": "jinn-ins-2017#5",
+     "text": "Jin bisa mencakup semua makhluk selain manusia yang hidup di alam yang tidak terlihat, tidak terbatas pada gambaran hantu.",
+     "pdf_page": 13,
+     "quote": "semua jenis makhluk selain manusia yang hidup di alam-alam yang tidak terlihat",
+     "ayahs": [],
+     "attributed_to": "Bint al-Syathi'"
+    },
+    {
+     "id": "jinn-ins-2017#6",
+     "text": "Malaikat ditafsirkan sebagai hukum Allah yang mengatur alam sekaligus pembisik kebaikan, dan jin sebagai pembisik negatif.",
+     "pdf_page": 12,
+     "quote": "malaikat adalah hukum-hukum Allah yang mengatur alam semesta",
+     "ayahs": [
+      "82:10-11"
+     ],
+     "attributed_to": "Muhammad Abduh"
+    },
+    {
+     "id": "jinn-ins-2017#7",
+     "text": "Banyak ulama memakai ayat ini sebagai dalil bahwa manusia tidak bisa melihat jin dalam bentuk aslinya.",
+     "pdf_page": 24,
+     "quote": "tidak mungkinnya manusia melihat Jin",
+     "ayahs": [
+      "7:27"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Cek corpus: kata ins muncul 18 kali, cocok dengan paper.",
+    "27:10 dimasukkan sebagai salah satu makna relasional jin (PDF p16). Kata di ayat itu jānn, yang di sana berarti ular.",
+    "Kesimpulan (PDF p28) menyamakan ins dengan insan, padahal PDF p19 menyebut keduanya punya intensi makna berbeda."
+   ]
+  },
+  {
+   "id": "bahr-2025",
+   "title": "The Meaning of Bahr in the Qur’an: Semantic Analysis by Toshihiko Izutsu",
+   "authors": [
+    "Afita Nurul Hidayah",
+    "Wahdah Farhati",
+    "Agus Setiawan",
+    "Ali Zaenal Arifin"
+   ],
+   "year": 2025,
+   "journal": "Al Muhafidz",
+   "issue": "5(2)",
+   "doi": "10.57163/almuhafidz.v5i2.251",
+   "url": "https://doi.org/10.57163/almuhafidz.v5i2.251",
+   "license": "CC BY 4.0",
+   "lang": "id",
+   "roots": [
+    "بحر",
+    "يمم",
+    "برر"
+   ],
+   "method": "Semantik Toshihiko Izutsu",
+   "question": "Mengapa Al-Quran memakai bahr di satu tempat dan yamm di tempat lain?",
+   "claims": [
+    {
+     "id": "bahr-2025#1",
+     "text": "Kapal yang berlayar menunjukkan taskhir: laut ditundukkan supaya manusia mendapat manfaat dan bersyukur.",
+     "pdf_page": 15,
+     "quote": "laut merupakan ciptaan yang ditundukkan Allah untuk kemaslahatan manusia",
+     "ayahs": [
+      "17:66",
+      "16:14",
+      "45:12"
+     ]
+    },
+    {
+     "id": "bahr-2025#2",
+     "text": "Laut sebagai tinta adalah perumpamaan: yang bagi manusia paling luas pun tidak cukup untuk menulis ilmu Allah.",
+     "pdf_page": 7,
+     "quote": "hanyalah analogi kecil dari keluasan ilmu Tuhan",
+     "ayahs": [
+      "31:27",
+      "18:109"
+     ]
+    },
+    {
+     "id": "bahr-2025#3",
+     "text": "Dalam kisah Musa dan Khidir, laut menjadi ruang peralihan menuju pemahaman yang lebih dalam.",
+     "pdf_page": 7,
+     "quote": "berfungsi sebagai ruang transisi menuju pemahaman yang lebih dalam",
+     "ayahs": [
+      "18:60-82"
+     ]
+    },
+    {
+     "id": "bahr-2025#4",
+     "text": "Semua kemunculan yamm terkait kisah Musa dan Firaun, dan penulis mengaitkannya dengan azab, pelemparan, dan tenggelam.",
+     "pdf_page": 8,
+     "quote": "semuanya berkaitan dengan kisah Nabi Musa",
+     "ayahs": [
+      "7:136",
+      "20:39",
+      "20:78",
+      "20:97",
+      "28:7",
+      "28:40",
+      "51:40"
+     ]
+    },
+    {
+     "id": "bahr-2025#5",
+     "text": "\"Dua laut\" di sini juga dibaca secara simbolis: hati ahli makrifat dan hati yang menutupi kebenaran.",
+     "pdf_page": 11,
+     "quote": "simbolisasi dari dua jenis hati manusia yang berlawanan",
+     "ayahs": [
+      "25:53"
+     ],
+     "attributed_to": "al-Sulami"
+    },
+    {
+     "id": "bahr-2025#6",
+     "text": "Dua laut di 55:19 berbeda dari 25:53. Yang pertama sama-sama asin, yang kedua asin dan tawar.",
+     "pdf_page": 12,
+     "quote": "tidak bisa disamakan dengan bahraini dalam Surah Al-Furqan ayat 53",
+     "ayahs": [
+      "55:19",
+      "25:53"
+     ],
+     "attributed_to": "Yusuf Qardhawi"
+    },
+    {
+     "id": "bahr-2025#7",
+     "text": "Kerusakan di darat dan laut menjadi dasar etika lingkungan: alam adalah amanah, bukan objek eksploitasi.",
+     "pdf_page": 15,
+     "quote": "manusia tidak boleh bersifat eksploitatif",
+     "ayahs": [
+      "30:41"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Cek corpus: yamm muncul 8 kali, bukan 7. Kata itu dipakai dua kali di 20:39.",
+    "Cek corpus: pembedaan bahr = nikmat dan yamm = azab tidak mutlak. Kisah Firaun juga memakai bahr (2:50, 7:138, 10:90, 20:77, 26:63, 44:24), dan yamm di 20:39 serta 28:7 justru bagian dari penyelamatan Musa.",
+    "Klaim ilmiah tentang pertemuan dua laut belum dicek ke sumber oseanografi."
+   ]
+  },
+  {
+   "id": "hubb-2023",
+   "title": "Analisis Semantik Toshihiko Izutsu pada Lafadz Al-Hubb dalam Al-Qur’an",
+   "authors": [
+    "Ali Zaenal Arifin",
+    "Suwarno",
+    "Niha Barrah Mumtazah"
+   ],
+   "year": 2023,
+   "journal": "Al Muhafidz",
+   "issue": "3(2)",
+   "doi": "10.57163/almuhafidz.v3i2.81",
+   "url": "https://doi.org/10.57163/almuhafidz.v3i2.81",
+   "license": "CC BY 4.0",
+   "lang": "id",
+   "roots": [
+    "حبب"
+   ],
+   "method": "Semantik Toshihiko Izutsu",
+   "question": "Konsep cinta apa saja yang dibawa kata hubb?",
+   "claims": [
+    {
+     "id": "hubb-2023#1",
+     "text": "Cinta dibagi tiga: Allah kepada manusia, manusia kepada Allah, dan manusia kepada sesama.",
+     "pdf_page": 4,
+     "quote": "terbahagi kepada tiga yaitu cinta Allah kepada manusia",
+     "ayahs": [
+      "3:31",
+      "2:165",
+      "3:14"
+     ],
+     "attributed_to": "Said Ramadhan al-Buthi"
+    },
+    {
+     "id": "hubb-2023#2",
+     "text": "Cinta orang beriman lebih kokoh karena tanpa pamrih dan tetap ada saat senang maupun susah.",
+     "pdf_page": 5,
+     "quote": "lebih mantap dari pada cinta kaum musyrikin",
+     "ayahs": [
+      "2:165"
+     ],
+     "attributed_to": "Quraish Shihab"
+    },
+    {
+     "id": "hubb-2023#3",
+     "text": "Istahabbu berarti lebih dari sekadar ingin, yaitu mengutamakan kekufuran di atas iman.",
+     "pdf_page": 9,
+     "quote": "memuat makna lebih dari sekadar keinginan",
+     "ayahs": [
+      "9:23"
+     ]
+    },
+    {
+     "id": "hubb-2023#4",
+     "text": "Ada cinta yang melalaikan: kesenangan Sulaiman pada kuda sampai ia lupa mengingat Tuhannya.",
+     "pdf_page": 9,
+     "quote": "rasa suka yang melalaikan",
+     "ayahs": [
+      "38:32"
+     ]
+    },
+    {
+     "id": "hubb-2023#5",
+     "text": "Allah yang menjadikan iman dicintai dan indah di hati, serta menjadikan kekafiran dibenci.",
+     "pdf_page": 10,
+     "quote": "yang dijadikan cinta kepada orang-orang beriman yaitu keimanan",
+     "ayahs": [
+      "49:7"
+     ]
+    },
+    {
+     "id": "hubb-2023#6",
+     "text": "Memberikan harta yang masih dicintai adalah bukti nyata keimanan.",
+     "pdf_page": 11,
+     "quote": "memberikan harta yang dimilikinya dan disukai",
+     "ayahs": [
+      "2:177",
+      "76:8"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Cek corpus: angka 94 kali ikut menghitung kata habb/habbah (biji), misalnya 6:95, 36:33, dan 80:27. Tanpa kata biji, corpus mencatat 83 kali.",
+    "PDF p8 memakai 6:95 sebagai contoh kata cinta, padahal al-habb di ayat itu berarti butir tumbuhan.",
+    "Isi (PDF p6) menyebut makna sintagmatik ditemukan, tetapi kesimpulan (PDF p12) menyebut tidak ditemukan."
+   ]
+  },
+  {
+   "id": "manusia-2026",
+   "title": "A Semantic-Conceptual Analysis of Human Terminology in the Qur’an: Insān, al-Nās, Bashar, and Banī Ādam and Their Educational-Psychological Implications",
+   "authors": [
+    "Sri Haryanto",
+    "Muhamad Yusuf Amin Nugroho",
+    "Robingun Suyud El Syam",
+    "Muhammad Khairi"
+   ],
+   "year": 2026,
+   "journal": "Al-Karim",
+   "issue": "4(1)",
+   "doi": "10.33367/al-karim.v4i1.9016",
+   "url": "https://doi.org/10.33367/al-karim.v4i1.9016",
+   "license": "CC BY-NC-SA 4.0",
+   "lang": "en",
+   "roots": [
+    "أنس",
+    "بشر"
+   ],
+   "method": "Tafsir tematik dan semantik konseptual",
+   "question": "Apa beda insan, nas, ins, basyar, dan Bani Adam?",
+   "claims": [
+    {
+     "id": "manusia-2026#1",
+     "text": "Insan menyoroti sisi batin individu: sadar, berpotensi tahu, tetapi rapuh dan mudah lalai.",
+     "pdf_page": 12,
+     "quote": "emphasizing the existential, moral, and epistemological condition of the individual",
+     "ayahs": [
+      "96:1-2",
+      "76:1",
+      "100:6",
+      "70:19-21"
+     ]
+    },
+    {
+     "id": "manusia-2026#2",
+     "text": "An-nas menyapa manusia sebagai komunitas moral yang bersama-sama memikul tanggung jawab, tanpa batas suku atau golongan.",
+     "pdf_page": 13,
+     "quote": "constructs the image of humanity as a moral community",
+     "ayahs": [
+      "2:21"
+     ]
+    },
+    {
+     "id": "manusia-2026#3",
+     "text": "Ins hampir selalu berpasangan dengan jin. Maknanya menempatkan manusia sebagai sesama makhluk yang dibebani tanggung jawab.",
+     "pdf_page": 15,
+     "quote": "ins functions as a cosmological-relational category",
+     "ayahs": [
+      "51:56",
+      "55:33"
+     ]
+    },
+    {
+     "id": "manusia-2026#4",
+     "text": "Basyar menekankan tubuh dan keterbatasannya. Karena itu nabi disebut basyar: tetap manusia, tetapi menerima wahyu.",
+     "pdf_page": 15,
+     "quote": "refers to the biological and corporeal dimension of human beings",
+     "ayahs": [
+      "18:110",
+      "23:33",
+      "15:28-29"
+     ]
+    },
+    {
+     "id": "manusia-2026#5",
+     "text": "Bani Adam mengingatkan pada asal-usul yang sama, martabat, dan ujian yang dulu dialami Adam.",
+     "pdf_page": 17,
+     "quote": "reenacts Adam",
+     "ayahs": [
+      "7:26-27",
+      "17:70",
+      "36:60-61"
+     ],
+     "attributed_to": "Sayyid Qutb"
+    },
+    {
+     "id": "manusia-2026#6",
+     "text": "\"Menembus penjuru langit dan bumi\" dibaca sebagai metafora: jin dan manusia mencoba melampaui batas pengetahuan dan kuasanya.",
+     "pdf_page": 14,
+     "quote": "as a metaphor for the attempt of humans and jinn",
+     "ayahs": [
+      "55:33"
+     ],
+     "attributed_to": "Muhammad Asad"
+    }
+   ],
+   "review_notes": [
+    "Mutu rujukannya meragukan. Pembahasan basyar merujuk \"Assad, Bashar Al-\" dari buku tentang perang Suriah (catatan kaki 29-30, PDF p10). Cek sumber aslinya sebelum mengutip.",
+    "Tertulis bahwa partisipan memberi informed consent (PDF p23), padahal ini studi pustaka.",
+    "Cek corpus: 25:7 dipakai sebagai contoh basyar, tetapi kata itu tidak ada di ayat tersebut.",
+    "Contoh ayat di Tabel 1 (PDF p20-21) tertukar baris antar-istilah."
+   ]
+  },
+  {
+   "id": "cahaya-2025",
+   "title": "Analisis Implementasi Teori Munāsabah pada Penafsiran Saintifik: Studi terhadap Ayat-ayat Cahaya dalam Tafsir Kemenag RI",
+   "authors": [
+    "Karuma Afada Himayah",
+    "Delta Yaumin Nahri"
+   ],
+   "year": 2025,
+   "journal": "Al-Qudwah",
+   "issue": "3(1)",
+   "doi": "10.24014/alqudwah.v3i1.29170",
+   "url": "https://doi.org/10.24014/alqudwah.v3i1.29170",
+   "license": "CC BY-SA 4.0",
+   "lang": "id",
+   "roots": [
+    "نور",
+    "ضوأ",
+    "سرج"
+   ],
+   "method": "Munasabah al-Zarkasyi",
+   "question": "Apakah Tafsir Kemenag memperhatikan hubungan antar-ayat saat menafsirkan ayat cahaya secara ilmiah?",
+   "claims": [
+    {
+     "id": "cahaya-2025#1",
+     "text": "Tafsir ilmiah yang mengabaikan konteks bisa keliru. Contohnya \"menembus langit\" yang dibaca sebagai capaian sains, padahal ayat sekitarnya bicara tentang kiamat.",
+     "pdf_page": 2,
+     "quote": "tidak sesuai dengan konteks ayat-ayat sebelumnya yang berbicara tentang hari kiamat",
+     "ayahs": [
+      "55:33"
+     ]
+    },
+    {
+     "id": "cahaya-2025#2",
+     "text": "Menafsirkan burung ababil sebagai mikroba juga dinilai memaksakan sains dan mengabaikan munasabah.",
+     "pdf_page": 3,
+     "quote": "dipaksakan menggunakan penafsiran saintifik",
+     "ayahs": [
+      "105:3"
+     ]
+    },
+    {
+     "id": "cahaya-2025#3",
+     "text": "Matahari disebut dhiya' (sumber sinar) dan bulan disebut nur (cahaya pantulan). Pilihan katanya berbeda karena sifat cahayanya berbeda.",
+     "pdf_page": 8,
+     "quote": "membedakan antara pancaran cahaya matahari dan pantulan cahaya bulan",
+     "ayahs": [
+      "10:5",
+      "71:16",
+      "25:61"
+     ],
+     "attributed_to": "Tafsir Kemenag RI"
+    },
+    {
+     "id": "cahaya-2025#4",
+     "text": "Ayat cahaya berpindah halus dari satu gambar ke gambar berikutnya (takhallus), dan berakhir pada hidayah.",
+     "pdf_page": 11,
+     "quote": "Terdapat 5 takhalluṣ yang ditemukan",
+     "ayahs": [
+      "24:35"
+     ]
+    },
+    {
+     "id": "cahaya-2025#5",
+     "text": "10:3, 10:5, dan 10:6 makin rinci: dari kuasa Allah atas langit dan bumi, ke matahari dan bulan, lalu ke pergantian siang dan malam.",
+     "pdf_page": 12,
+     "quote": "lebih diperinci lagi mengenai tanda-tanda kekuasaan-Nya",
+     "ayahs": [
+      "10:3",
+      "10:5-6"
+     ]
+    },
+    {
+     "id": "cahaya-2025#6",
+     "text": "Sembilan tanda di alam pada 78:6-16 menjadi bukti hari kebangkitan yang diragukan di 78:1-5.",
+     "pdf_page": 15,
+     "quote": "sebagai bukti adanya hari kebangkitan",
+     "ayahs": [
+      "78:1-16"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Data astronominya bermasalah (PDF p9): suhu pusat matahari ditulis sekitar 20.000˚C, padahal sekitar 15 juta derajat, dan bulan dihitung sebagai planet.",
+    "Yang dinilai hanya lima ayat, jadi kesimpulan tentang Tafsir Kemenag secara umum belum kuat."
+   ]
+  },
+  {
+   "id": "duha-1991",
+   "title": "Surat al-Duha: Tafsir Zamakshari, 'Abduh, dan Bint al-Shati'",
+   "authors": [
+    "M. Yusron Asrofie"
+   ],
+   "year": 1991,
+   "journal": "Al-Jami'ah: Journal of Islamic Studies",
+   "issue": "46",
+   "doi": "10.14421/ajis.1991.046.35-46",
+   "url": "https://doi.org/10.14421/ajis.1991.046.35-46",
+   "license": "CC BY-NC 4.0",
+   "lang": "id",
+   "roots": [
+    "ضحو",
+    "قلي",
+    "ضلل",
+    "نعم"
+   ],
+   "method": "Perbandingan tiga tafsir",
+   "question": "Bagaimana tiga mufassir dari tiga zaman membaca surah Ad-Dhuha?",
+   "claims": [
+    {
+     "id": "duha-1991#1",
+     "text": "Dhuha dipakai sebagai sumpah karena pada waktu itu Musa diajak bicara oleh Allah dan para penyihir bersujud.",
+     "pdf_page": 3,
+     "quote": "waktu ketika Nabi Musa diajak bicara oleh Tuhan",
+     "ayahs": [
+      "93:1"
+     ],
+     "attributed_to": "Zamakhshari"
+    },
+    {
+     "id": "duha-1991#2",
+     "text": "Sumpah dengan dhuha mengagungkan cahaya dan mengajak manusia melihatnya sebagai tanda keagungan Allah.",
+     "pdf_page": 5,
+     "quote": "untuk mengagungkan kekuatan cahaya",
+     "ayahs": [
+      "93:1"
+     ],
+     "attributed_to": "Muhammad 'Abduh"
+    },
+    {
+     "id": "duha-1991#3",
+     "text": "Pagi yang cerah adalah gambaran wahyu yang turun. Malam yang tenang adalah gambaran jeda wahyu: masa istirahat yang menyiapkan hati untuk tugas berikutnya.",
+     "pdf_page": 5,
+     "quote": "hati menjadi siap untuk melaksanakan tugas berikutnya",
+     "ayahs": [
+      "93:1-3"
+     ],
+     "attributed_to": "Muhammad 'Abduh"
+    },
+    {
+     "id": "duha-1991#4",
+     "text": "Sumpah di sini bukan pengagungan benda yang disebut. Sumpah adalah alat retorika: gejala yang terlihat (siang lalu malam) mengantar pembaca ke hal yang abstrak (wahyu lalu jeda).",
+     "pdf_page": 7,
+     "quote": "tidak perlu mengagungkan makhluknya",
+     "ayahs": [
+      "93:1-2"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    },
+    {
+     "id": "duha-1991#5",
+     "text": "Kata \"membenci\" (qala) tidak diberi kata ganti \"-mu\". Alasannya kelembutan kepada Nabi, bukan demi rima.",
+     "pdf_page": 8,
+     "quote": "Tuhan ingin menunjukkan kebaikan dan keakrabanNya kepada NabiNya",
+     "ayahs": [
+      "93:3"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    },
+    {
+     "id": "duha-1991#6",
+     "text": "Kata haddith menutup surah dengan huruf yang tidak berima dengan ayat sebelumnya. Ini dipakai sebagai bukti bahwa makna didahulukan daripada rima.",
+     "pdf_page": 8,
+     "quote": "Tidak ada akhiran irama th sama sekali",
+     "ayahs": [
+      "93:9-11"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    },
+    {
+     "id": "duha-1991#7",
+     "text": "Al-akhirah di sini adalah akhirat: keadaan Nabi di sana lebih baik daripada di dunia.",
+     "pdf_page": 3,
+     "quote": "keadaan Nabi Muhammad di akhirat lebih baik",
+     "ayahs": [
+      "93:4"
+     ],
+     "attributed_to": "Zamakhshari"
+    },
+    {
+     "id": "duha-1991#8",
+     "text": "Yang dimaksud adalah akhir risalah: masa akhir tugas Nabi lebih baik daripada awalnya.",
+     "pdf_page": 4,
+     "quote": "akhir risalah Nabi Muhammad adalah lebih baik baginya",
+     "ayahs": [
+      "93:4"
+     ],
+     "attributed_to": "Muhammad 'Abduh"
+    },
+    {
+     "id": "duha-1991#9",
+     "text": "Dhallan berarti Nabi belum mengetahui hukum ilahi. Artinya bukan kafir, karena nabi terjaga dari dosa sebelum dan sesudah diutus.",
+     "pdf_page": 4,
+     "quote": "dia tidak mempunyai pengetahuan tentang hukum ilahi",
+     "ayahs": [
+      "93:7"
+     ],
+     "attributed_to": "Zamakhshari"
+    },
+    {
+     "id": "duha-1991#10",
+     "text": "Dhallan berarti bingung mencari jalan, bukan menyembah berhala.",
+     "pdf_page": 5,
+     "quote": "hal itu berarti bahwa dia kebingungan",
+     "ayahs": [
+      "93:7"
+     ],
+     "attributed_to": "Muhammad 'Abduh"
+    },
+    {
+     "id": "duha-1991#11",
+     "text": "Yang tersesat adalah kaumnya. Mereka mendapat petunjuk lewat kedatangan Nabi. Bacaan ini mengikuti Abu Hayyan.",
+     "pdf_page": 9,
+     "quote": "mendapati orang-orangmu dalam keadaan sesat",
+     "ayahs": [
+      "93:7"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    },
+    {
+     "id": "duha-1991#12",
+     "text": "Aghna bukan \"menjadikan kaya\", melainkan membuat Nabi merasa cukup dengan apa yang ada.",
+     "pdf_page": 9,
+     "quote": "membuat Nabi merasa cukup dengan apa yang dia peroleh",
+     "ayahs": [
+      "93:8"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    },
+    {
+     "id": "duha-1991#13",
+     "text": "Al-sa'il adalah orang yang mencari ilmu, bukan peminta sedekah.",
+     "pdf_page": 6,
+     "quote": "orang yang mencari ilmu pengetahuan, bukan orang meminta derma",
+     "ayahs": [
+      "93:10"
+     ],
+     "attributed_to": "Muhammad 'Abduh"
+    },
+    {
+     "id": "duha-1991#14",
+     "text": "Al-sa'il adalah siapa pun yang membutuhkan atau meminta sesuatu. Bacaan ini mengikuti al-Tabari.",
+     "pdf_page": 9,
+     "quote": "atau meminta sesuatu secara umum",
+     "ayahs": [
+      "93:10"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    },
+    {
+     "id": "duha-1991#15",
+     "text": "Ni'mah yang harus disampaikan adalah risalah Nabi, bukan kekayaan.",
+     "pdf_page": 9,
+     "quote": "menunjuk kepada risalah (misi) Muhammad",
+     "ayahs": [
+      "93:11"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    },
+    {
+     "id": "duha-1991#16",
+     "text": "Tiga perintah di akhir surah berpasangan dengan tiga nikmat sebelumnya: 9 dengan 6, 10 dengan 7, 11 dengan 8.",
+     "pdf_page": 6,
+     "quote": "masing-masing tiga ayat terakhir",
+     "ayahs": [
+      "93:6-11"
+     ],
+     "attributed_to": "Muhammad 'Abduh"
+    },
+    {
+     "id": "duha-1991#17",
+     "text": "Pesan sosial surah: memperbaiki masyarakat lebih penting daripada menjaga harga diri.",
+     "pdf_page": 9,
+     "quote": "pembaharuan masyarakat adalah lebih penting dari pada rasa menghargai diri",
+     "ayahs": [
+      "93:9-11"
+     ],
+     "attributed_to": "Bint al-Shati'"
+    }
+   ],
+   "review_notes": [
+    "DOAJ mencatat tahun 2022, tetapi DOI-nya menunjuk ke edisi 46 tahun 1991. Kita pakai 1991.",
+    "Teks PDF adalah hasil scan. Ejaan kutipan mengikuti teks yang terbaca di sana.",
+    "Penulis mencatat bahwa hadis yang dipakai Zamakhshari tidak ia periksa keabsahannya (PDF p10).",
+    "Cek teks: huruf ث di surah 93 memang hanya ada di kata terakhir ayat 11."
+   ]
+  },
+  {
+   "id": "ikhlas-2020",
+   "title": "Studi Stilistika Al-Quran: Kajian Teoritis dan Praktis Pada Surat Al-Ikhlas",
+   "authors": [
+    "Lukman Fajariyah"
+   ],
+   "year": 2020,
+   "journal": "ALFAZ: Arabic Literatures for Academic Zealots",
+   "issue": "8(2)",
+   "doi": "10.32678/alfaz.Vol8.Iss2.3625",
+   "url": "https://doi.org/10.32678/alfaz.Vol8.Iss2.3625",
+   "license": "CC BY-NC-SA 4.0",
+   "lang": "id",
+   "roots": [
+    "صمد",
+    "احد",
+    "ولد",
+    "كفو"
+   ],
+   "method": "Stilistika (bunyi, bentuk kata, struktur kalimat, makna, gambaran)",
+   "question": "Apa yang disampaikan surah Al-Ikhlas lewat gaya bahasanya?",
+   "claims": [
+    {
+     "id": "ikhlas-2020#1",
+     "text": "Keempat ayat berakhir dengan huruf dal, sehingga iramanya serasi.",
+     "pdf_page": 6,
+     "quote": "huruf dal menjadi qafiyah dari ayat pertama sampai ayat terakhir",
+     "ayahs": [
+      "112:1-4"
+     ]
+    },
+    {
+     "id": "ikhlas-2020#2",
+     "text": "Kata perintah \"katakanlah\" menjawab tantangan kaum musyrik yang meminta Nabi menyifati Tuhannya.",
+     "pdf_page": 6,
+     "quote": "menjawab tantantang serta pertanyaan kaum musyrikin",
+     "ayahs": [
+      "112:1"
+     ]
+    },
+    {
+     "id": "ikhlas-2020#3",
+     "text": "Al-shamad adalah tempat semua makhluk bergantung, sedangkan Dia tidak butuh siapa pun. Bentuk definitnya membantah adanya perantara selain Allah.",
+     "pdf_page": 7,
+     "quote": "Allah adalah Zat tempat bergantung seluruh makhluh",
+     "ayahs": [
+      "112:2"
+     ]
+    },
+    {
+     "id": "ikhlas-2020#4",
+     "text": "Lam yalid membantah anggapan bahwa malaikat, Uzair, atau al-Masih adalah anak Allah.",
+     "pdf_page": 6,
+     "quote": "penafian adanya anak bagi Allah SWT",
+     "ayahs": [
+      "112:3"
+     ]
+    },
+    {
+     "id": "ikhlas-2020#5",
+     "text": "Lam yulad menafikan bahwa Allah punya orang tua atau berawal dari ketiadaan.",
+     "pdf_page": 7,
+     "quote": "penafian bahwa Allah SWT bermula dari ketidakadaan",
+     "ayahs": [
+      "112:3"
+     ]
+    },
+    {
+     "id": "ikhlas-2020#6",
+     "text": "Lahu didahulukan supaya perhatian jatuh kepada Allah.",
+     "pdf_page": 8,
+     "quote": "lebih memperhatikannya",
+     "ayahs": [
+      "112:4"
+     ],
+     "attributed_to": "Wahbah al-Zuhaili"
+    },
+    {
+     "id": "ikhlas-2020#7",
+     "text": "Ahad diletakkan di akhir supaya akhir ayat tetap selaras.",
+     "pdf_page": 8,
+     "quote": "untuk menjaga keselarasan akhir kalimat atau ayat",
+     "ayahs": [
+      "112:4"
+     ],
+     "attributed_to": "Wahbah al-Zuhaili"
+    },
+    {
+     "id": "ikhlas-2020#8",
+     "text": "Keesaan Allah bukan \"satu\" dalam arti bilangan.",
+     "pdf_page": 8,
+     "quote": "keesaan Allah itu tidak dapat diukur dengan angka",
+     "ayahs": [
+      "112:1"
+     ],
+     "attributed_to": "Fakhruddin al-Razi"
+    },
+    {
+     "id": "ikhlas-2020#9",
+     "text": "Ayat 4 mempertegas ayat 1: dari pernyataan umum tentang keesaan ke penegasan khusus bahwa tidak ada yang setara.",
+     "pdf_page": 9,
+     "quote": "takhsish (pengkhususan) setelah",
+     "ayahs": [
+      "112:1",
+      "112:4"
+     ],
+     "attributed_to": "Wahbah al-Zuhaili"
+    }
+   ],
+   "review_notes": [
+    "Klaim bahwa bunyi surah membuat pendengar merasa \"adem\" (PDF p6) tidak disertai data.",
+    "Sebagian besar analisisnya mengutip Tafsir al-Munir, jadi ini lebih tepat dibaca sebagai rangkuman yang rapi daripada temuan baru.",
+    "Cek teks: huruf dal di akhir keempat ayat cocok, dan jumlah lima dal juga cocok."
+   ]
+  },
+  {
+   "id": "sumpah-2021",
+   "title": "Sumpah dalam Al-Quran",
+   "authors": [
+    "Suhaimi"
+   ],
+   "year": 2021,
+   "journal": "Jurnal Ilmiah Al-Mu'ashirah",
+   "issue": "18(1)",
+   "doi": "10.22373/jim.v18i1.10530",
+   "url": "https://doi.org/10.22373/jim.v18i1.10530",
+   "license": "CC BY-SA 4.0",
+   "lang": "id",
+   "roots": [
+    "قسم"
+   ],
+   "method": "'Ulum al-Qur'an (kajian pustaka)",
+   "question": "Untuk apa Allah bersumpah, dan dengan apa?",
+   "claims": [
+    {
+     "id": "sumpah-2021#1",
+     "text": "Penguat kalimat disesuaikan dengan pendengar. Yang belum tahu cukup diberi kabar, yang ragu diberi penguat, dan yang menolak diberi sumpah, yaitu penguat yang paling kuat.",
+     "pdf_page": 4,
+     "quote": "kata penguat (taukid) yang paling kuat",
+     "ayahs": [],
+     "attributed_to": "Manna' al-Qaththan"
+    },
+    {
+     "id": "sumpah-2021#2",
+     "text": "Sumpah Allah menyempurnakan argumen, karena suatu perkara ditetapkan dengan kesaksian atau dengan sumpah.",
+     "pdf_page": 4,
+     "quote": "Allah menyebutkan sumpah guna untuk kesempurnaan hujjah",
+     "ayahs": [],
+     "attributed_to": "Abu al-Qasim al-Qusyairi (dikutip al-Suyuthi)"
+    },
+    {
+     "id": "sumpah-2021#3",
+     "text": "Ada tujuh tempat Allah bersumpah dengan diri-Nya. Di tiga tempat pertama, Nabi yang diperintah mengucapkannya.",
+     "pdf_page": 5,
+     "quote": "dilihat dalam Al-Quran pada 7 tempat",
+     "ayahs": [
+      "64:7",
+      "34:3",
+      "10:53",
+      "19:68",
+      "15:92",
+      "4:65",
+      "70:40"
+     ]
+    },
+    {
+     "id": "sumpah-2021#4",
+     "text": "La sebelum uqsimu punya tiga penjelasan: menafikan sesuatu yang tidak disebut, menafikan sumpah itu sendiri, atau sekadar tambahan.",
+     "pdf_page": 5,
+     "quote": "menafikan sesuatu yang mahzuf",
+     "ayahs": [
+      "75:1-2"
+     ],
+     "attributed_to": "Manna' al-Qaththan"
+    },
+    {
+     "id": "sumpah-2021#5",
+     "text": "Ada sumpah tersembunyi: kata sumpahnya tidak disebut dan hanya terlihat dari huruf lam penegas.",
+     "pdf_page": 5,
+     "quote": "ditunjukkan oleh lam taukid yang masuk pada jawab qasam",
+     "ayahs": [
+      "3:186"
+     ]
+    },
+    {
+     "id": "sumpah-2021#6",
+     "text": "Ada tiga jawaban mengapa Allah bersumpah dengan makhluk: ada kata \"Rabb\" yang tidak disebut, orang Arab mengenal sumpah semacam itu, atau tidak ada yang lebih agung dari Allah sehingga Dia bersumpah dengan diri-Nya atau ciptaan-Nya.",
+     "pdf_page": 7,
+     "quote": "Orang-orang Arab sangat mengagungkan benda-benda tersebut",
+     "ayahs": [
+      "89:1",
+      "91:1-7",
+      "92:1-3",
+      "95:1-3"
+     ],
+     "attributed_to": "al-Zarkasyi"
+    },
+    {
+     "id": "sumpah-2021#7",
+     "text": "Sumpah dengan umur Nabi menunjukkan kedudukan Nabi yang tinggi di sisi Allah.",
+     "pdf_page": 8,
+     "quote": "keagungan Nabi Muhammad dan ketinggian kedudukannya",
+     "ayahs": [
+      "15:72"
+     ]
+    },
+    {
+     "id": "sumpah-2021#8",
+     "text": "Objek sumpah dipilih karena keutamaannya (Bukit Sinai, Makkah) atau karena manfaatnya (tin, zaitun).",
+     "pdf_page": 8,
+     "quote": "ada yang karena memiliki manfaat yang cukup banyak",
+     "ayahs": [
+      "95:1-3"
+     ]
+    },
+    {
+     "id": "sumpah-2021#9",
+     "text": "Isi yang dikuatkan dengan sumpah ada lima: keesaan Allah, kerasulan, kemuliaan Al-Quran, kepastian balasan, dan keadaan manusia.",
+     "pdf_page": 8,
+     "quote": "secara garis besarnya Allah bersumpah terkait dengan hal-hal sebagai berikut",
+     "ayahs": [
+      "37:1-4",
+      "36:1-3",
+      "56:75-77",
+      "51:1-6",
+      "92:1-4"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Hitungan \"7 tempat\" tidak lengkap. Paper ini sendiri mengutip 51:23, \"demi Tuhan langit dan bumi\" (PDF p10), yang tidak masuk daftar.",
+    "Cek corpus: 70:40 memakai bentuk la uqsimu, sama seperti 75:1-2.",
+    "Khasiat buah tin (PDF p8) dikutip dari tafsir, bukan dari sumber medis."
+   ]
+  },
+  {
+   "id": "fil-kisah-2026",
+   "title": "Contextualization of the meaning of the story of Ashabul Fil in QS. Al-Fil perspective al-Fann al-Qashasi Khalafullah",
+   "authors": [
+    "Taufiqur Rohman",
+    "Agus Imam Kharomen",
+    "Hayim Muhammad"
+   ],
+   "year": 2026,
+   "journal": "QiST: Journal of Quran and Tafseer Studies",
+   "issue": "5(1)",
+   "doi": "10.23917/qist.v5i1.14619",
+   "url": "https://doi.org/10.23917/qist.v5i1.14619",
+   "license": "CC BY 4.0",
+   "lang": "en",
+   "roots": [
+    "فيل",
+    "طير",
+    "سجل",
+    "عصف"
+   ],
+   "method": "Pendekatan sastra al-fann al-qashashi (Muhammad Ahmad Khalafullah)",
+   "question": "Apa makna kisah tentara gajah kalau dibaca sebagai karya sastra ilahi?",
+   "claims": [
+    {
+     "id": "fil-kisah-2026#1",
+     "text": "Kebenaran kisah Al-Quran terletak pada makna iman dan etikanya, bukan pada urutan kejadiannya.",
+     "pdf_page": 5,
+     "quote": "not chronological truth, but the truth of meaning",
+     "ayahs": [],
+     "attributed_to": "Khalafullah"
+    },
+    {
+     "id": "fil-kisah-2026#2",
+     "text": "Surah ini bergerak dalam tiga babak: ancaman, campur tangan Allah, lalu hancurnya kezaliman.",
+     "pdf_page": 6,
+     "quote": "(1) the emergence of threat, (2) divine intervention, and (3) the destruction of tyranny",
+     "ayahs": [
+      "105:1",
+      "105:3",
+      "105:5"
+     ]
+    },
+    {
+     "id": "fil-kisah-2026#3",
+     "text": "\"Tidakkah engkau memperhatikan\" adalah pertanyaan retoris yang membuat pendengar ikut membayangkan kejadiannya.",
+     "pdf_page": 7,
+     "quote": "invites the reader to re-experience the miracle",
+     "ayahs": [
+      "105:1"
+     ]
+    },
+    {
+     "id": "fil-kisah-2026#4",
+     "text": "Nama pemimpin, tanggal, dan rupa burung sengaja tidak disebut, supaya perhatian jatuh ke pesannya.",
+     "pdf_page": 8,
+     "quote": "not a shortcoming, but an artistic strategy",
+     "ayahs": [
+      "105:1-5"
+     ]
+    },
+    {
+     "id": "fil-kisah-2026#5",
+     "text": "Burung ababil melambangkan kuasa Allah di luar perhitungan manusia, dan batu sijjil melambangkan keadilan-Nya.",
+     "pdf_page": 10,
+     "quote": "represent divine power operating beyond human calculation",
+     "ayahs": [
+      "105:3-4"
+     ]
+    },
+    {
+     "id": "fil-kisah-2026#6",
+     "text": "\"Seperti daun yang dimakan\" menggambarkan kehancuran fisik sekaligus jatuhnya martabat.",
+     "pdf_page": 10,
+     "quote": "not only physical destruction but also moral humiliation",
+     "ayahs": [
+      "105:5"
+     ]
+    },
+    {
+     "id": "fil-kisah-2026#7",
+     "text": "Bacaan sastra ini tidak menolak kemungkinan bahwa peristiwanya memang terjadi. Yang digeser hanya titik beratnya.",
+     "pdf_page": 10,
+     "quote": "does not deny the possibility of historical reference",
+     "ayahs": [
+      "105:1-5"
+     ]
+    },
+    {
+     "id": "fil-kisah-2026#8",
+     "text": "Untuk masa kini, tentara gajah bisa dibaca sebagai lambang kekuasaan politik atau ekonomi yang menindas.",
+     "pdf_page": 10,
+     "quote": "recurring symbol of exploitative political or economic power",
+     "ayahs": [
+      "105:1"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Rujukan surahnya keliru di PDF p2: Al-Fil ditulis 108:1-5, seharusnya 105:1-5.",
+    "PDF p3 menyebut \"verses 1,6\", padahal surah ini hanya lima ayat.",
+    "Makna simbolis burung dan sijjil adalah bacaan paper. Teks surahnya sendiri tidak menyatakan bahwa keduanya simbol."
+   ]
+  },
+  {
+   "id": "duha-insyirah-2025",
+   "title": "The Contextual Relationship of Surah Al-Insyirah in Ad-Dhuha: A Study of the Contextual Relationship Between Surahs",
+   "authors": [
+    "Aisha Salsabila",
+    "Jaka Ghianovan",
+    "Mohamad Mualim",
+    "Muhammad Rashief Fawaz"
+   ],
+   "year": 2025,
+   "journal": "ZAD Al-Mufassirin",
+   "issue": "7(1)",
+   "doi": "10.55759/zam.v7i1.301",
+   "url": "https://doi.org/10.55759/zam.v7i1.301",
+   "license": "CC BY-SA 4.0",
+   "lang": "en",
+   "roots": [
+    "شرح",
+    "وزر",
+    "عسر",
+    "يسر",
+    "نعم"
+   ],
+   "method": "Munasabah antarsurah",
+   "question": "Apa hubungan surah Ad-Dhuha dan Al-Insyirah?",
+   "claims": [
+    {
+     "id": "duha-insyirah-2025#1",
+     "text": "Perintah menyebut nikmat di akhir Ad-Dhuha dijelaskan lebih lanjut oleh Al-Insyirah.",
+     "pdf_page": 18,
+     "quote": "is further explained in Surah al-Insyirah",
+     "ayahs": [
+      "93:11",
+      "94:1-4"
+     ],
+     "attributed_to": "al-Biqa'i"
+    },
+    {
+     "id": "duha-insyirah-2025#2",
+     "text": "Daftar nikmat di Ad-Dhuha (yatim, bingung, kekurangan) bersambung dengan daftar di awal Al-Insyirah (dada lapang, beban diangkat, nama ditinggikan).",
+     "pdf_page": 18,
+     "quote": "will find a close attachment",
+     "ayahs": [
+      "93:6-8",
+      "94:1-4"
+     ]
+    },
+    {
+     "id": "duha-insyirah-2025#3",
+     "text": "Sebagian ulama, antara lain Thawus dan Umar bin Abdul Aziz, menganggap keduanya satu surah. Pendapat yang mutawatir: dua surah yang maknanya berkaitan.",
+     "pdf_page": 19,
+     "quote": "the mutawatir opinion is that these two suras are different",
+     "ayahs": [
+      "93:1-11",
+      "94:1-8"
+     ]
+    },
+    {
+     "id": "duha-insyirah-2025#4",
+     "text": "Keduanya turun dalam keadaan batin yang berbeda: Ad-Dhuha ketika Nabi cemas karena wahyu berhenti, Al-Insyirah ketika Nabi sudah tenang.",
+     "pdf_page": 19,
+     "quote": "he was in a state of peace and calm",
+     "ayahs": [
+      "93:1-3",
+      "94:1"
+     ],
+     "attributed_to": "Quraish Shihab"
+    },
+    {
+     "id": "duha-insyirah-2025#5",
+     "text": "Keduanya dipisah seperti kebiasaan orang menyebut kebaikan: dulu yang terkait usaha, lalu yang murni pemberian.",
+     "pdf_page": 19,
+     "quote": "purely gifts or grants without any effort",
+     "ayahs": [
+      "93:6-8",
+      "94:1-4"
+     ],
+     "attributed_to": "Abu Ja'far al-Gharnathi"
+    },
+    {
+     "id": "duha-insyirah-2025#6",
+     "text": "Siang dan malam selalu bersambung dan tidak ada yang benar-benar ditinggalkan. Begitu juga Nabi tidak ditinggalkan.",
+     "pdf_page": 13,
+     "quote": "none is truly separated or abandoned",
+     "ayahs": [
+      "93:1-3"
+     ],
+     "attributed_to": "al-Biqa'i"
+    },
+    {
+     "id": "duha-insyirah-2025#7",
+     "text": "Beban di sini adalah beratnya tugas kenabian, bukan dosa.",
+     "pdf_page": 16,
+     "quote": "the hardship of prophetic duty, not literal wrongdoing",
+     "ayahs": [
+      "94:2-3"
+     ],
+     "attributed_to": "Quraish Shihab"
+    },
+    {
+     "id": "duha-insyirah-2025#8",
+     "text": "Nama Nabi ditinggikan dengan disebut berdampingan dengan nama Allah dalam syahadat, azan, dan iqamah.",
+     "pdf_page": 16,
+     "quote": "the name of Allah is coupled with the name of the Messenger of Allah",
+     "ayahs": [
+      "94:4"
+     ]
+    },
+    {
+     "id": "duha-insyirah-2025#9",
+     "text": "Al-'usr memakai bentuk definit di kedua ayat, sedangkan yusr tidak. Karena itu satu kesulitan dipahami dikelilingi banyak kemudahan.",
+     "pdf_page": 17,
+     "quote": "is surrounded by multiple forms of ease",
+     "ayahs": [
+      "94:5-6"
+     ],
+     "attributed_to": "al-Farra' dan al-Zajjaj"
+    },
+    {
+     "id": "duha-insyirah-2025#10",
+     "text": "Setelah selesai dengan satu pekerjaan, segera sibukkan diri dengan pekerjaan berikutnya, lalu arahkan harapan kepada Allah.",
+     "pdf_page": 17,
+     "quote": "immediately occupy himself with other jobs",
+     "ayahs": [
+      "94:7-8"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Hadis penghubung kedua surah (PDF p18) dikutip lewat al-Suyuthi, dan derajatnya tidak dibahas.",
+    "Paper ini juga mencatat bahwa sebagian ulama menolak munasabah karena bisa menjadi tafsiran pribadi (PDF p8-9).",
+    "Cek teks: al-'usr memang definit dan yusran memang indefinit di 94:5 dan 94:6."
+   ]
+  },
+  {
+   "id": "syams-2025",
+   "title": "Application of Qasam Rules in the Sūrah al-Syams (A Comparative Study Between the Tafsir Bahrul Muhith and Tafsir Mafatihul Ghoib)",
+   "authors": [
+    "Rus'anuddin Hasibuan",
+    "Zulheldi",
+    "Muhammad Irfan"
+   ],
+   "year": 2025,
+   "journal": "Waraqat: Jurnal Ilmu-Ilmu Keislaman",
+   "issue": "10(2)",
+   "doi": "10.51590/waraqat.v10i2.1115",
+   "url": "https://doi.org/10.51590/waraqat.v10i2.1115",
+   "license": "CC BY 4.0",
+   "lang": "en",
+   "roots": [
+    "قسم",
+    "شمس",
+    "نفس",
+    "زكو",
+    "لهم"
+   ],
+   "method": "Perbandingan dua tafsir (Abu Hayyan dan al-Razi)",
+   "question": "Bagaimana ahli bahasa dan ahli filsafat membaca rangkaian sumpah Asy-Syams?",
+   "claims": [
+    {
+     "id": "syams-2025#1",
+     "text": "Dhuha adalah waktu sesaat setelah matahari terbit. Arti \"sepanjang siang\" ditolak, karena siang sudah punya sumpahnya sendiri di ayat 3.",
+     "pdf_page": 4,
+     "quote": "These opinions are not correct because Allah SWT has sworn by the daytime",
+     "ayahs": [
+      "91:1",
+      "91:3"
+     ],
+     "attributed_to": "Abu Hayyan"
+    },
+    {
+     "id": "syams-2025#2",
+     "text": "Terbitnya matahari seperti tiupan sangkakala. Manusia yang \"mati\" pada malam hari hidup kembali, mirip hari kebangkitan.",
+     "pdf_page": 7,
+     "quote": "like a trumpet blowing the breath of life",
+     "ayahs": [
+      "91:1"
+     ],
+     "attributed_to": "Fakhruddin al-Razi"
+    },
+    {
+     "id": "syams-2025#3",
+     "text": "Empat sumpah pertama sebenarnya tentang satu hal, yaitu matahari dengan empat sifatnya: cahayanya, bulan yang mengikutinya, tampaknya di siang hari, dan hilangnya di malam hari.",
+     "pdf_page": 8,
+     "quote": "the four oaths are in fact only about the sun",
+     "ayahs": [
+      "91:1-4"
+     ],
+     "attributed_to": "al-Qaffal"
+    },
+    {
+     "id": "syams-2025#4",
+     "text": "Merenungkan matahari yang agung tetapi terbatas mengantar akal kepada keagungan Penciptanya.",
+     "pdf_page": 8,
+     "quote": "from the majesty of the creature to the majesty of its Creator",
+     "ayahs": [
+      "91:1-7"
+     ],
+     "attributed_to": "Fakhruddin al-Razi"
+    },
+    {
+     "id": "syams-2025#5",
+     "text": "\"-ha\" di ayat 3 merujuk ke matahari. Ayat 4 menguatkannya: malam menutup matahari, maka siang menampakkannya. Pendapat lain merujuk ke kegelapan atau bumi.",
+     "pdf_page": 8,
+     "quote": "day reveals the sun, as opposed to night",
+     "ayahs": [
+      "91:3-4"
+     ],
+     "attributed_to": "Fakhruddin al-Razi"
+    },
+    {
+     "id": "syams-2025#6",
+     "text": "Inti yang dikuatkan oleh sumpah adalah ayat 9: beruntunglah orang yang menyucikan jiwanya. Huruf lam penegas dilepas karena rangkaian sumpahnya panjang.",
+     "pdf_page": 7,
+     "quote": "its length serves as a substitute",
+     "ayahs": [
+      "91:1-9"
+     ],
+     "attributed_to": "al-Zajjaj (dikutip al-Razi)"
+    },
+    {
+     "id": "syams-2025#7",
+     "text": "Ilham di ayat 8 adalah potensi moral. Manusia dibekali kemampuan mengenali yang buruk dan yang baik.",
+     "pdf_page": 10,
+     "quote": "moral potential within humans",
+     "ayahs": [
+      "91:8"
+     ],
+     "attributed_to": "Fakhruddin al-Razi"
+    },
+    {
+     "id": "syams-2025#8",
+     "text": "Rangkaian sumpah berujung pada tanggung jawab: setiap pilihan moral punya akibat nyata.",
+     "pdf_page": 12,
+     "quote": "there are real consequences for every moral choice humans make",
+     "ayahs": [
+      "91:7-10"
+     ]
+    },
+    {
+     "id": "syams-2025#9",
+     "text": "Alam jadi cermin batin. Menyucikan jiwa berarti menjaga supaya \"matahari hati\" tidak gerhana.",
+     "pdf_page": 6,
+     "quote": "so that the sun of their hearts does not eclipse",
+     "ayahs": [
+      "91:1-10"
+     ],
+     "attributed_to": "Quraish Shihab"
+    },
+    {
+     "id": "syams-2025#10",
+     "text": "\"Dia tidak takut akibatnya\" paling jelas merujuk ke Allah. Ada juga yang merujukkannya ke Nabi Shalih atau ke pembunuh unta.",
+     "pdf_page": 5,
+     "quote": "Allah does not fear the consequences of His actions toward them",
+     "ayahs": [
+      "91:15"
+     ],
+     "attributed_to": "Abu Hayyan"
+    }
+   ],
+   "review_notes": [
+    "Perumpamaan \"matahari hati\" (PDF p6) muncul di bagian Abu Hayyan, tetapi catatan kakinya Tafsir Al-Mishbah. Kita atribusikan ke Quraish Shihab.",
+    "Tabel makna simbolis tujuh objek sumpah (PDF p11-12) tidak punya catatan kaki, jadi tidak kita ambil sebagai pendapat kedua mufassir.",
+    "PDF p7 memberi label ayat 1 untuk pembahasan bulan, seharusnya ayat 2."
+   ]
+  },
+  {
+   "id": "iltifat-2020",
+   "title": "Gaya Bahasa al-Iltifat al-Mu'jami dalam Al-Qur'an",
+   "authors": [
+    "Damhuri Dj. Noor"
+   ],
+   "year": 2020,
+   "journal": "Arabiyatuna: Jurnal Bahasa Arab",
+   "issue": "4(1)",
+   "doi": "10.29240/jba.v4i1.1357",
+   "url": "https://doi.org/10.29240/jba.v4i1.1357",
+   "license": "CC BY-NC-SA 4.0",
+   "lang": "id",
+   "roots": [
+    "بحر",
+    "يمم",
+    "اجر",
+    "جزي",
+    "فجر",
+    "بجس",
+    "همد",
+    "خشع"
+   ],
+   "method": "Balaghah dan semantik",
+   "question": "Mengapa Al-Quran berganti kata untuk hal yang tampak sama?",
+   "claims": [
+    {
+     "id": "iltifat-2020#1",
+     "text": "Tidak ada sinonim penuh. Tiap kata punya batas makna yang tidak dimiliki kata lain.",
+     "pdf_page": 4,
+     "quote": "menafikan adanya konsep sinonim penuh",
+     "ayahs": [],
+     "attributed_to": "Ibn Faris dan al-Askari"
+    },
+    {
+     "id": "iltifat-2020#2",
+     "text": "Laut disebut bahr ketika Musa diselamatkan, lalu yamm ketika Firaun tenggelam. Bahr menekankan luas, yamm menekankan kedalaman.",
+     "pdf_page": 9,
+     "quote": "menekankan pada makna yang mengisyaratkan aspek kedalaman",
+     "ayahs": [
+      "20:77-78"
+     ]
+    },
+    {
+     "id": "iltifat-2020#3",
+     "text": "Yamm muncul 8 kali, semuanya dalam kisah Musa. Ketika bayi Musa dihanyutkan, tempat yang menakutkan itu justru menjadi sarana penyelamatan.",
+     "pdf_page": 9,
+     "quote": "justru menjadi sarana untuk menyelamatkan Musa",
+     "ayahs": [
+      "20:39",
+      "28:7",
+      "7:136",
+      "20:78",
+      "20:97",
+      "28:40",
+      "51:40"
+     ]
+    },
+    {
+     "id": "iltifat-2020#4",
+     "text": "Jaza' adalah balasan yang sepadan, untuk yang baik maupun yang buruk. Ajr hanya dipakai untuk imbalan yang baik.",
+     "pdf_page": 11,
+     "quote": "kata al-ajr hanya digunakan dalam konteks kebaikan",
+     "ayahs": [
+      "3:136"
+     ]
+    },
+    {
+     "id": "iltifat-2020#5",
+     "text": "Inbajasat adalah air yang baru mulai keluar sedikit, sedangkan infajarat adalah pancaran yang sudah deras.",
+     "pdf_page": 13,
+     "quote": "awal mula memancarnya air",
+     "ayahs": [
+      "2:60",
+      "7:160"
+     ],
+     "attributed_to": "al-Thusi"
+    },
+    {
+     "id": "iltifat-2020#6",
+     "text": "Pilihan kata mengikuti siapa yang meminta. Kaum Musa meminta: inbajasat. Musa sendiri meminta: infajarat, sebagai penghormatan.",
+     "pdf_page": 14,
+     "quote": "digunakan kata yang menunjukkan makna banyak",
+     "ayahs": [
+      "2:60",
+      "7:160"
+     ]
+    },
+    {
+     "id": "iltifat-2020#7",
+     "text": "Konteks surah juga cocok. Al-Baqarah sedang menyebut nikmat (air deras), sedangkan Al-A'raf sedang menyebut pembangkangan (air sedikit).",
+     "pdf_page": 15,
+     "quote": "digunakan dalam konteks kedurhakaan Bani Israil",
+     "ayahs": [
+      "2:47-60",
+      "7:152-160"
+     ]
+    },
+    {
+     "id": "iltifat-2020#8",
+     "text": "Bumi yang kering disebut hamidah (mati) di Al-Hajj karena konteksnya asal kehidupan, dan khasyi'ah (tunduk) di Fushshilat karena konteksnya ibadah dan sujud.",
+     "pdf_page": 19,
+     "quote": "berbicara dalam konteks ibadah, kekhusyuan, dan sujud",
+     "ayahs": [
+      "22:5",
+      "41:37-39"
+     ],
+     "attributed_to": "Shalah al-Khalidi"
+    },
+    {
+     "id": "iltifat-2020#9",
+     "text": "Al-Quran sendiri melarang memakai kata yang kurang tepat hanya karena maknanya berdekatan.",
+     "pdf_page": 18,
+     "quote": "tidak menggunakan kata yang tidak tepat",
+     "ayahs": [
+      "2:104"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Cek corpus: yamm memang 8 kali. Bahr bentuk tunggal muncul 33 kali, bukan 35. Bentuk dual (5) dan jamak (3) cocok.",
+    "Cek corpus: pembedaan bahr = nikmat dan yamm = bencana tidak mutlak. Tenggelamnya Firaun juga memakai bahr di 2:50, 10:90, dan 26:63.",
+    "Hitungan kasusnya tidak konsisten (PDF p7): teks menyebut 91 kasus di 10 surah, sedangkan tabelnya menyebut satu jenis saja tersebar di 31 surah.",
+    "Cek teks: 2:60 memang menyebut Musa yang meminta air, dan 7:160 menyebut kaumnya."
+   ]
+  },
+  {
+   "id": "fatihah-2021",
+   "title": "Surat Al-Fātiḥah: Etika dalam Estetika Membaca Ummul Kitab dengan Pendekatan Retorika dan Stilistika",
+   "authors": [
+    "Busthami Ibrohim",
+    "Rizzaldy Satria Wiwaha",
+    "Lalu Turjiman Ahmad"
+   ],
+   "year": 2021,
+   "journal": "ALFAZ: Arabic Literatures for Academic Zealots",
+   "issue": "9(1)",
+   "doi": "10.32678/alfaz.Vol9.Iss1.4928",
+   "url": "https://doi.org/10.32678/alfaz.Vol9.Iss1.4928",
+   "license": "CC BY-NC-SA 4.0",
+   "lang": "id",
+   "roots": [
+    "حمد",
+    "رحم",
+    "ملك",
+    "عبد",
+    "عون",
+    "نعم"
+   ],
+   "method": "Balaghah dan stilistika",
+   "question": "Mengapa doa dalam Al-Fatihah dimulai dengan pujian?",
+   "claims": [
+    {
+     "id": "fatihah-2021#1",
+     "text": "\"Al-\" pada al-hamdu mencakup semua jenis pujian. Karena itu terjemahannya \"segala puji\".",
+     "pdf_page": 6,
+     "quote": "untuk menunjukkan makna umum yang mencakup semua jenis dan varian",
+     "ayahs": [
+      "1:2"
+     ]
+    },
+    {
+     "id": "fatihah-2021#2",
+     "text": "Bentuk jamak 'alamin menunjukkan bahwa Allah adalah Tuhan seluruh semesta, bukan milik satu kelompok.",
+     "pdf_page": 7,
+     "quote": "menyiratkan kesemestaan Allah",
+     "ayahs": [
+      "1:2"
+     ]
+    },
+    {
+     "id": "fatihah-2021#3",
+     "text": "Rahman menunjukkan kasih sayang yang luas. Rahim menunjukkan kasih sayang yang terus sampai kepada penerimanya.",
+     "pdf_page": 8,
+     "quote": "merujuk kepada luasnya kasih sayang Tuhan",
+     "ayahs": [
+      "1:3"
+     ]
+    },
+    {
+     "id": "fatihah-2021#4",
+     "text": "Rahman didahulukan dari Rahim. Pelajarannya: berbelas kasihlah kepada semua orang tanpa memandang agamanya.",
+     "pdf_page": 9,
+     "quote": "mendahulukan inklusifitas dalam berbelas kasih",
+     "ayahs": [
+      "1:3"
+     ]
+    },
+    {
+     "id": "fatihah-2021#5",
+     "text": "\"Penguasa hari pembalasan\" mengingatkan bahwa semua kekuasaan di bumi akan dimintai pertanggungjawaban.",
+     "pdf_page": 10,
+     "quote": "Tidak ada kekuasaan apapun yang bisa lewat begitu saja",
+     "ayahs": [
+      "1:4"
+     ]
+    },
+    {
+     "id": "fatihah-2021#6",
+     "text": "Objek didahulukan (\"kepada-Mu kami menyembah\") untuk membatasi: tidak ada yang lain yang disembah.",
+     "pdf_page": 11,
+     "quote": "tidak ada yang lain lagi yang kami sembah selain-Mu",
+     "ayahs": [
+      "1:5"
+     ]
+    },
+    {
+     "id": "fatihah-2021#7",
+     "text": "Ibadah disebut sebelum minta tolong. Pelajarannya: dahulukan kewajiban sebelum menuntut hak.",
+     "pdf_page": 12,
+     "quote": "harus mendahulukan pelaksanaan kewajiban",
+     "ayahs": [
+      "1:5"
+     ]
+    },
+    {
+     "id": "fatihah-2021#8",
+     "text": "Allah semula dibicarakan sebagai \"Dia\", lalu tiba-tiba disapa \"Engkau\" (iltifat). Peralihan ini menghentak pendengar, dan permohonan datang setelah pujian selesai.",
+     "pdf_page": 13,
+     "quote": "menimbulkan efek kejut bagi pendengar",
+     "ayahs": [
+      "1:2-5"
+     ]
+    },
+    {
+     "id": "fatihah-2021#9",
+     "text": "Nikmat dan murka dipertentangkan (thibaq). Jalan yang lurus adalah jalan nikmat yang jauh dari murka Allah.",
+     "pdf_page": 15,
+     "quote": "jalan kenikmatan yang jauh dari murka-Nya",
+     "ayahs": [
+      "1:6-7"
+     ]
+    },
+    {
+     "id": "fatihah-2021#10",
+     "text": "Pujian di awal doa adalah lambang rasa hormat. Kata hamd dipilih, bukan madh, karena hamd adalah pujian yang disertai cinta dan pengagungan.",
+     "pdf_page": 16,
+     "quote": "pujian yang disertai dengan rasa cinta, hormat, dan pengagungan",
+     "ayahs": [
+      "1:2"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Penulis mengakui bahwa uraiannya tidak lepas dari subjektivitas (PDF p15). Pelajaran etis seperti \"dahulukan kewajiban\" adalah renungan penulis, bukan makna harfiah ayat.",
+    "Rujukan tentang nikmat pendengaran dan penglihatan (PDF p14, catatan 31) ditulis 32:19, seharusnya 32:9.",
+    "Penomoran ayat kita mengikuti mushaf dengan basmalah sebagai ayat 1. Paper ini menyebut al-hamdu lillah sebagai ayat pertama."
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "topic": "Qalb: alat memahami atau keadaan yang selamat?",
+   "ayahs": [
+    "22:46",
+    "26:89",
+    "37:84"
+   ],
+   "claims": [
+    "qalb-2025#1",
+    "qalb-salim-2019#1",
+    "qalb-salim-2019#7"
+   ],
+   "note": "Paper 2025 melihat fungsi qalb (memahami), paper 2019 melihat kondisinya (selamat). Keduanya bisa dibaca saling melengkapi: qalb yang berfungsi adalah syarat menuju qalb yang selamat. Paper 2025 juga menyinggung 26:89, tetapi menerjemahkannya \"a sound heart\"."
+  },
+  {
+   "topic": "Siapa ulul albab?",
+   "ayahs": [
+    "3:7",
+    "3:190-191",
+    "2:179",
+    "2:197",
+    "2:269"
+   ],
+   "claims": [
+    "ulul-albab-2008#1",
+    "ulul-albab-2018#6",
+    "ulul-albab-2018#7"
+   ],
+   "note": "Keduanya sepakat bahwa akal ulul albab tidak terpisah dari takwa. Bedanya, paper 2008 memasukkan ahl al-dzikr sebagai tipe ulul albab, sedangkan paper 2018 menganggapnya sinonim."
+  },
+  {
+   "topic": "55:33: sains, metafora, atau akhirat?",
+   "ayahs": [
+    "55:33"
+   ],
+   "claims": [
+    "manusia-2026#6",
+    "manusia-2026#3",
+    "cahaya-2025#1"
+   ],
+   "note": "Ada tiga bacaan: metafora batas pengetahuan (Asad), pernyataan tentang jin dan ins yang sama-sama terbatas, dan konteks kiamat. Bacaan \"penjelajahan luar angkasa\" ditolak paper cahaya karena konteks ayat sekitarnya."
+  },
+  {
+   "topic": "Ins dan insan: sama atau berbeda?",
+   "ayahs": [
+    "51:56",
+    "55:33",
+    "96:1-2"
+   ],
+   "claims": [
+    "jinn-ins-2017#4",
+    "manusia-2026#1",
+    "manusia-2026#3"
+   ],
+   "note": "Paper 2026 membedakan ins (posisi manusia di samping jin) dari insan (sisi batin). Isi paper 2017 mengarah ke pembedaan yang sama, tetapi kesimpulannya menyamakan keduanya."
+  },
+  {
+   "topic": "Mengapa Allah bersumpah dengan makhluk?",
+   "ayahs": [
+    "93:1-2",
+    "91:1-7",
+    "95:1-3"
+   ],
+   "claims": [
+    "duha-1991#2",
+    "duha-1991#4",
+    "sumpah-2021#6",
+    "sumpah-2021#8",
+    "syams-2025#4"
+   ],
+   "note": "Ada tiga jawaban. Pertama, objeknya diagungkan atau bermanfaat ('Abduh, paper sumpah). Kedua, objeknya tanda yang mengantar ke Penciptanya (al-Razi). Ketiga, objeknya hanya alat retorika untuk mengantar ke makna abstrak (Bint al-Shati'). Jawaban ketiga menolak yang pertama secara langsung."
+  },
+  {
+   "topic": "Apakah rima menentukan pilihan kata?",
+   "ayahs": [
+    "93:3",
+    "93:11",
+    "112:4"
+   ],
+   "claims": [
+    "duha-1991#5",
+    "duha-1991#6",
+    "ikhlas-2020#7"
+   ],
+   "note": "Dua pandangan ini bertentangan. Wahbah al-Zuhaili menjelaskan letak ahad di 112:4 dengan alasan keselarasan akhir ayat. Bint al-Shati' berpendapat tidak ada kata Al-Quran yang dipakai hanya demi rima."
+  },
+  {
+   "topic": "Ni'mah apa yang harus disampaikan di 93:11?",
+   "ayahs": [
+    "93:11",
+    "94:1-4"
+   ],
+   "claims": [
+    "duha-1991#15",
+    "duha-insyirah-2025#1"
+   ],
+   "note": "Bint al-Shati' membacanya sebagai risalah. Al-Biqa'i mencari jawabannya di surah berikutnya: dada yang lapang, beban yang diangkat, dan nama yang ditinggikan. Paper duha juga mencatat 'Abduh yang membacanya sebagai kekayaan (PDF p6)."
+  },
+  {
+   "topic": "Beban di 94:2 dan \"dhallan\" di 93:7: apakah Nabi pernah berdosa?",
+   "ayahs": [
+    "93:7",
+    "94:2-3"
+   ],
+   "claims": [
+    "duha-1991#9",
+    "duha-1991#10",
+    "duha-1991#11",
+    "duha-insyirah-2025#7"
+   ],
+   "note": "Keempat bacaan berbeda kata-katanya, tetapi arahnya sama: tidak satu pun membacanya sebagai dosa atau kekafiran Nabi."
+  },
+  {
+   "topic": "Bahr dan yamm: nikmat dan bencana?",
+   "ayahs": [
+    "20:39",
+    "20:77-78",
+    "28:7"
+   ],
+   "claims": [
+    "bahr-2025#4",
+    "iltifat-2020#2",
+    "iltifat-2020#3"
+   ],
+   "note": "Kedua paper mengaitkan yamm dengan bencana. Paper iltifat lebih hati-hati, karena menjelaskan mengapa yamm juga muncul di penyelamatan bayi Musa. Menurut cek corpus kita, pola ini kecenderungan, bukan aturan mutlak."
+  },
+  {
+   "topic": "Burung ababil: fakta, simbol, atau mikroba?",
+   "ayahs": [
+    "105:3-4"
+   ],
+   "claims": [
+    "fil-kisah-2026#5",
+    "fil-kisah-2026#7",
+    "cahaya-2025#2"
+   ],
+   "note": "Paper kisah membaca burung sebagai simbol tanpa menolak peristiwanya. Paper cahaya menolak bacaan mikroba karena memaksakan sains. Keduanya sama-sama tidak mencari penjelasan ilmiah."
+  },
+  {
+   "topic": "Tidak ada sinonim penuh dalam Al-Quran?",
+   "ayahs": [
+    "2:60",
+    "7:160",
+    "20:77-78",
+    "93:3"
+   ],
+   "claims": [
+    "iltifat-2020#1",
+    "iltifat-2020#5",
+    "duha-1991#5"
+   ],
+   "note": "Paper iltifat dan Bint al-Shati' (paper duha, PDF p6-7) berangkat dari prinsip yang sama: beda kata berarti beda makna. Prinsip ini asumsi metode, jadi hasilnya bergantung pada apakah kita menerima asumsi itu."
+  }
+ ]
+}

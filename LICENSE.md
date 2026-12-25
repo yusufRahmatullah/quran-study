@@ -1,4 +1,25 @@
-MIT License
+# License
+
+This repository is a non-commercial study project. It mixes code and data that
+have different licenses.
+
+| Part | License |
+|---|---|
+| Application code | MIT (below) |
+| Quran text (Tanzil) | CC BY 3.0, no changes to the text |
+| Indonesian translation, Tafsir Jalalayn, Al-Muntakhab (Tanzil) | Non-commercial use only |
+| Al-Mukhtashar, Tafsir As-Sa'di (QuranEnc.com) | Free to re-publish unmodified, with source and version |
+| Morphology (Quranic Arabic Corpus) | GNU GPL |
+| Hadith | MIT |
+| Paper analyses | Own-words summaries with short quotations; each paper keeps its own license |
+
+The MIT license covers the code only. Because of the Tanzil translations and
+tafsirs, the repository with its data may not be used commercially. To do that,
+remove those files or get permission from the translators or publishers.
+
+Sources, full terms, and the remaining data sets are in [NOTICE](NOTICE).
+
+## MIT License (code)
 
 Copyright (c) 2026 Yusuf Rahmatullah
 

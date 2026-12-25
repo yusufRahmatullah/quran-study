@@ -1,0 +1,1814 @@
+{
+ "switches": [
+  {
+   "id": "malam-siang",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "28:71",
+     "words": [
+      {
+       "pos": 19,
+       "text": "تَسْمَعُونَ",
+       "root": "سمع"
+      }
+     ]
+    },
+    {
+     "ref": "28:72",
+     "words": [
+      {
+       "pos": 21,
+       "text": "تُبْصِرُونَ",
+       "root": "بصر"
+      }
+     ]
+    }
+   ],
+   "observation": "Dua ayat berurutan dengan susunan yang sama. Saat bicara malam yang terus-menerus, penutupnya تسمعون (mendengar). Saat bicara siang yang terus-menerus, penutupnya تبصرون (melihat).",
+   "status": "explained",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "28:71",
+     "quote": "ngar di malam hari itu lebih kuat daripada kekuatan melihat, dan sebaliknya pada siang hari."
+    }
+   ],
+   "papers": [],
+   "reading": "Kata penutup mengikuti indra yang bekerja di keadaan itu: di gelap orang mengandalkan telinga, di terang orang mengandalkan mata."
+  },
+  {
+   "id": "sangkakala",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "27:87",
+     "words": [
+      {
+       "pos": 5,
+       "text": "فَفَزِعَ",
+       "root": "فزع"
+      }
+     ]
+    },
+    {
+     "ref": "39:68",
+     "words": [
+      {
+       "pos": 4,
+       "text": "فَصَعِقَ",
+       "root": "صعق"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat tentang tiupan sangkakala hampir sama. Akibatnya berbeda kata: فزع (terkejut takut) di 27:87, صعق (mati seketika) di 39:68.",
+   "status": "explained",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "27:87",
+     "quote": "mereka ketakutan, sehingga ketakutan itu mematikan mereka, sebagaimana yang diungkapkan oleh ayat lainnya"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "27:87",
+     "quote": "meniupnya pada tiupan kedua"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "39:68",
+     "quote": "pada tiupan yang pertama"
+    }
+   ],
+   "papers": [],
+   "reading": "Jalalayn membaca dua kata ini sebagai satu kejadian: takut lalu mati. Al-Mukhtashar menempatkan 27:87 di tiupan kedua, jadi kedua tafsir tidak sepakat soal tiupan yang dimaksud."
+  },
+  {
+   "id": "air-rezeki",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:164",
+     "words": [
+      {
+       "pos": 23,
+       "text": "مَّآءٍ",
+       "root": "موه"
+      }
+     ]
+    },
+    {
+     "ref": "45:5",
+     "words": [
+      {
+       "pos": 10,
+       "text": "رِّزْقٍ",
+       "root": "رزق"
+      }
+     ]
+    }
+   ],
+   "observation": "Yang diturunkan dari langit lalu menghidupkan bumi disebut ماء (air) di 2:164 dan رزق (rezeki) di 45:5. Terjemahan Indonesia menulis \"hujan\" di 45:5, sehingga kata rezeki tidak terlihat.",
+   "status": "explained",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "45:5",
+     "quote": "dikatakan rezeki karena hujan itu merupakan penyebab rezeki"
+    }
+   ],
+   "papers": [],
+   "reading": "Benda yang sama disebut dari dua sisi: wujudnya (air) dan akibatnya bagi manusia (rezeki)."
+  },
+  {
+   "id": "tuli-bisu-buta",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:18",
+     "words": [
+      {
+       "pos": 6,
+       "text": "يَرْجِعُونَ",
+       "root": "رجع"
+      }
+     ]
+    },
+    {
+     "ref": "2:171",
+     "words": [
+      {
+       "pos": 18,
+       "text": "يَعْقِلُونَ",
+       "root": "عقل"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"tuli, bisu, buta, maka mereka tidak …\" ditutup يرجعون (kembali) di 2:18 dan يعقلون (memakai akal) di 2:171.",
+   "status": "explained",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "2:18",
+     "quote": "gal-kan kebenaran setelah mereka mengetahuinya, lalu mereka tidak kembali kepadanya"
+    },
+    {
+     "id": "saadi",
+     "ayah": "2:18",
+     "quote": "karena sesungguhnya ia tidak berpikir, dan ini lebih dekat untuk kembali daripada orang-orang munafik itu."
+    },
+    {
+     "id": "saadi",
+     "ayah": "2:171",
+     "quote": "karena mereka tidak memiliki akal yang sehat"
+    }
+   ],
+   "papers": [],
+   "reading": "Di 2:18 yang dibahas orang munafik: mereka pernah tahu, jadi masalahnya tidak mau kembali. Di 2:171 yang dibahas orang yang ikut leluhur tanpa berpikir, jadi masalahnya akal yang tidak dipakai."
+  },
+  {
+   "id": "musa-firaun",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "26:24",
+     "words": [
+      {
+       "pos": 9,
+       "text": "مُّوقِنِينَ",
+       "root": "يقن"
+      }
+     ]
+    },
+    {
+     "ref": "26:28",
+     "words": [
+      {
+       "pos": 9,
+       "text": "تَعْقِلُونَ",
+       "root": "عقل"
+      }
+     ]
+    }
+   ],
+   "observation": "Dua jawaban Musa kepada Fir'aun bersusunan sama: \"Tuhan … dan apa yang ada di antara keduanya, jika kalian …\". Yang pertama ditutup موقنين (yakin), yang kedua تعقلون (memakai akal). Tepat sebelum jawaban kedua, di 26:27, Fir'aun menyebut Musa gila.",
+   "status": "explained",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "26:28",
+     "quote": "duhan gila yang kalian alamatkan kepada Musa sebenarnya adalah penyakit kalian."
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "26:28",
+     "quote": "Dengan demikian, kalianlah yang berhak dikatakan tidak waras."
+    }
+   ],
+   "papers": [],
+   "reading": "Tuduhan \"gila\" dijawab dengan kata \"akal\". Pergantian kata di sini adalah balasan langsung."
+  },
+  {
+   "id": "surga-dosa-dusta",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "56:25",
+     "words": [
+      {
+       "pos": 6,
+       "text": "تَأْثِيمًا",
+       "root": "أثم"
+      }
+     ]
+    },
+    {
+     "ref": "78:35",
+     "words": [
+      {
+       "pos": 6,
+       "text": "كِذَّٰبًا",
+       "root": "كذب"
+      }
+     ]
+    }
+   ],
+   "observation": "Penghuni surga tidak mendengar perkataan sia-sia dan tidak pula تأثيما (yang menimbulkan dosa) di 56:25, atau كذابا (dusta) di 78:35.",
+   "status": "explained",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "78:35",
+     "quote": "yaitu dosa sebagaimana disebutkan dalam Firman Allah"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "78:35",
+     "quote": "keadaannya berbeda dengan apa yang terjadi di dunia sewaktu khamar diminum."
+    }
+   ],
+   "papers": [],
+   "reading": "As-Sa'di menyamakan maksud kedua kata dengan merujuk 56:25. Jalalayn mengaitkan \"dusta\" dengan minuman yang disebut di ayat sebelumnya."
+  },
+  {
+   "id": "pelaku-ulama",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "5:62",
+     "words": [
+      {
+       "pos": 13,
+       "text": "يَعْمَلُونَ",
+       "root": "عمل"
+      }
+     ]
+    },
+    {
+     "ref": "5:63",
+     "words": [
+      {
+       "pos": 13,
+       "text": "يَصْنَعُونَ",
+       "root": "صنع"
+      }
+     ]
+    }
+   ],
+   "observation": "Dua celaan berurutan dengan kalimat penutup yang sama. Untuk pelaku dosa dipakai يعملون, untuk ulama dan pendeta yang diam dipakai يصنعون. Terjemahan Indonesia menulis \"kerjakan\" di keduanya.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "5:62",
+     "quote": "yakni perbuatan-perbuatan yang mereka lakukan tadi."
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "5:63",
+     "quote": "yaitu tidak melarang mereka berbuat kejahatan."
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "5:63",
+     "quote": "Sungguh buruk perbuatan mereka yang berupa meninggalkan amar makruf nahi munkar"
+    }
+   ],
+   "papers": [],
+   "reading": "Tafsir menjelaskan bahwa yang dicela berbeda: berbuat dosa, dan membiarkan dosa. Alasan memilih kata صنع belum dijelaskan keempat tafsir."
+  },
+  {
+   "id": "hukum-allah",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "5:44",
+     "words": [
+      {
+       "pos": 41,
+       "text": "ٱلْكَٰفِرُونَ",
+       "root": "كفر"
+      }
+     ]
+    },
+    {
+     "ref": "5:45",
+     "words": [
+      {
+       "pos": 31,
+       "text": "ٱلظَّٰلِمُونَ",
+       "root": "ظلم"
+      }
+     ]
+    },
+    {
+     "ref": "5:47",
+     "words": [
+      {
+       "pos": 16,
+       "text": "ٱلْفَٰسِقُونَ",
+       "root": "فسق"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"siapa tidak memutuskan perkara menurut yang diturunkan Allah, mereka itulah orang-orang yang …\" muncul tiga kali dan ditutup tiga kata: الكافرون, الظالمون, الفاسقون. 5:45 membahas qishash, 5:47 membahas pengikut Injil.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "5:45",
+     "quote": "berkata, \"Kekufuran di bawah kekufuran, kezhaliman di bawah kezhaliman, kefasikan di bawah kefasikan"
+    },
+    {
+     "id": "saadi",
+     "ayah": "5:44",
+     "quote": "hal itu jika dia meyakini kebolehan dan kehalalannya"
+    }
+   ],
+   "papers": [],
+   "reading": "As-Sa'di menjelaskan bahwa tiap sebutan punya tingkatan, tergantung keyakinan pelakunya. Kenapa tiap ayat memakai kata yang itu belum dijelaskan."
+  },
+  {
+   "id": "negeri-dibinasakan",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "6:131",
+     "words": [
+      {
+       "pos": 10,
+       "text": "غَٰفِلُونَ",
+       "root": "غفل"
+      }
+     ]
+    },
+    {
+     "ref": "11:117",
+     "words": [
+      {
+       "pos": 8,
+       "text": "مُصْلِحُونَ",
+       "root": "صلح"
+      }
+     ]
+    }
+   ],
+   "observation": "Tuhan tidak membinasakan negeri secara zalim sedang penduduknya غافلون (lengah) di 6:131, atau مصلحون (berbuat perbaikan) di 11:117.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "6:131",
+     "quote": "belum pernah diutus kepada mereka seorang rasul pun yang memberikan penjelasan kepada mereka."
+    },
+    {
+     "id": "saadi",
+     "ayah": "11:117",
+     "quote": "jika mereka bertau-bat dan memperbaiki amal perbuatannya"
+    }
+   ],
+   "papers": [],
+   "reading": "Dua ayat ini saling melengkapi: ada dua keadaan yang menahan kebinasaan, yaitu belum sampainya peringatan dan adanya usaha memperbaiki."
+  },
+  {
+   "id": "ikan-musa",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "18:61",
+     "words": [
+      {
+       "pos": 11,
+       "text": "سَرَبًا",
+       "root": "سرب"
+      }
+     ]
+    },
+    {
+     "ref": "18:63",
+     "words": [
+      {
+       "pos": 20,
+       "text": "عَجَبًا",
+       "root": "عجب"
+      }
+     ]
+    }
+   ],
+   "observation": "Ikan itu mengambil jalannya ke laut سربا (seperti lubang) di 18:61 dan عجبا (mengherankan) di 18:63. 18:61 adalah cerita narator, 18:63 ucapan murid Musa.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "18:61",
+     "quote": "yaitu lubang yang sangat panjang dan tak berujung."
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "18:63",
+     "quote": "Nabi Musa dan muridnya merasa heran terhadap perihal ikan itu"
+    }
+   ],
+   "papers": [],
+   "reading": "Narator menggambarkan bentuk jalannya, sedangkan si murid menyampaikan rasa herannya."
+  },
+  {
+   "id": "mutah-cerai",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:236",
+     "words": [
+      {
+       "pos": 25,
+       "text": "ٱلْمُحْسِنِينَ",
+       "root": "حسن"
+      }
+     ]
+    },
+    {
+     "ref": "2:241",
+     "words": [
+      {
+       "pos": 6,
+       "text": "ٱلْمُتَّقِينَ",
+       "root": "وقي"
+      }
+     ]
+    }
+   ],
+   "observation": "Pemberian untuk istri yang dicerai disebut kewajiban bagi المحسنين (orang yang berbuat baik) di 2:236 dan bagi المتقين (orang yang bertakwa) di 2:241.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "2:241",
+     "quote": "Hal ini diulang kembali oleh Allah agar mencapai pula wanita-wanita yang telah dicampuri"
+    },
+    {
+     "id": "saadi",
+     "ayah": "2:241",
+     "quote": "Itu adalah di antara sifat dan karakter takwa yang wajib atau yang sunnah."
+    }
+   ],
+   "papers": [],
+   "reading": "Jalalayn menjelaskan kenapa hukumnya diulang: cakupannya berbeda. Kenapa sebutan orangnya berganti belum dijelaskan."
+  },
+  {
+   "id": "zakariya-maryam",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "3:40",
+     "words": [
+      {
+       "pos": 15,
+       "text": "يَفْعَلُ",
+       "root": "فعل"
+      }
+     ]
+    },
+    {
+     "ref": "3:47",
+     "words": [
+      {
+       "pos": 13,
+       "text": "يَخْلُقُ",
+       "root": "خلق"
+      }
+     ]
+    }
+   ],
+   "observation": "Zakariya dan Maryam sama-sama bertanya bagaimana bisa punya anak. Jawaban untuk Zakariya: Allah يفعل (berbuat) apa yang Dia kehendaki. Untuk Maryam: Allah يخلق (menciptakan) apa yang Dia kehendaki.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "3:47",
+     "quote": "yaitu menciptakan anakmu tanpa bapak"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "3:47",
+     "quote": "Dia juga menciptakan apa saja yang dikehendaki-Nya dengan cara yang tidak biasa."
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "3:40",
+     "quote": "Allah menciptakan seorang anak laki-laki dari kamu berdua"
+    }
+   ],
+   "papers": [],
+   "reading": "Anak Zakariya lahir dari ayah dan ibu yang ada, anak Maryam tanpa ayah. Kata \"menciptakan\" cocok dengan kejadian yang lebih luar biasa. Tafsir memberi bahannya, kesimpulan ini dari kami."
+  },
+  {
+   "id": "maryam-anak",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "3:47",
+     "words": [
+      {
+       "pos": 6,
+       "text": "وَلَدٌ",
+       "root": "ولد"
+      }
+     ]
+    },
+    {
+     "ref": "19:20",
+     "words": [
+      {
+       "pos": 5,
+       "text": "غُلَٰمٌ",
+       "root": "غلم"
+      }
+     ]
+    }
+   ],
+   "observation": "Pertanyaan Maryam yang sama memakai ولد (anak) di 3:47 dan غلام (anak laki-laki) di 19:20. Di 19:19, tepat sebelumnya, utusan itu menyebut غلاما زكيا.",
+   "status": "open",
+   "tafsir": [],
+   "papers": [],
+   "reading": "Di surah Maryam, ia mengulang kata yang baru saja ia dengar."
+  },
+  {
+   "id": "nuh-hud",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "7:61",
+     "words": [
+      {
+       "pos": 5,
+       "text": "ضَلَٰلَةٌ",
+       "root": "ضلل"
+      }
+     ]
+    },
+    {
+     "ref": "7:67",
+     "words": [
+      {
+       "pos": 5,
+       "text": "سَفَاهَةٌ",
+       "root": "سفه"
+      }
+     ]
+    }
+   ],
+   "observation": "Nuh dan Hud menjawab kaumnya dengan kalimat yang sama kecuali satu kata: ضلالة (kesesatan) dan سفاهة (kurang akal). Kata itu persis tuduhan yang mereka terima di 7:60 dan 7:66.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "7:61",
+     "quote": "lebih umum pengertiannya daripada lafal"
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "7:61",
+     "quote": "Nûh menjawab sambil membantah tuduhan mereka"
+    }
+   ],
+   "papers": [],
+   "reading": "Tiap nabi membantah tuduhan yang diarahkan kepadanya, dengan kata yang dipakai penuduhnya."
+  },
+  {
+   "id": "munafik-dibalas",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:12",
+     "words": [
+      {
+       "pos": 4,
+       "text": "ٱلْمُفْسِدُونَ",
+       "root": "فسد"
+      }
+     ]
+    },
+    {
+     "ref": "2:13",
+     "words": [
+      {
+       "pos": 16,
+       "text": "ٱلسُّفَهَآءُ",
+       "root": "سفه"
+      }
+     ]
+    }
+   ],
+   "observation": "Ucapan orang munafik dibalas dengan kalimat yang sama: \"ingatlah, merekalah …\". Di 2:12 المفسدون, menjawab larangan berbuat kerusakan di 2:11. Di 2:13 السفهاء, kata yang baru mereka pakai untuk mengejek orang beriman.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "2:13",
+     "quote": "Maka firman Allah menolak ucapan mereka itu"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "2:13",
+     "quote": "Padahal sejatinya mereka sendirilah yang bodoh."
+    }
+   ],
+   "papers": [],
+   "reading": "Kata ejekan dikembalikan kepada yang mengucapkannya."
+  },
+  {
+   "id": "jalan-neraka",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "4:137",
+     "words": [
+      {
+       "pos": 20,
+       "text": "سَبِيلًۢا",
+       "root": "سبل"
+      }
+     ]
+    },
+    {
+     "ref": "4:168",
+     "words": [
+      {
+       "pos": 12,
+       "text": "طَرِيقًا",
+       "root": "طرق"
+      }
+     ]
+    }
+   ],
+   "observation": "Allah tidak menunjuki mereka سبيلا di 4:137 dan طريقا di 4:168. Ayat setelahnya, 4:169, langsung memakai kata yang sama: إلا طريق جهنم.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "4:169",
+     "quote": "(Kecuali jalan neraka Jahanam) maksudnya jalan menuju ke sana"
+    }
+   ],
+   "papers": [],
+   "reading": "Kata طريق menyambungkan 4:168 ke 4:169: tidak ada jalan, kecuali jalan ke Jahanam. Sambungan ini pengamatan kami."
+  },
+  {
+   "id": "leluhur",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "43:22",
+     "words": [
+      {
+       "pos": 11,
+       "text": "مُّهْتَدُونَ",
+       "root": "هدي"
+      }
+     ]
+    },
+    {
+     "ref": "43:23",
+     "words": [
+      {
+       "pos": 21,
+       "text": "مُّقْتَدُونَ",
+       "root": "قدو"
+      }
+     ]
+    }
+   ],
+   "observation": "Alasan \"kami mendapati leluhur kami menganut suatu agama, dan kami di atas jejak mereka …\" ditutup مهتدون (mendapat petunjuk) di 43:22 dan مقتدون (mengikuti) di 43:23. Yang pertama ucapan kaum Nabi Muhammad, yang kedua ucapan orang-orang mewah di negeri terdahulu.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "43:23",
+     "quote": "Artinya, mereka itu bukanlah orang-orang pertama"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "43:23",
+     "quote": "yakni mereka yang bergelimang di dalam kemewahan hidup"
+    }
+   ],
+   "papers": [],
+   "reading": "Yang satu mengaku benar, yang lain hanya mengaku ikut. Tafsir menjelaskan siapa pengucapnya, bukan alasan kata berganti."
+  },
+  {
+   "id": "sembah-takwa",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "21:92",
+     "words": [
+      {
+       "pos": 8,
+       "text": "فَٱعْبُدُونِ",
+       "root": "عبد"
+      }
+     ]
+    },
+    {
+     "ref": "23:52",
+     "words": [
+      {
+       "pos": 8,
+       "text": "فَٱتَّقُونِ",
+       "root": "وقي"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"ini agama kalian, agama yang satu, dan Aku Tuhan kalian, maka …\" ditutup فاعبدون (sembahlah Aku) di 21:92 dan فاتقون (bertakwalah kepada-Ku) di 23:52.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "21:92",
+     "quote": "wahai manusia"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "23:52",
+     "quote": "wahai para rasul"
+    },
+    {
+     "id": "saadi",
+     "ayah": "23:52",
+     "quote": "perintah yang ditujukan kepada para rasul"
+    }
+   ],
+   "papers": [],
+   "reading": "Al-Mukhtashar membedakan siapa yang diajak bicara: manusia umum di 21:92, para rasul di 23:52. Hubungannya dengan pilihan kata tidak disebut."
+  },
+  {
+   "id": "laknat-murka",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "24:7",
+     "words": [
+      {
+       "pos": 3,
+       "text": "لَعْنَتَ",
+       "root": "لعن"
+      }
+     ]
+    },
+    {
+     "ref": "24:9",
+     "words": [
+      {
+       "pos": 3,
+       "text": "غَضَبَ",
+       "root": "غضب"
+      }
+     ]
+    }
+   ],
+   "observation": "Sumpah kelima suami memakai لعنت الله (laknat), sumpah kelima istri memakai غضب الله (murka). Terjemahan Indonesia menulis \"laknat\" di keduanya.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "24:7",
+     "quote": "agar diturunkan laknat Allah atasnya"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "24:9",
+     "quote": "agar dimurkai Allah jika suaminya itu benar-benar jujur dalam tuduhannya."
+    }
+   ],
+   "papers": [],
+   "reading": "Al-Mukhtashar dan As-Sa'di menjaga bedanya, Al-Muntakhab dan Jalalayn versi Indonesia tidak. Kenapa katanya berbeda belum dijelaskan."
+  },
+  {
+   "id": "jaga-salat",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "23:9",
+     "words": [
+      {
+       "pos": 5,
+       "text": "يُحَافِظُونَ",
+       "root": "حفظ"
+      }
+     ]
+    },
+    {
+     "ref": "70:23",
+     "words": [
+      {
+       "pos": 5,
+       "text": "دَآئِمُونَ",
+       "root": "دوم"
+      }
+     ]
+    }
+   ],
+   "observation": "Orang yang salatnya يحافظون (dijaga) di 23:9 dan دائمون (terus-menerus) di 70:23. Surah 70 memakai keduanya: دائمون di 70:23 dan يحافظون di 70:34.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "70:23",
+     "quote": "terus-menerus mengerjakannya."
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "23:9",
+     "quote": "dengan menyempurnakan rukun-rukun, wajib-wajib, dan sunah-sunahnya."
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "70:23",
+     "quote": "tanpa meninggalkan satu waktu pun"
+    }
+   ],
+   "papers": [],
+   "reading": "دائمون menekankan tidak pernah putus, يحافظون menekankan mutu dan waktunya. Karena surah 70 menyebut keduanya, keduanya tampak sebagai dua sifat yang berbeda."
+  },
+  {
+   "id": "hati-tertutup",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "9:87",
+     "words": [
+      {
+       "pos": 11,
+       "text": "يَفْقَهُونَ",
+       "root": "فقه"
+      }
+     ]
+    },
+    {
+     "ref": "9:93",
+     "words": [
+      {
+       "pos": 19,
+       "text": "يَعْلَمُونَ",
+       "root": "علم"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"mereka rela bersama orang yang tinggal, hati mereka dikunci, maka mereka tidak …\" ditutup يفقهون (memahami) di 9:87 dan يعلمون (mengetahui) di 9:93. Terjemahan Indonesia menulis \"tidak mengetahui\" di keduanya.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "muntakhab",
+     "ayah": "9:87",
+     "quote": "Mereka selamanya tidak akan mengerti dengan baik makna yang terkandung dalam jihad"
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "9:93",
+     "quote": "Mereka tidak mengetahui akibat buruk di dunia dan akhirat"
+    }
+   ],
+   "papers": [],
+   "reading": "Al-Muntakhab memberi isi yang berbeda: di 9:87 tidak paham makna, di 9:93 tidak tahu akibat."
+  },
+  {
+   "id": "kaum-tidak-berakal",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "5:58",
+     "words": [
+      {
+       "pos": 12,
+       "text": "يَعْقِلُونَ",
+       "root": "عقل"
+      }
+     ]
+    },
+    {
+     "ref": "59:13",
+     "words": [
+      {
+       "pos": 12,
+       "text": "يَفْقَهُونَ",
+       "root": "فقه"
+      }
+     ]
+    },
+    {
+     "ref": "59:14",
+     "words": [
+      {
+       "pos": 23,
+       "text": "يَعْقِلُونَ",
+       "root": "عقل"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"yang demikian itu karena mereka kaum yang tidak …\" memakai يعقلون di 5:58 dan 59:14, يفقهون di 59:13. 59:13 dan 59:14 berurutan.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "59:13",
+     "quote": "Mereka tidak mengerti tingkatan berbagai hal"
+    },
+    {
+     "id": "saadi",
+     "ayah": "59:14",
+     "quote": "Maksudnya, mereka tidak memiliki akal, dan pikiran."
+    }
+   ],
+   "papers": [],
+   "reading": "Lebih takut kepada manusia daripada kepada Allah disebut kurang paham. Berpecah belah dan mengejek azan disebut tidak memakai akal."
+  },
+  {
+   "id": "tanda-bagi-kaum",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "16:11",
+     "words": [
+      {
+       "pos": 16,
+       "text": "يَتَفَكَّرُونَ",
+       "root": "فكر"
+      }
+     ]
+    },
+    {
+     "ref": "16:12",
+     "words": [
+      {
+       "pos": 15,
+       "text": "يَعْقِلُونَ",
+       "root": "عقل"
+      }
+     ]
+    },
+    {
+     "ref": "16:13",
+     "words": [
+      {
+       "pos": 13,
+       "text": "يَذَّكَّرُونَ",
+       "root": "ذكر"
+      }
+     ]
+    },
+    {
+     "ref": "16:65",
+     "words": [
+      {
+       "pos": 16,
+       "text": "يَسْمَعُونَ",
+       "root": "سمع"
+      }
+     ]
+    },
+    {
+     "ref": "16:67",
+     "words": [
+      {
+       "pos": 15,
+       "text": "يَعْقِلُونَ",
+       "root": "عقل"
+      }
+     ]
+    },
+    {
+     "ref": "16:69",
+     "words": [
+      {
+       "pos": 24,
+       "text": "يَتَفَكَّرُونَ",
+       "root": "فكر"
+      }
+     ]
+    },
+    {
+     "ref": "16:79",
+     "words": [
+      {
+       "pos": 18,
+       "text": "يُؤْمِنُونَ",
+       "root": "أمن"
+      }
+     ]
+    }
+   ],
+   "observation": "Surah An-Nahl tujuh kali memakai \"pada yang demikian itu ada tanda bagi kaum yang …\" dengan lima kata: berpikir (tanaman, lebah), memakai akal (malam-siang, kurma-anggur), mengingat (aneka warna di bumi), mendengar (hujan yang menghidupkan bumi), beriman (burung di udara). Di seluruh Quran, pola \"ذلك … لقوم\" ini ada di 22 ayat dengan enam kata; terbanyak يؤمنون dan يتفكرون, masing-masing enam ayat.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "16:12",
+     "quote": "kan untuknya, dia bisa memikirkan segala sesuatu yang dilihat dan didengarnya."
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "16:65",
+     "quote": "dengan pendengaran dibarengi dengan pemikiran."
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "16:13",
+     "quote": "mengambilnya sebagai pelajaran."
+    }
+   ],
+   "papers": [],
+   "reading": "Tafsir menjelaskan arti tiap kata, tetapi tidak kenapa tanda tertentu dipasangkan dengan kata tertentu. Tanaman dan lebah, yang sama-sama berupa proses, sama-sama memakai \"berpikir\"."
+  },
+  {
+   "id": "anak-saleh-sabar",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "28:27",
+     "words": [
+      {
+       "pos": 29,
+       "text": "ٱلصَّٰلِحِينَ",
+       "root": "صلح"
+      }
+     ]
+    },
+    {
+     "ref": "37:102",
+     "words": [
+      {
+       "pos": 26,
+       "text": "ٱلصَّٰبِرِينَ",
+       "root": "صبر"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"insya Allah engkau akan mendapatiku termasuk orang-orang yang …\" ditutup الصالحين di 28:27 dan الصابرين di 37:102. Yang pertama calon mertua Musa soal kontrak kerja, yang kedua putra Ibrahim soal perintah sembelih.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "37:102",
+     "quote": "memantapkan dirinya untuk sabar"
+    },
+    {
+     "id": "saadi",
+     "ayah": "28:27",
+     "quote": "pekerjaan yang ringan dan perlakuan yang baik"
+    }
+   ],
+   "papers": [],
+   "reading": "Janjinya mengikuti kebutuhan keadaan: perlakuan baik untuk pekerja, kesabaran untuk ujian."
+  },
+  {
+   "id": "thawaf-iktikaf",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:125",
+     "words": [
+      {
+       "pos": 20,
+       "text": "وَٱلْعَٰكِفِينَ",
+       "root": "عكف"
+      }
+     ]
+    },
+    {
+     "ref": "22:26",
+     "words": [
+      {
+       "pos": 14,
+       "text": "وَٱلْقَآئِمِينَ",
+       "root": "قوم"
+      }
+     ]
+    }
+   ],
+   "observation": "Rumah Allah disucikan untuk orang yang thawaf, lalu العاكفين (yang iktikaf) di 2:125 dan القائمين (yang berdiri) di 22:26, lalu yang rukuk dan sujud.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "22:26",
+     "quote": "yakni orang-orang yang tinggal di sekitarnya"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "2:125",
+     "quote": "artinya yang bermukim di sana"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "22:26",
+     "quote": "untuk orang-orang yang tawaf dan salat di dalamnya."
+    }
+   ],
+   "papers": [],
+   "reading": "Jalalayn mengartikan keduanya hampir sama (bermukim). Al-Mukhtashar membaca 22:26 sebagai salat. Tafsirnya berbeda pendapat."
+  },
+  {
+   "id": "kering-tunduk",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "22:5",
+     "words": [
+      {
+       "pos": 58,
+       "text": "هَامِدَةً",
+       "root": "همد"
+      }
+     ]
+    },
+    {
+     "ref": "41:39",
+     "words": [
+      {
+       "pos": 6,
+       "text": "خَٰشِعَةً",
+       "root": "خشع"
+      }
+     ]
+    }
+   ],
+   "observation": "Bumi sebelum hujan disebut هامدة di 22:5 dan خاشعة di 41:39. Akar همد hanya muncul sekali di Quran.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "22:5",
+     "quote": "diam, penuh debu-debu, tidak ada tanaman"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "41:39",
+     "quote": "yaitu tidak ada tumbuh-tumbuhan padanya"
+    }
+   ],
+   "papers": [
+    "iltifat-2020#8"
+   ],
+   "reading": "Keempat tafsir mengartikan keduanya sebagai bumi kering atau tanpa tanaman. Kaitan خاشعة dengan ayat sebelumnya datang dari paper."
+  },
+  {
+   "id": "batu-musa",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:60",
+     "words": [
+      {
+       "pos": 9,
+       "text": "فَٱنفَجَرَتْ",
+       "root": "فجر"
+      }
+     ]
+    },
+    {
+     "ref": "7:160",
+     "words": [
+      {
+       "pos": 16,
+       "text": "فَٱنۢبَجَسَتْ",
+       "root": "بجس"
+      }
+     ]
+    }
+   ],
+   "observation": "Air dari batu disebut فانفجرت di 2:60 dan فانبجست di 7:160. Akar بجس hanya muncul sekali di Quran. Terjemahan Indonesia menulis \"memancarlah\" di keduanya.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "2:60",
+     "quote": "terbelahlah batu itu lalu keluar air"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "7:160",
+     "quote": "maksudnya tersemburlah"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "2:60",
+     "quote": "Lalu air pun mengalir deras dari kedua belas mata air tersebut."
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "7:160",
+     "quote": "tiba-tiba dari batu itu memancar dua belas mata air"
+    }
+   ],
+   "papers": [
+    "iltifat-2020#5",
+    "iltifat-2020#6",
+    "iltifat-2020#7"
+   ],
+   "reading": "Hanya Al-Mukhtashar yang menyebut air \"mengalir deras\", dan hanya di 2:60. Itu sejalan dengan paper: infajarat deras, inbajasat baru mulai keluar. Tidak ada tafsir yang membandingkan kedua kata secara langsung."
+  },
+  {
+   "id": "leluhur-akal-ilmu",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:170",
+     "words": [
+      {
+       "pos": 19,
+       "text": "يَعْقِلُونَ",
+       "root": "عقل"
+      }
+     ]
+    },
+    {
+     "ref": "5:104",
+     "words": [
+      {
+       "pos": 21,
+       "text": "يَعْلَمُونَ",
+       "root": "علم"
+      }
+     ]
+    }
+   ],
+   "observation": "Leluhur mereka لا يعقلون شيئا di 2:170 dan لا يعلمون شيئا di 5:104. Terjemahan Indonesia menulis \"tidak mengetahui\" di keduanya.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "5:104",
+     "quote": "artinya mereka tidak memiliki sedikit pun akal, ilmu, dan petunjuk."
+    }
+   ],
+   "papers": [],
+   "reading": "As-Sa'di di 5:104 menyebut akal dan ilmu sekaligus, jadi ia tidak memisahkan keduanya. Di 5:104 kaum itu bilang \"cukuplah bagi kami\", di 2:170 \"kami hanya mengikuti\"."
+  },
+  {
+   "id": "mendapati-leluhur",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:170",
+     "words": [
+      {
+       "pos": 12,
+       "text": "أَلْفَيْنَا",
+       "root": "لفو"
+      }
+     ]
+    },
+    {
+     "ref": "31:21",
+     "words": [
+      {
+       "pos": 12,
+       "text": "وَجَدْنَا",
+       "root": "وجد"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"kami mengikuti apa yang kami dapati dari leluhur kami\" memakai ألفينا di 2:170 dan وجدنا di 31:21. Akar لفو hanya muncul tiga kali di Quran (2:170, 12:25, 37:69).",
+   "status": "open",
+   "tafsir": [],
+   "papers": [],
+   "reading": "Keempat tafsir memberi arti yang sama untuk dua kata ini."
+  },
+  {
+   "id": "sembelih-bunuh",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:49",
+     "words": [
+      {
+       "pos": 9,
+       "text": "يُذَبِّحُونَ",
+       "root": "ذبح"
+      }
+     ]
+    },
+    {
+     "ref": "7:141",
+     "words": [
+      {
+       "pos": 9,
+       "text": "يُقَتِّلُونَ",
+       "root": "قتل"
+      }
+     ]
+    }
+   ],
+   "observation": "Kekejaman Fir'aun kepada anak laki-laki disebut يذبحون (menyembelih) di 2:49 dan يقتلون (membunuh) di 7:141.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "7:141",
+     "quote": "mereka menyembe-lih"
+    }
+   ],
+   "papers": [],
+   "reading": "As-Sa'di menjelaskan \"membunuh\" di 7:141 dengan \"menyembelih\", jadi kejadiannya dianggap sama. Kenapa kata yang lebih umum dipakai di sana belum dijelaskan."
+  },
+  {
+   "id": "pasangan-adam",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "4:1",
+     "words": [
+      {
+       "pos": 10,
+       "text": "وَخَلَقَ",
+       "root": "خلق"
+      }
+     ]
+    },
+    {
+     "ref": "7:189",
+     "words": [
+      {
+       "pos": 7,
+       "text": "وَجَعَلَ",
+       "root": "جعل"
+      }
+     ]
+    }
+   ],
+   "observation": "Pasangan dari jiwa yang satu itu خلق (diciptakan) di 4:1 dan جعل (dijadikan) di 7:189. 7:189 langsung menyebut tujuannya: ليسكن إليها. Terjemahan Indonesia menulis \"menciptakan\" di keduanya.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "7:189",
+     "quote": "(dan Dia menjadikan) Dia menciptakan"
+    }
+   ],
+   "papers": [],
+   "reading": "Jalalayn menyamakan keduanya. جعل di sini diikuti tujuan (agar tenang), sedangkan 4:1 diikuti kelanjutan penciptaan (menyebarkan laki-laki dan perempuan)."
+  },
+  {
+   "id": "dusta-ingkar",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "3:11",
+     "words": [
+      {
+       "pos": 7,
+       "text": "كَذَّبُوا۟",
+       "root": "كذب"
+      }
+     ]
+    },
+    {
+     "ref": "8:52",
+     "words": [
+      {
+       "pos": 7,
+       "text": "كَفَرُوا۟",
+       "root": "كفر"
+      }
+     ]
+    }
+   ],
+   "observation": "Kebiasaan kaum Fir'aun terhadap ayat-ayat Allah: كذبوا (mendustakan) di 3:11 dan كفروا (mengingkari) di 8:52.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "8:52",
+     "quote": "dari umat-umat yang mendustakan."
+    }
+   ],
+   "papers": [],
+   "reading": "As-Sa'di menjelaskan 8:52 dengan kata \"mendustakan\" juga, jadi keduanya dianggap semakna."
+  },
+  {
+   "id": "timpa-kehendak",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "6:17",
+     "words": [
+      {
+       "pos": 11,
+       "text": "يَمْسَسْكَ",
+       "root": "مسس"
+      }
+     ]
+    },
+    {
+     "ref": "10:107",
+     "words": [
+      {
+       "pos": 11,
+       "text": "يُرِدْكَ",
+       "root": "رود"
+      }
+     ]
+    }
+   ],
+   "observation": "Bagian tentang mudarat sama persis. Bagian tentang kebaikan berbeda: يمسسك بخير (menyentuhmu) di 6:17 dan يردك بخير (menghendaki bagimu) di 10:107.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "10:107",
+     "quote": "(karunia-Nya) yang telah Dia kehendaki buatmu"
+    }
+   ],
+   "papers": [],
+   "reading": "Di 10:107, kebaikan yang baru dikehendaki pun tidak bisa ditolak siapa pun. Bedanya dengan 6:17 belum dijelaskan."
+  },
+  {
+   "id": "buruk-usaha-amal",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "39:48",
+     "words": [
+      {
+       "pos": 5,
+       "text": "كَسَبُوا۟",
+       "root": "كسب"
+      }
+     ]
+    },
+    {
+     "ref": "45:33",
+     "words": [
+      {
+       "pos": 5,
+       "text": "عَمِلُوا۟",
+       "root": "عمل"
+      }
+     ]
+    }
+   ],
+   "observation": "Keburukan yang tampak di akhirat adalah akibat apa yang mereka كسبوا (usahakan) di 39:48 dan عملوا (kerjakan) di 45:33.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "39:48",
+     "quote": "disebabkan oleh perilaku dan usaha mereka sendiri"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "45:33",
+     "quote": "yang dimaksud adalah pembalasannya"
+    }
+   ],
+   "papers": [],
+   "reading": "Tafsir memberi arti yang sama untuk kedua ayat."
+  },
+  {
+   "id": "duga-kira",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "43:20",
+     "words": [
+      {
+       "pos": 15,
+       "text": "يَخْرُصُونَ",
+       "root": "خرص"
+      }
+     ]
+    },
+    {
+     "ref": "45:24",
+     "words": [
+      {
+       "pos": 21,
+       "text": "يَظُنُّونَ",
+       "root": "ظنن"
+      }
+     ]
+    }
+   ],
+   "observation": "Kalimat \"mereka tidak punya ilmu tentang itu, mereka hanyalah …\" ditutup يخرصون di 43:20 dan يظنون di 45:24. Terjemahan Indonesia menulis \"menduga-duga\" di keduanya.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "43:20",
+     "quote": "hanya berdusta belaka tentang itu"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "43:20",
+     "quote": "karena mereka hanyalah melakukan kedustaan."
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "45:24",
+     "quote": "tetapi hanya berdasarkan dugaan"
+    }
+   ],
+   "papers": [],
+   "reading": "Tafsir membedakan bobotnya: di 43:20 klaim bahwa Allah rela dinilai dusta, di 45:24 penolakan hari kebangkitan dinilai dugaan. Terjemahannya menyamakan."
+  },
+  {
+   "id": "tanaman-mulia-indah",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "26:7",
+     "words": [
+      {
+       "pos": 11,
+       "text": "كَرِيمٍ",
+       "root": "كرم"
+      }
+     ]
+    },
+    {
+     "ref": "50:7",
+     "words": [
+      {
+       "pos": 11,
+       "text": "بَهِيجٍ",
+       "root": "بهج"
+      }
+     ]
+    }
+   ],
+   "observation": "Tumbuhan \"dari segala pasangan yang …\" disebut كريم di 26:7 dan بهيج di 50:7.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "26:7",
+     "quote": "yang indah dipandang dan mulia manfaatnya."
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "50:7",
+     "quote": "yang tampak sangat indah dipandang mata karena keindahannya."
+    }
+   ],
+   "papers": [],
+   "reading": "بهيج bicara tampilan. كريم, menurut As-Sa'di, mencakup tampilan dan manfaat."
+  },
+  {
+   "id": "tolong-tangguh",
+   "kind": "word",
+   "ayahs": [
+    {
+     "ref": "2:86",
+     "words": [
+      {
+       "pos": 13,
+       "text": "يُنصَرُونَ",
+       "root": "نصر"
+      }
+     ]
+    },
+    {
+     "ref": "2:162",
+     "words": [
+      {
+       "pos": 9,
+       "text": "يُنظَرُونَ",
+       "root": "نظر"
+      }
+     ]
+    }
+   ],
+   "observation": "Siksa tidak diringankan, dan mereka tidak ينصرون (ditolong) di 2:86 atau ينظرون (diberi tenggang waktu) di 2:162.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "2:162",
+     "quote": "tidak akan pernah ditunda, karena waktu penundaan yaitu dunia telah berlalu"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "2:86",
+     "quote": "untuk menghindarkan siksaan itu."
+    }
+   ],
+   "papers": [],
+   "reading": "Dua jalan keluar ditutup satu per satu: bantuan dari luar dan penundaan waktu."
+  },
+  {
+   "id": "ampun-siksa",
+   "kind": "order",
+   "ayahs": [
+    {
+     "ref": "2:284",
+     "words": [
+      {
+       "pos": 18,
+       "text": "فَيَغْفِرُ",
+       "root": "غفر"
+      },
+      {
+       "pos": 21,
+       "text": "وَيُعَذِّبُ",
+       "root": "عذب"
+      }
+     ]
+    },
+    {
+     "ref": "5:40",
+     "words": [
+      {
+       "pos": 9,
+       "text": "يُعَذِّبُ",
+       "root": "عذب"
+      },
+      {
+       "pos": 12,
+       "text": "وَيَغْفِرُ",
+       "root": "غفر"
+      }
+     ]
+    }
+   ],
+   "observation": "Urutannya terbalik: mengampuni lalu menyiksa di 2:284, menyiksa lalu mengampuni di 5:40. Dari enam ayat dengan pasangan \"siapa yang Dia kehendaki\" ini, empat mendahulukan ampunan (2:284, 3:129, 5:18, 48:14). Dua mendahulukan siksa (5:40, dan 29:21 yang memakai \"merahmati\"). 5:40 datang setelah hukuman pencuri di 5:38 dan tobatnya di 5:39.",
+   "status": "open",
+   "tafsir": [],
+   "papers": [],
+   "reading": "Urutan di 5:40 sama dengan urutan dua ayat sebelumnya: hukuman dulu, baru tobat dan ampunan."
+  },
+  {
+   "id": "syafaat-tebusan",
+   "kind": "order",
+   "ayahs": [
+    {
+     "ref": "2:48",
+     "words": [
+      {
+       "pos": 12,
+       "text": "شَفَٰعَةٌ",
+       "root": "شفع"
+      },
+      {
+       "pos": 16,
+       "text": "عَدْلٌ",
+       "root": "عدل"
+      }
+     ]
+    },
+    {
+     "ref": "2:123",
+     "words": [
+      {
+       "pos": 12,
+       "text": "عَدْلٌ",
+       "root": "عدل"
+      },
+      {
+       "pos": 15,
+       "text": "شَفَٰعَةٌ",
+       "root": "شفع"
+      }
+     ]
+    }
+   ],
+   "observation": "Peringatan yang sama kepada Bani Israil, tetapi urutannya terbalik: syafaat lalu tebusan di 2:48, tebusan lalu syafaat di 2:123. Kata kerjanya juga berganti: di 2:48 syafaat tidak diterima, di 2:123 syafaat tidak bermanfaat.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "2:123",
+     "quote": "Tafsir ayat telah dijelaskan di atas."
+    }
+   ],
+   "papers": [],
+   "reading": "Dengan dua urutan itu, syafaat dan tebusan sama-sama pernah disebut lebih dulu. Alasannya belum dijelaskan; As-Sa'di hanya merujuk ke penjelasan sebelumnya."
+  },
+  {
+   "id": "mudarat-manfaat",
+   "kind": "order",
+   "ayahs": [
+    {
+     "ref": "10:18",
+     "words": [
+      {
+       "pos": 7,
+       "text": "يَضُرُّهُمْ",
+       "root": "ضرر"
+      },
+      {
+       "pos": 9,
+       "text": "يَنفَعُهُمْ",
+       "root": "نفع"
+      }
+     ]
+    },
+    {
+     "ref": "25:55",
+     "words": [
+      {
+       "pos": 7,
+       "text": "يَنفَعُهُمْ",
+       "root": "نفع"
+      },
+      {
+       "pos": 9,
+       "text": "يَضُرُّهُمْ",
+       "root": "ضرر"
+      }
+     ]
+    }
+   ],
+   "observation": "Sembahan selain Allah \"tidak memberi mudarat dan tidak memberi manfaat\" di 10:18, dan urutan sebaliknya di 25:55. Di 17 ayat yang memuat kedua akar ini, sembilan mendahulukan mudarat dan delapan mendahulukan manfaat.",
+   "status": "open",
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "10:18",
+     "quote": "jika mereka tidak menyembahnya"
+    }
+   ],
+   "papers": [],
+   "reading": "Tidak ada urutan yang baku di Quran, jadi pilihan urutan perlu dilihat per ayat. Tafsir belum membahasnya."
+  },
+  {
+   "id": "adil-karena-allah",
+   "kind": "order",
+   "ayahs": [
+    {
+     "ref": "4:135",
+     "words": [
+      {
+       "pos": 6,
+       "text": "بِٱلْقِسْطِ",
+       "root": "قسط"
+      },
+      {
+       "pos": 8,
+       "text": "لِلَّهِ",
+       "root": "أله"
+      }
+     ]
+    },
+    {
+     "ref": "5:8",
+     "words": [
+      {
+       "pos": 6,
+       "text": "لِلَّهِ",
+       "root": "أله"
+      },
+      {
+       "pos": 8,
+       "text": "بِٱلْقِسْطِ",
+       "root": "قسط"
+      }
+     ]
+    }
+   ],
+   "observation": "Dua perintah hampir sama dengan dua kata yang bertukar tempat: penegak keadilan dan saksi karena Allah di 4:135, penegak karena Allah dan saksi dengan adil di 5:8. Setelahnya, 4:135 bicara diri sendiri, orang tua, dan kerabat. 5:8 bicara kebencian terhadap suatu kaum.",
+   "status": "context",
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "4:135",
+     "quote": "merugikan kedua orangtua, atau karib kerabat kalian."
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "5:8",
+     "quote": "Jangan sekali-kali kebencian kalian terhadap orang-orang tertentu mendorong kalian untuk berlaku tidak adil"
+    }
+   ],
+   "papers": [],
+   "reading": "Godaannya berbeda. Di 4:135 orang bisa tidak adil karena sayang, jadi keadilan disebut dulu. Di 5:8 orang bisa tidak adil karena benci, jadi \"karena Allah\" disebut dulu. Kaitan ini kesimpulan kami."
+  }
+ ]
+}
