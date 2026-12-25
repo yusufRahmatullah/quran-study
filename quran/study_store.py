@@ -48,6 +48,7 @@ class StudyStore:
     def __init__(self, quran: QuranStore) -> None:
         self._quran = quran
         self._tafsirs: list[dict] | None = None
+        self._papers: dict[str, dict] = {}
         self._claims: dict[str, dict] = {}
         self._claims_by_ayah: dict[str, list[str]] = {}
         self._comparisons: list[dict] = []
@@ -62,6 +63,7 @@ class StudyStore:
         if self._tafsirs is not None:
             return
         papers = _load('papers/papers.json')
+        self._papers = {p['id']: p for p in papers['papers']}
         for paper in papers['papers']:
             meta = {k: paper[k] for k in _PAPER_FIELDS}
             for claim in paper['claims']:
@@ -89,6 +91,49 @@ class StudyStore:
             }
             for t in self._tafsirs or []
         ]
+
+    def search_tafsir(self, query: str, source: str = 'all') -> list[dict]:
+        """Tafsir passages that contain the query, with the text around the first hit."""
+        self._ensure()
+        q = query.strip().casefold()
+        hits = []
+        for t in self._tafsirs or []:
+            if source not in ('all', t['id']):
+                continue
+            for e in t['entries']:
+                at = e['text'].casefold().find(q)
+                if at < 0:
+                    continue
+                start, end = max(at - 120, 0), at + len(q) + 180
+                hits.append({
+                    'ref': f"{e['surah']}:{e['from']}" + (f"-{e['to']}" if e['to'] != e['from'] else ''),
+                    'source': t['id'],
+                    'title': t['title'],
+                    'snippet': ('…' if start else '') + e['text'][start:end] + ('…' if end < len(e['text']) else ''),
+                })
+        return hits
+
+    def all_papers(self) -> list[dict]:
+        """Every paper with all its claims."""
+        self._ensure()
+        return list(self._papers.values())
+
+    def all_comparisons(self) -> list[dict]:
+        """Our notes that put claims of several papers side by side."""
+        self._ensure()
+        return self._comparisons
+
+    def all_switches(self) -> list[dict]:
+        self._ensure()
+        return list(self._switches.values())
+
+    def sources(self) -> dict:
+        """Where the tafsirs and the classical books on word switches come from."""
+        self._ensure()
+        return {
+            'tafsirs': [{k: t[k] for k in ('id', 'title', 'author', 'source', 'url', 'version')} for t in self._tafsirs or []],
+            'switch_books': list(self._books.values()),
+        }
 
     def papers(self, surah: int, ayah: int) -> dict:
         """Papers with their claims about the ayah, plus our comparisons that touch it."""

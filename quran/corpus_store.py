@@ -143,6 +143,13 @@ class CorpusStore:
         b = {r['key'] for r in self.roots_for_ayah(surah_b, ayah_b)}
         return [{'key': r, 'label': root_label(r)} for r in sorted(a & b)]
 
+    def ayahs_with(self, roots: list[str], lemmas: list[str]) -> list[tuple[int, int]]:
+        """Ayahs that contain every given root and lemma. KeyError for an unknown one."""
+        self._ensure_indexes()
+        rows = [self._index_root[r] for r in roots] + [self._index_lemma[w] for w in lemmas]
+        found = [{(o['surah'], o['ayah']) for o in row} for row in rows]
+        return sorted(set.intersection(*found)) if found else []
+
     def enrich_occurrences(self, occurrences: list[dict]) -> list[dict]:
         self._ensure_tokens()
         assert self._tokens is not None

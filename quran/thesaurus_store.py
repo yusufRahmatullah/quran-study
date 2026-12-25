@@ -100,6 +100,26 @@ class ThesaurusStore:
         self._ensure()
         return self._root_notes.get(root)
 
+    def difference(self, root_a: str, root_b: str) -> dict | None:
+        """What al-Askari says about two roots, or None."""
+        self._ensure()
+        return self._differences.get(frozenset((root_a, root_b)))
+
+    def notes(self, query: str = '') -> dict:
+        """Differences and root notes whose roots or text match; all of them when empty."""
+        self._ensure()
+        q = normalize_ar(query) if has_arabic(query) else query.strip().lower()
+
+        def match(roots, note: dict) -> bool:
+            if has_arabic(query):
+                return q in [normalize_ar(r) for r in roots]
+            return q in note['text'].lower()
+
+        return {
+            'differences': [{'roots': sorted(k), **n} for k, n in self._differences.items() if match(k, n)],
+            'root_notes': [n for r, n in self._root_notes.items() if match([r], n)],
+        }
+
     def _near(self, word: str, other: str, link: dict, meaning: str) -> dict:
         flip = link['words'][0] != word
         return {
