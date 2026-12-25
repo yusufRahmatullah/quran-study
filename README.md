@@ -41,6 +41,7 @@ Point Cursor at this repo (use **your** clone path, not a username):
 - Search — Indonesian translation + transliterations (substring or exact)
 - Index — thematic topics (v2 groups / v1 A–Z)
 - Roots / corpus — Quranic Arabic Corpus morphology
+- Thesaurus — Arabic words with the same Indonesian meaning, and how one root spreads over several
 - Hadith — Bukhari, Muslim, and other books (ID + AR)
 - Mushaf pages, related-ayah graph, syntax tree panel
 

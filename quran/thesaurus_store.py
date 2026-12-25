@@ -1,0 +1,93 @@
+import json
+import os
+
+from quran.ar_norm import has_arabic, normalize_ar
+from quran.data import QuranStore
+from quran.study_store import excerpt
+
+_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), 'processed', 'thesaurus', 'words.json')
+_EXAMPLES = 3
+
+
+class ThesaurusStore:
+    """Near-synonyms and root families of Quranic words, one entry per lemma."""
+
+    def __init__(self, quran: QuranStore) -> None:
+        self._quran = quran
+        self._words: dict[str, dict] | None = None
+        self._links: dict[str, list[tuple[str, dict]]] = {}
+        self._by_root: dict[str, list[str]] = {}
+
+    def _ensure(self) -> None:
+        if self._words is not None:
+            return
+        with open(_PATH, encoding='utf-8') as f:
+            data = json.load(f)
+        for link in data['links']:
+            a, b = link['words']
+            self._links.setdefault(a, []).append((b, link))
+            self._links.setdefault(b, []).append((a, link))
+        for word, entry in data['words'].items():
+            self._by_root.setdefault(entry['root'], []).append(word)
+        self._words = data['words']
+
+    def _brief(self, word: str) -> dict:
+        entry = self._words[word]
+        return {
+            'word': word,
+            'root': entry['root'],
+            'count': entry['count'],
+            'meanings': [m['id'] for m in entry['meanings'][:3]],
+        }
+
+    def search(self, query: str, limit: int = 24) -> list[dict]:
+        """Words by Arabic form, root, or Indonesian meaning."""
+        self._ensure()
+        hits = []
+        if has_arabic(query):
+            q = normalize_ar(query)
+            for word, entry in self._words.items():
+                form = normalize_ar(word)
+                if q in (form, normalize_ar(entry['root'])):
+                    hits.append((0, -entry['count'], word))
+                elif q in form:
+                    hits.append((1, -entry['count'], word))
+        else:
+            q = ' '.join(query.lower().split())
+            for word, entry in self._words.items():
+                counts = {m['id']: m['count'] for m in entry['meanings']}
+                if q in counts:
+                    hits.append((0, -counts[q], word))
+                elif partial := [n for m, n in counts.items() if m.startswith(q)]:
+                    hits.append((1, -max(partial), word))
+        return [self._brief(word) for _, _, word in sorted(hits)[:limit]] if q else []
+
+    def word(self, word: str) -> dict:
+        """One word: its meanings with near-synonyms and examples, and its root family."""
+        self._ensure()
+        entry = self._words[word]
+        links = self._links.get(word, [])
+        meanings = []
+        for m in entry['meanings']:
+            meanings.append({
+                'id': m['id'],
+                'count': m['count'],
+                'near': [self._near(word, other, link, m['id']) for other, link in links if m['id'] in link['meanings']],
+                'examples': [excerpt(self._quran, ref, {pos}) for ref, pos in m['refs'][:_EXAMPLES]],
+            })
+        family = sorted(self._by_root[entry['root']], key=lambda w: -self._words[w]['count'])
+        return {**self._brief(word), 'meanings': meanings, 'family': [self._brief(w) for w in family if w != word]}
+
+    def _near(self, word: str, other: str, link: dict, meaning: str) -> dict:
+        flip = link['words'][0] != word
+        return {
+            **self._brief(other),
+            'meaning_count': next(m['count'] for m in self._words[other]['meanings'] if m['id'] == meaning),
+            'strong': link['strong'],
+            'share': link['share'],
+            'together_count': link['together_count'],
+            'together': [
+                {**excerpt(self._quran, ref, {a, b}), 'other': a if flip else b}
+                for ref, a, b in link['together']
+            ],
+        }

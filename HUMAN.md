@@ -25,10 +25,11 @@ Features:
 - Ayah view — collapsible **tafsir** (4 Indonesian tafsirs), **word switches**, **oaths** and **paper findings** panels; the last three show only when the ayah has data
 - **Words** tab — search WBW glosses / Arabic forms → list ayahs containing that word
 - **Roots** tab — corpus-style dictionary: Arabic letter index → root dropdown → lemmas + occurrences; **Meanings** browse (Indonesian gloss groups → roots); search by Arabic word or Indonesian meaning
+- **Thesaurus** tab — for one Arabic word: words of another root that Indonesian translates the same way, ayahs that use both, and the other words of its root; search by Arabic, root or Indonesian meaning
 - **Stats** tab — ayah/word/char counts, top words, per-surah table
 - **Page** tab — mushaf page on its printed 15 lines (Madani mushaf), with surah title and basmalah lines and verse markers; Indonesian translation below; `x:y` buttons open ayah detail; ayah view links back to page
 - **Related** tab — interactive ego-network graph; click nodes to explore
-- WBW panel — click word tile → Words; click root badge → Roots
+- WBW panel — click word tile → Words; click root badge → Roots; click ≈ → Thesaurus
 - Index ayah grid has ◎ graph shortcut
 - Ayah view shows related index tags (clickable)
 - **Oaths** tab — every oath in the Quran, grouped by what is sworn by, by statement, or by speaker
@@ -121,11 +122,12 @@ quran-cli index-ayahs "Ibadah - Shalat" "Waktu shalat"
 | `wbw/stats.json` | Quran + WBW statistics |
 | `wbw/catalog.json` | word frequency catalog |
 | `corpus/` | Arabic roots & lemmas (Corpus morphology) |
+| `thesaurus/words.json` | Near-synonyms and root families |
 | `treebank/` | Per-ayah morphology segment trees |
 | `pages.json` | Mushaf page → ayah mapping (604 pages) |
 | `page_lines.json` | 15-line layout of each mushaf page (Page + Memorize tabs) |
 
-Rebuild pipeline: `info.md`. After editing index CSVs, run `python scripts/index_build.py`. For ayah graph: `python scripts/build_ayah_graph.py`. For word index: `python scripts/build_wbw_stats.py`. For roots: `python scripts/fetch_corpus.py` then `python scripts/build_corpus.py`. For treebank: `python scripts/build_treebank.py`. For mushaf pages: `python scripts/fetch_pages.py`, then `python scripts/fetch_page_lines.py` for the line layout.
+Rebuild pipeline: `info.md`. After editing index CSVs, run `python scripts/index_build.py`. For ayah graph: `python scripts/build_ayah_graph.py`. For word index: `python scripts/build_wbw_stats.py`. For roots: `python scripts/fetch_corpus.py` then `python scripts/build_corpus.py`. For the thesaurus: `python scripts/build_thesaurus.py`. For treebank: `python scripts/build_treebank.py`. For mushaf pages: `python scripts/fetch_pages.py`, then `python scripts/fetch_page_lines.py` for the line layout.
 
 ## Notes
 

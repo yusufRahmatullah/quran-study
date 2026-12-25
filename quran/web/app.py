@@ -12,6 +12,7 @@ from quran.graph_store import GraphStore
 from quran.index_store import IndexStore
 from quran.search import search
 from quran.study_store import StudyStore
+from quran.thesaurus_store import ThesaurusStore
 from quran.surahs import name as surah_name
 from quran.corpus_store import CorpusStore
 from quran.treebank_store import TreebankStore
@@ -29,6 +30,7 @@ treebank_store = TreebankStore()
 page_store = PageStore()
 hadith_store = HadithStore()
 study_store = StudyStore(store)
+thesaurus_store = ThesaurusStore(store)
 
 app = FastAPI(title='Quran')
 app.mount('/static', StaticFiles(directory=APP_DIR / 'static'), name='static')
@@ -206,12 +208,27 @@ async def api_oaths() -> JSONResponse:
     return JSONResponse(study_store.all_oaths())
 
 
+@app.get('/api/thesaurus')
+async def api_thesaurus_search(q: str = Query('')) -> JSONResponse:
+    """Words by Arabic form, root, or Indonesian meaning."""
+    return JSONResponse({'words': thesaurus_store.search(q)})
+
+
+@app.get('/api/thesaurus/{word}')
+async def api_thesaurus_word(word: str) -> JSONResponse:
+    """Near-synonyms and root family of one word (lemma)."""
+    try:
+        return JSONResponse(thesaurus_store.word(word))
+    except KeyError:
+        raise HTTPException(status_code=404, detail='word not found') from None
+
+
 @app.get('/api/wbw/{surah}/{ayah}')
 async def api_wbw(surah: int, ayah: int) -> JSONResponse:
     words = store.get_wbw(surah, ayah)
     if not words:
         raise HTTPException(status_code=404, detail='word-by-word data not found')
-    ayah = _ayah_payload(surah, ayah)
+    payload = _ayah_payload(surah, ayah)
     if corpus_store.available():
         morph = corpus_store.tokens_for_ayah(surah, ayah)
         for word in words:
@@ -222,7 +239,7 @@ async def api_wbw(surah: int, ayah: int) -> JSONResponse:
             word['pos'] = meta.get('pos')
             if word.get('pos'):
                 word['pos_label'] = corpus_store.pos_label(word['pos'])
-    return JSONResponse({'ayah': ayah, 'words': words})
+    return JSONResponse({'ayah': payload, 'words': words})
 
 
 @app.get('/api/find')

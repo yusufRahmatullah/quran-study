@@ -24,6 +24,24 @@ def _covers(ref: str, surah: int, ayah: int) -> bool:
     return int(s) == surah and int(first) <= ayah <= int(last or first)
 
 
+def excerpt(quran: QuranStore, ref: str, positions: set[int]) -> dict:
+    """The part of an ayah around the given word positions, as word-by-word text."""
+    surah, ayah = map(int, ref.split(':'))
+    words = quran.get_wbw(surah, ayah) or []
+    first, last = min(positions) - _BEFORE, max(positions) + _AFTER
+    return {
+        'surah': surah,
+        'ayah': ayah,
+        'ref': ref,
+        'cut_start': first > 1,
+        'cut_end': last < len(words),
+        'words': [
+            {'ar': w['ar'], 'id': w['id'], 'hit': w['position'] in positions}
+            for w in words if first <= w['position'] <= last
+        ],
+    }
+
+
 class StudyStore:
     """What tafsirs, papers and near-identical ayahs say about one ayah."""
 
@@ -128,27 +146,9 @@ class StudyStore:
             s = self._switches[switch_id]
             out.append({
                 **s,
-                'ayahs': [self._excerpt(a) for a in s['ayahs']],
+                'ayahs': [excerpt(self._quran, a['ref'], {w['pos'] for w in a['words']}) for a in s['ayahs']],
                 'tafsir': self._titled(s['tafsir']),
                 'books': [{**b, 'book': self._books[b['id']]} for b in s.get('books', [])],
                 'papers': [self._claims[c] for c in s['papers']],
             })
         return out
-
-    def _excerpt(self, item: dict) -> dict:
-        """The part of the ayah around its switched words, as word-by-word text."""
-        surah, ayah = map(int, item['ref'].split(':'))
-        words = self._quran.get_wbw(surah, ayah) or []
-        hits = {w['pos'] for w in item['words']}
-        first, last = min(hits) - _BEFORE, max(hits) + _AFTER
-        return {
-            'surah': surah,
-            'ayah': ayah,
-            'ref': item['ref'],
-            'cut_start': first > 1,
-            'cut_end': last < len(words),
-            'words': [
-                {'ar': w['ar'], 'id': w['id'], 'hit': w['position'] in hits}
-                for w in words if first <= w['position'] <= last
-            ],
-        }

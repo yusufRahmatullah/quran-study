@@ -42,6 +42,7 @@
           <button type="button" class="tab" data-view="page" role="tab">Page</button>
           <button type="button" class="tab" data-view="words" role="tab">Words</button>
           <button type="button" class="tab" data-view="roots" role="tab">Roots</button>
+          <button type="button" class="tab" data-view="thesaurus" role="tab">Thesaurus</button>
           <button type="button" class="tab" data-view="stats" role="tab">Stats</button>
           <button type="button" class="tab" data-view="index" role="tab">Index</button>
           <button type="button" class="tab" data-view="hadith" role="tab" id="tab-hadith">Hadits</button>
@@ -391,6 +392,21 @@
           <ul id="hadith-search-results" class="search-results"></ul>
         </details>
         <p id="hadith-unavailable" class="muted hidden">Hadith data missing. Run <code>python scripts/fetch_hadith.py</code>.</p>
+      </section>
+
+      <section id="view-thesaurus" class="view hidden">
+        <form id="thes-form" class="thes-form">
+          <input type="search" id="thes-input" placeholder="خاف, خوف or takut" aria-label="Arabic word, root or Indonesian meaning" spellcheck="false">
+          <button type="submit">Search</button>
+        </form>
+        <p id="thes-hint" class="search-hint"></p>
+        <div id="thes-results" class="thes-words"></div>
+        <div id="thes-word" class="hidden">
+          <div id="thes-head" class="thes-head"></div>
+          <div id="thes-graph" class="graph-network" aria-label="Word graph"></div>
+          <p class="study-hint muted">Solid line: the English translation agrees too. Dashed line: only the Indonesian does. Click a word to move there. The graph shows the closest words; the full list is below.</p>
+          <div id="thes-body" class="study-box oaths-body"></div>
+        </div>
       </section>
 
       <section id="view-oaths" class="view hidden">

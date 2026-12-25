@@ -63,6 +63,11 @@ const state = {
   study: {
     tafsir: 'jalalayn',
   },
+  thesaurus: {
+    word: '',
+    query: '',
+    network: null,
+  },
   oaths: {
     by: 'object',
     data: null,
@@ -143,6 +148,10 @@ function syncUrl({ replace = false, immediate = false } = {}) {
         if (state.roots.lemmaFilter) params.set('lemma', state.roots.lemmaFilter);
       }
       if (state.roots.glossGroup) params.set('gloss_group', state.roots.glossGroup);
+    }
+    if (state.view === 'thesaurus') {
+      if (state.thesaurus.word) params.set('w', state.thesaurus.word);
+      else if (state.thesaurus.query) params.set('q', state.thesaurus.query);
     }
     if (state.view === 'oaths') params.set('by', state.oaths.by);
     if (state.view === 'hadith') {
@@ -414,14 +423,7 @@ const SWITCH_STATUS = {
 };
 
 function switchHtml(s) {
-  const ayahs = s.ayahs.map((a) => {
-    const words = a.words.map((w) => (w.hit ? `<mark>${escapeHtml(w.ar)}</mark>` : escapeHtml(w.ar))).join(' ');
-    const gloss = a.words.filter((w) => w.hit).map((w) => w.id).join(' … ');
-    return `<div class="switch-ayah">
-      <div class="switch-ayah-head">${ayahButton(a.surah, a.ayah)} <span class="muted">${escapeHtml(gloss)}</span></div>
-      <p class="switch-ar" dir="rtl" lang="ar">${a.cut_start ? '…&nbsp;' : ''}${words}${a.cut_end ? '&nbsp;…' : ''}</p>
-    </div>`;
-  }).join('');
+  const ayahs = s.ayahs.map(excerptHtml).join('');
   const quotes = [
     ...s.tafsir.map(quoteHtml),
     ...s.books.map(bookHtml),
@@ -460,6 +462,158 @@ function oathHtml(o) {
     ${o.tafsir.length ? `<ul class="study-quotes">${o.tafsir.map(quoteHtml).join('')}</ul>` : ''}
     ${ours ? `<div class="study-ours"><strong>Our reading, not a tafsir:</strong> ${ours}</div>` : ''}
   </article>`;
+}
+
+// --- Thesaurus tab: words with the same meaning, and words of the same root ---
+
+const THES_START = ['خافَ', 'قَلْب', 'سَبِيل', 'إِثْم', 'عَدْل', 'عَلِمَ'];
+const THES_GRAPH = { meanings: 5, words: 5, family: 5 };
+
+function openThesaurus(word) {
+  state.thesaurus.word = word;
+  state.thesaurus.query = '';
+  setView('thesaurus');
+}
+
+async function loadThesaurusView() {
+  showError('');
+  const { word, query } = state.thesaurus;
+  $('#thes-input').value = query;
+  $('#thes-word').classList.toggle('hidden', !word);
+  $('#thes-results').innerHTML = '';
+  $('#thes-hint').textContent = '';
+  if (word) {
+    const res = await fetch(`/api/thesaurus/${encodeURIComponent(word)}`);
+    if (!res.ok) {
+      $('#thes-word').classList.add('hidden');
+      showError(`"${word}" is not in the thesaurus`);
+      return;
+    }
+    renderThesaurusWord(await res.json());
+    return;
+  }
+  if (!query) {
+    $('#thes-hint').textContent = 'Find Arabic words that Indonesian translates the same way, and see how one root spreads over several meanings. Try one:';
+    $('#thes-results').innerHTML = THES_START.map((w) => thesButton({ word: w })).join('');
+    return;
+  }
+  const res = await fetch(`/api/thesaurus?q=${encodeURIComponent(query)}`);
+  const { words } = await res.json();
+  $('#thes-hint').textContent = words.length ? `Words for "${query}"` : `No word found for "${query}"`;
+  $('#thes-results').innerHTML = words.map(thesButton).join('');
+}
+
+function thesButton(w) {
+  const sub = w.meanings ? `<span class="muted">${escapeHtml(w.meanings.join(', '))} · ${w.count}×</span>` : '';
+  return `<button type="button" class="thes-word" data-word="${escapeHtml(w.word)}"><span class="thes-ar" dir="rtl" lang="ar">${escapeHtml(w.word)}</span>${sub}</button>`;
+}
+
+function excerptHtml(a) {
+  const words = a.words.map((w) => (w.hit ? `<mark>${escapeHtml(w.ar)}</mark>` : escapeHtml(w.ar))).join(' ');
+  const gloss = a.words.filter((w) => w.hit).map((w) => w.id).join(' … ');
+  return `<div class="switch-ayah">
+    <div class="switch-ayah-head">${ayahButton(a.surah, a.ayah)} <span class="muted">${escapeHtml(gloss)}</span></div>
+    <p class="switch-ar" dir="rtl" lang="ar">${a.cut_start ? '…&nbsp;' : ''}${words}${a.cut_end ? '&nbsp;…' : ''}</p>
+  </div>`;
+}
+
+function renderThesaurusWord(data) {
+  $('#thes-head').innerHTML = `<span class="thes-ar" dir="rtl" lang="ar">${escapeHtml(data.word)}</span>
+    <button type="button" class="root-chip" data-root="${escapeHtml(data.root)}" dir="rtl" title="All words of this root">${escapeHtml(data.root.split('').join('·'))}</button>
+    <button type="button" class="link-btn" data-lemma="${escapeHtml(data.word)}">All ${data.count} occurrences</button>`;
+
+  const linked = data.meanings.filter((m) => m.near.length);
+  const nearHtml = (n, meaning) => {
+    const uses = `${escapeHtml(meaning)} in ${n.meaning_count} of ${n.count}`;
+    const together = n.together.length
+      ? `<details class="thes-together"><summary>Both in one ayah (${n.together_count})</summary>${n.together.map(excerptHtml).join('')}</details>`
+      : '';
+    return `<li class="${n.strong ? '' : 'thes-weak'}">
+      <button type="button" class="thes-word" data-word="${escapeHtml(n.word)}"><span class="thes-ar" dir="rtl" lang="ar">${escapeHtml(n.word)}</span><span class="muted">${uses}</span></button>
+      ${together}</li>`;
+  };
+  const examples = (m) => `<details><summary>Examples of ${escapeHtml(data.word)} as "${escapeHtml(m.id)}"</summary>${m.examples.map(excerptHtml).join('')}</details>`;
+  const sections = linked.map((m) => `<article class="study-card">
+    <h4>${escapeHtml(m.id)} <span class="study-count">${m.count} of ${data.count}</span></h4>
+    <ul class="thes-near">${m.near.map((n) => nearHtml(n, m.id)).join('')}</ul>
+    ${examples(m)}
+  </article>`).join('');
+  const others = data.meanings.filter((m) => !m.near.length).map((m) => `${escapeHtml(m.id)} (${m.count})`);
+
+  $('#thes-body').innerHTML = `
+    <h3 class="oath-group">Same meaning, different root</h3>
+    <p class="study-hint muted">Matched by the word-by-word translation. The same translation does not make two words equal: open "Both in one ayah" to see them side by side.</p>
+    ${sections || '<p class="muted">No other word shares a meaning with this one.</p>'}
+    ${others.length ? `<p class="study-hint muted">Other translations of this word: ${others.join(', ')}</p>` : ''}
+    <h3 class="oath-group">Same root, other words</h3>
+    <div class="thes-words">${data.family.map(thesButton).join('') || '<p class="muted">This is the only word of its root.</p>'}</div>`;
+  requestAnimationFrame(() => renderThesaurusGraph(data, linked));
+}
+
+// The word in the middle, its meanings around it, and the words for each meaning outside.
+function renderThesaurusGraph(data, linked) {
+  const arabic = { face: 'Amiri', size: 26, color: '#e8ebe6' };
+  const nodes = [{ id: data.word, label: data.word, shape: 'box', color: { background: '#8a7340', border: '#c9a962' }, font: { ...arabic, size: 34 }, x: 0, y: 0 }];
+  const edges = [];
+  const placed = new Set([data.word]);
+  const groups = linked.map((m) => ({
+    label: m.id,
+    words: m.near.filter((n) => !placed.has(n.word)).slice(0, THES_GRAPH.words).map((n) => {
+      placed.add(n.word);
+      return { word: n.word, dashes: !n.strong, title: n.meanings.join(', ') };
+    }),
+  })).filter((g) => g.words.length).slice(0, THES_GRAPH.meanings);
+  const family = data.family.slice(0, THES_GRAPH.family).filter((w) => !placed.has(w.word));
+  if (family.length) {
+    groups.push({ label: `root ${data.root.split('').join('·')}`, family: true, words: family.map((w) => ({ word: w.word, title: w.meanings.join(', ') })) });
+  }
+
+  // Each group gets a slice of the circle as wide as its number of words.
+  const slots = groups.reduce((n, g) => n + g.words.length + 1, 0);
+  const outer = Math.max(180, slots * 9);
+  const box = $('#thes-graph');
+  const stretch = Math.min(2.2, Math.max(0.8, box.clientWidth / box.clientHeight));
+  let slot = 0;
+  const at = (i, radius) => {
+    const angle = (i / slots) * Math.PI * 2 - Math.PI / 2;
+    return { x: Math.cos(angle) * radius * stretch, y: Math.sin(angle) * radius };
+  };
+  groups.forEach((g, i) => {
+    const id = `group-${i}`;
+    const line = g.family ? '#8a7340' : '#4a946f';
+    nodes.push({ id, label: g.label, shape: 'text', font: { face: '"Source Sans 3"', size: 18, color: g.family ? '#c9a962' : '#8fd0ae', strokeWidth: 4, strokeColor: '#161d18' }, ...at(slot + (g.words.length - 1) / 2, outer * 0.5) });
+    edges.push({ from: data.word, to: id, color: line, width: 2 });
+    g.words.forEach((w) => {
+      nodes.push({ id: w.word, label: w.word, title: w.title, shape: 'box', color: { background: g.family ? '#2f2a1c' : '#2a4a38', border: line }, font: arabic, ...at(slot, outer) });
+      edges.push({ from: id, to: w.word, color: line, dashes: Boolean(w.dashes) });
+      slot += 1;
+    });
+    slot += 1;
+  });
+
+  if (state.thesaurus.network) state.thesaurus.network.destroy();
+  const network = new vis.Network(box, { nodes: new vis.DataSet(nodes), edges: new vis.DataSet(edges) }, {
+    nodes: { borderWidth: 1 },
+    edges: { smooth: false },
+    physics: { enabled: false },
+    interaction: { hover: true, tooltipDelay: 120, zoomView: false },
+  });
+  network.on('click', ({ nodes: [id] }) => {
+    if (id && id !== data.word && !String(id).startsWith('group-')) openThesaurus(id);
+  });
+  network.on('resize', () => network.fit());
+  network.fit();
+  state.thesaurus.network = network;
+}
+
+function onThesaurusClick(e) {
+  const btn = e.target.closest('[data-word], [data-root], [data-lemma], [data-ayah]');
+  if (!btn) return;
+  const { word, root, lemma, ayah } = btn.dataset;
+  if (word) openThesaurus(word);
+  else if (root) openRootsView(root);
+  else if (lemma) openLemmaView(lemma);
+  else goToAyah(...ayah.split(':').map(Number));
 }
 
 // --- Oaths tab: every oath, grouped ---------------------------------------
@@ -1260,9 +1414,14 @@ async function loadWbw() {
       <span class="wbw-id">${escapeHtml(w.id)}</span>
       ${lemmaHtml}
       ${rootHtml}
+      ${w.root ? '<span class="wbw-near" title="Words with the same meaning">≈</span>' : ''}
       ${posHtml}
     `;
     unit.addEventListener('click', (e) => {
+      if (e.target.closest('.wbw-near')) {
+        openThesaurus(w.lemma);
+        return;
+      }
       if (e.target.closest('.wbw-lemma') && w.lemma) {
         e.stopPropagation();
         openLemmaView(w.lemma);
@@ -3041,6 +3200,7 @@ async function loadCurrentView() {
   else if (state.view === 'index') await loadIndexTopics();
   else if (state.view === 'related') await loadRelatedGraph();
   else if (state.view === 'hadith') await loadHadithView();
+  else if (state.view === 'thesaurus') await loadThesaurusView();
   else if (state.view === 'oaths') await loadOathsView();
   else if (state.view === 'saved') renderSavedView();
   else if (state.view === 'memorize') await loadMemorizeView();
@@ -3516,6 +3676,9 @@ function initFromUrl() {
     }
   }
 
+  state.thesaurus.word = state.view === 'thesaurus' ? params.get('w') || '' : '';
+  state.thesaurus.query = state.view === 'thesaurus' ? params.get('q') || '' : '';
+
   const by = params.get('by');
   state.oaths.by = OATH_GROUPS[by] ? by : 'object';
 
@@ -3544,6 +3707,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   $('#btn-bookmark').addEventListener('click', toggleBookmark);
   $('#ayah-note').addEventListener('input', onNoteInput);
   $('#oaths-body').addEventListener('click', onStudyClick);
+  $('#view-thesaurus').addEventListener('click', onThesaurusClick);
+  $('#thes-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    state.thesaurus.word = '';
+    state.thesaurus.query = $('#thes-input').value.trim();
+    setView('thesaurus');
+  });
   $('#oaths-by').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-by]');
     if (!btn) return;

@@ -141,6 +141,14 @@ The xref covers **explicit citations only** (`Qs. Al Baqarah: 187`, `surat Al-Ba
 
 All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/build_papers.py`, `scripts/build_switches.py`, `scripts/build_oaths.py`. Text that is ours (`review_notes`, `comparisons`, `reading`, `patterns`) is always labelled "Our …" in the UI, apart from what a tafsir or paper says. Tafsir text is shown unchanged, with source and version (QuranEnc terms, see `NOTICE`).
 
+### `ThesaurusStore` (`quran/thesaurus_store.py`) — Thesaurus tab
+
+| File | Used for |
+|------|----------|
+| `thesaurus/words.json` | `words`: meanings and example positions per lemma; `links`: near-synonym pairs |
+
+Build: `scripts/build_thesaurus.py`. Root families are not stored: the store groups lemmas by root on load.
+
 ## Ayah URL: single ayah and range
 
 `/?s=5&a=44` shows one ayah. Add `ae` (ayah end) for a range: `/?s=5&a=44&ae=47` stacks ayahs 44–47 of that surah, each with Save and a note. The ref box accepts `5:44-47` too. The server caps a range at 50 ayahs and at the end of the surah. Cross-surah ranges are not supported. Every code path that calls `setRef()` without `end` gets a single ayah.
@@ -163,6 +171,7 @@ All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/
 | `GET /api/treebank/{s}/{a}` | `TreebankStore` | Ayah syntax tree |
 | `GET /api/range/{s}/{start}/{end}` | `QuranStore` | Ayah range view (`ae`) |
 | `GET /api/ayah/{s}/{a}/hadith?end=` | `HadithStore` xref | "Hadith citing this ayah" |
+| `GET /api/thesaurus?q=`, `GET /api/thesaurus/{word}` | `ThesaurusStore` | Word search, and one word with its near-synonyms and root family (Thesaurus tab) |
 | `GET /api/oaths` | `StudyStore` | Every oath, and our notes across them (Oaths tab) |
 | `GET /api/ayah/{s}/{a}/study` | `StudyStore` | Tafsir, word switches, oaths, paper findings (ayah view, range cards, Export) |
 | `GET /api/hadith/{book}/{n}` | `HadithStore` + xref | Hadith view, incl. `ayahs` it cites |
@@ -175,6 +184,7 @@ All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/
 | Words / Stats | `wbw/stats.json`, `wbw/catalog.json`, indexes |
 | Roots / Meanings | `corpus/*` (see above) |
 | Related graph | `graph/meta.json`, `graph/neighbors.json` |
+| Thesaurus tab | `thesaurus/words.json` |
 | Syntax tree panel | `treebank/ayahs.json` |
 | Hadith ↔ ayah links | `hadith/xref.json` (the panels stay hidden if missing) |
 
@@ -190,6 +200,7 @@ index CSVs             → index_build.py              → index.json
 wbw.json + index     → build_ayah_graph.py         → graph/
 wbw.json             → build_wbw_stats.py          → wbw/
 corpus morphology    → fetch + build_corpus.py     → corpus/
+corpus + wbw         → build_thesaurus.py         → thesaurus/
 corpus + wbw         → build_treebank.py           → treebank/
 hadith books         → build_hadith_xref.py        → hadith/xref.json
 ```

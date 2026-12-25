@@ -194,6 +194,21 @@ files:
   - `status` — `explained` (a tafsir or classical book gives a reason for the word), `context` (a tafsir shows what differs between the ayahs, not why the word changes), `open` (neither the tafsirs nor the books explain it)
 - `by_ayah.json` — `"surah:ayah"` → switch ids. Built by `scripts/build_switches.py`
 
+## Thesaurus
+directory: `processed/thesaurus/`
+
+Near-synonyms, one entry per lemma, derived from the word-by-word translation (`wbw.json`) and `corpus/tokens.json`.
+
+files:
+- `words.json` — built by `scripts/build_thesaurus.py`, do not edit
+  - `words` — lemma → `root`, `pos`, `count`, `meanings[]` (`id` cleaned Indonesian meaning, `count`, up to 5 `refs` as `["s:a", position]`)
+  - `links[]` — two lemmas of different roots that share a meaning: `words`, `meanings`, `share` (overlap of their meanings, higher is closer), `strong` (the English translation agrees too), `together` (up to 3 ayahs that use both, closest first, as `["s:a", position, position]`), `together_count`
+
+notes:
+- a shared translation is a lead, not proof that two words mean the same
+- cleaning drops grammar words and suffixes, and merges passive into active (`diciptakan` → `menciptakan`). "tidak" is kept, so `يَجْهَلُ` is "tidak mengetahui"
+- links without English agreement are dropped when they rest on one occurrence or on a rare use
+
 ## Oaths
 directory: `processed/oaths/`
 
@@ -325,6 +340,9 @@ Run after editing `papers.json`. Requires `ayah.json`.
 ## build_switches.py
 Check word positions, tafsir quotes, and paper claim and book ids in `processed/switches/switches.json`, then produce `by_ayah.json`.
 Run after editing `switches.json`, or after `fetch_tafsir.py` or `build_papers.py` changes the data it quotes. Requires `corpus/tokens.json`, `processed/tafsir/` and `papers/papers.json`.
+
+## build_thesaurus.py
+Produce `processed/thesaurus/words.json`. Requires `wbw.json` and `corpus/tokens.json`.
 
 ## build_oaths.py
 Check words, tafsir quotes and paper claim ids in `processed/oaths/oaths.json`, and that every oath letter in the corpus is listed, then produce `by_ayah.json`.

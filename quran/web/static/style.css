@@ -2746,6 +2746,124 @@ html, body {
   cursor: pointer;
 }
 
+/* Thesaurus tab */
+.thes-form {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 26rem;
+}
+
+.thes-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+}
+
+.thes-form button {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.thes-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.thes-word {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 100%;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.thes-word:hover {
+  border-color: var(--accent);
+  background: var(--panel-2);
+}
+
+.thes-ar {
+  font-family: var(--arabic);
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: var(--gold);
+}
+
+.thes-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1rem 0 0.6rem;
+}
+
+.thes-head .thes-ar {
+  font-size: 2.2rem;
+}
+
+#thes-body h4 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.thes-near {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.thes-weak .thes-word {
+  border-style: dashed;
+}
+
+.thes-together {
+  margin: 0.35rem 0 0.35rem 0.8rem;
+}
+
+#thes-body details > summary {
+  font-size: 0.85rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+#thes-body .switch-ar {
+  margin: 0;
+  font-family: var(--arabic);
+  font-size: 1.5rem;
+  line-height: 1.9;
+}
+
+.wbw-near {
+  display: block;
+  color: var(--accent-hover);
+  line-height: 1.2;
+}
+
+.wbw-near:hover {
+  color: var(--gold);
+}
+
 /* Oaths tab */
 .oaths-body {
   max-width: 52rem;

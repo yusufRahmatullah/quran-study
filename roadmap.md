@@ -12,7 +12,7 @@ Status: `idea` → `in progress` → `done`.
 | 7 | Memorize: self-rating per ayah | idea | `Hafal` / `Belum` buttons per ayah, with last-practiced timestamp. Left out of Memorization mode v1. Store in `localStorage` (e.g. `quran-study:memorize:v1`). |
 | 8 | Memorize: progress list | idea | List of ayahs marked `Hafal`, with Export/Import JSON like the Saved tab. Depends on #7. |
 | 12 | Papers about hadith | idea | Same shape as `processed/papers/`, but claims point to hadith refs (`bukhari:1`) instead of ayahs. On hold: Quran first. |
-| 13 | Word graph (Quran thesaurus) | idea | One node per lemma, two kinds of edge: same root (shows how the meaning shifts) and same Indonesian meaning with another root (near-synonyms). Built from `wbw.json` + `corpus/tokens.json`. Prototype: 2,321 near-synonym pairs seen at least twice, 727 of them also share an English meaning. Clean the glosses first, and keep negation (`يَجْهَلُ` must not become "mengetahui"). Later: reasons for the differences from al-Askari's *al-Furuq al-Lughawiyya* and al-Raghib's *Mufradat* (OpenITI). UI can reuse vis-network from the Related tab. |
+| 13 | Word graph (Quran thesaurus) | in progress | Shipped: `processed/thesaurus/`, the `Thesaurus` tab, `≈` in the word-by-word panel. Left: why near-synonyms differ. One node per lemma, two kinds of edge: same root (shows how the meaning shifts) and same Indonesian meaning with another root (near-synonyms). Built from `wbw.json` + `corpus/tokens.json`. 4,617 near-synonym links, 2,627 of them also share an English meaning. Next: reasons for the differences from al-Askari's *al-Furuq al-Lughawiyya* and al-Raghib's *Mufradat* (OpenITI). |
 
 ## Done
 
