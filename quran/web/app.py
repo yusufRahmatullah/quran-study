@@ -191,13 +191,19 @@ async def api_ayah_hadith(
 
 @app.get('/api/ayah/{surah}/{ayah}/study')
 async def api_ayah_study(surah: int, ayah: int) -> JSONResponse:
-    """Tafsirs, paper findings and word switches for one ayah."""
+    """Tafsirs, paper findings, word switches and oaths for one ayah."""
     if not store.get_ayah(surah, ayah):
         raise HTTPException(status_code=404, detail='ayah not found')
     return JSONResponse({
         'tafsirs': study_store.tafsirs(surah, ayah),
         **study_store.findings(surah, ayah),
     })
+
+
+@app.get('/api/oaths')
+async def api_oaths() -> JSONResponse:
+    """Every oath in the Quran, for the Oaths tab."""
+    return JSONResponse(study_store.all_oaths())
 
 
 @app.get('/api/wbw/{surah}/{ayah}')

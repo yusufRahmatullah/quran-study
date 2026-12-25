@@ -45,6 +45,7 @@
           <button type="button" class="tab" data-view="stats" role="tab">Stats</button>
           <button type="button" class="tab" data-view="index" role="tab">Index</button>
           <button type="button" class="tab" data-view="hadith" role="tab" id="tab-hadith">Hadits</button>
+          <button type="button" class="tab" data-view="oaths" role="tab">Oaths</button>
           <button type="button" class="tab" data-view="related" role="tab">Related</button>
           <button type="button" class="tab" data-view="saved" role="tab">Saved</button>
           <button type="button" class="tab" data-view="memorize" role="tab">Memorize</button>
@@ -390,6 +391,17 @@
           <ul id="hadith-search-results" class="search-results"></ul>
         </details>
         <p id="hadith-unavailable" class="muted hidden">Hadith data missing. Run <code>python scripts/fetch_hadith.py</code>.</p>
+      </section>
+
+      <section id="view-oaths" class="view hidden">
+        <div class="study-tabs" id="oaths-by">
+          <span class="muted">Group by</span>
+          <button type="button" class="study-tab" data-by="object">Sworn by</button>
+          <button type="button" class="study-tab" data-by="topic">Statement</button>
+          <button type="button" class="study-tab" data-by="speaker">Speaker</button>
+        </div>
+        <p id="oaths-summary" class="search-hint"></p>
+        <div id="oaths-body" class="study-box oaths-body"></div>
       </section>
 
       <section id="view-saved" class="view hidden">

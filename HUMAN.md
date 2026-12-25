@@ -31,6 +31,7 @@ Features:
 - WBW panel — click word tile → Words; click root badge → Roots
 - Index ayah grid has ◎ graph shortcut
 - Ayah view shows related index tags (clickable)
+- **Oaths** tab — every oath in the Quran, grouped by what is sworn by, by statement, or by speaker
 - **Save** button + **My note** box per ayah; **Saved** tab lists them, with Export/Import JSON (stored in browser `localStorage`, so clear-site-data deletes them)
 - Prev/next navigation, shareable URLs (`?s=2&a=255`)
 

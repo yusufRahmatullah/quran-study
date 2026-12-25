@@ -63,6 +63,10 @@ const state = {
   study: {
     tafsir: 'jalalayn',
   },
+  oaths: {
+    by: 'object',
+    data: null,
+  },
   hadith: {
     available: false,
     books: [],
@@ -140,6 +144,7 @@ function syncUrl({ replace = false, immediate = false } = {}) {
       }
       if (state.roots.glossGroup) params.set('gloss_group', state.roots.glossGroup);
     }
+    if (state.view === 'oaths') params.set('by', state.oaths.by);
     if (state.view === 'hadith') {
       params.set('book', state.hadith.book);
       params.set('n', String(state.hadith.number));
@@ -449,6 +454,73 @@ function oathHtml(o) {
     ${o.tafsir.length ? `<ul class="study-quotes">${o.tafsir.map(quoteHtml).join('')}</ul>` : ''}
     ${ours ? `<div class="study-ours"><strong>Our reading, not a tafsir:</strong> ${ours}</div>` : ''}
   </article>`;
+}
+
+// --- Oaths tab: every oath, grouped ---------------------------------------
+
+const isAllahOath = (o) => o.speaker in OATH_SPEAKERS;
+
+// Each grouping: [key, title] in display order, and the keys an oath falls under.
+const OATH_GROUPS = {
+  object: {
+    groups: [['allah', 'Allah'], ['quran', 'The Quran'], ['angel', 'Angels'], ['sky', 'Sky, sun, moon and stars'], ['time', 'Time'], ['place', 'Places'], ['nature', 'Earth, wind, sea, plants, animals'], ['human', 'People'], ['other', 'Other']],
+    keys: (o) => [...new Set(o.objects.map((x) => x.kind))],
+  },
+  topic: {
+    groups: [['reckoning', 'Resurrection and reckoning'], ['human', 'The state of people'], ['quran', 'The Quran'], ['messenger', 'The Messenger'], ['tawhid', 'Allah is One'], ['other', 'Other'], ['unsettled', 'Not in the text, and the tafsirs differ'], ['others', 'Oaths by people and Iblis']],
+    keys: (o) => [o.topic || (isAllahOath(o) ? 'unsettled' : 'others')],
+  },
+  speaker: {
+    groups: [['allah', 'Allah'], ['prophet', 'The Prophet, told to by Allah'], ['others', 'People and Iblis']],
+    keys: (o) => [isAllahOath(o) ? o.speaker : 'others'],
+  },
+};
+
+async function loadOathsView() {
+  showError('');
+  if (!state.oaths.data) {
+    const res = await fetch('/api/oaths');
+    if (!res.ok) {
+      showError('Could not load oaths');
+      return;
+    }
+    state.oaths.data = await res.json();
+  }
+  renderOathsView();
+}
+
+function renderOathsView() {
+  const { by, data } = state.oaths;
+  const { groups, keys } = OATH_GROUPS[by];
+  document.querySelectorAll('#oaths-by [data-by]').forEach((b) => {
+    b.classList.toggle('active', b.dataset.by === by);
+  });
+  const notes = {
+    object: ' An oath by several things is listed under each of them.',
+    topic: ' We assigned the groups; they are not from a tafsir.',
+    speaker: '',
+  };
+  $('#oaths-summary').textContent = `${data.oaths.length} oaths. Click one for the tafsir.${notes[by]}`;
+  const patterns = data.patterns.map((p) => `<li>${studyText(p)}</li>`).join('');
+  $('#oaths-body').innerHTML = `<details class="study-panel">
+    <summary>Patterns we found <span class="study-count">(${data.patterns.length})</span></summary>
+    <div class="study-body"><p class="study-hint muted">Our reading, not a tafsir.</p><ul class="study-quotes">${patterns}</ul></div>
+  </details>${groups.map(([key, title]) => {
+    const oaths = data.oaths.filter((o) => keys(o).includes(key));
+    if (!oaths.length) return '';
+    return `<h3 class="oath-group">${title} <span class="study-count">(${oaths.length})</span></h3>${oaths.map(oathRowHtml).join('')}`;
+  }).join('')}`;
+}
+
+function oathRowHtml(o) {
+  const refs = o.objects.map((x) => x.ref);
+  const last = refs.at(-1).split(':')[1];
+  const ref = refs[0] === refs.at(-1) ? refs[0] : `${refs[0]}-${last}`;
+  const who = isAllahOath(o) ? '' : `${o.speaker}: `;
+  return `<details class="study-panel oath-row">
+    <summary><span class="oath-ref">${ref}</span> <span>${escapeHtml(who + o.objects.map((x) => x.label).join(', '))}${o.disputed ? ' <span class="muted">(disputed)</span>' : ''}<span class="oath-statement">${studyText(o.answer.text)}</span></span></summary>
+    <div class="study-body">${oathHtml({ ...o, patterns: [] })}</div>
+  </details>`;
 }
 
 function paperLink(p) {
@@ -2963,6 +3035,7 @@ async function loadCurrentView() {
   else if (state.view === 'index') await loadIndexTopics();
   else if (state.view === 'related') await loadRelatedGraph();
   else if (state.view === 'hadith') await loadHadithView();
+  else if (state.view === 'oaths') await loadOathsView();
   else if (state.view === 'saved') renderSavedView();
   else if (state.view === 'memorize') await loadMemorizeView();
 }
@@ -3437,6 +3510,9 @@ function initFromUrl() {
     }
   }
 
+  const by = params.get('by');
+  state.oaths.by = OATH_GROUPS[by] ? by : 'object';
+
   if (state.view === 'hadith') {
     const book = (params.get('book') || 'bukhari').toLowerCase();
     const n = parseInt(params.get('n') || '1', 10);
@@ -3461,6 +3537,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   $('#btn-export-ayah').addEventListener('click', exportCurrentAyah);
   $('#btn-bookmark').addEventListener('click', toggleBookmark);
   $('#ayah-note').addEventListener('input', onNoteInput);
+  $('#oaths-body').addEventListener('click', onStudyClick);
+  $('#oaths-by').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-by]');
+    if (!btn) return;
+    state.oaths.by = btn.dataset.by;
+    syncUrl();
+    renderOathsView();
+  });
   $('#saved-export').addEventListener('click', exportSaved);
   $('#saved-import').addEventListener('click', () => $('#saved-import-file').click());
   $('#saved-import-file').addEventListener('change', (e) => {

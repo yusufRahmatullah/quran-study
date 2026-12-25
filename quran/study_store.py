@@ -96,14 +96,23 @@ class StudyStore:
 
     def oaths(self, surah: int, ayah: int) -> list[dict]:
         self._ensure()
-        return [
-            {
-                **self._oaths[oath_id],
-                'tafsir': self._titled(self._oaths[oath_id]['tafsir']),
-                'patterns': [p['text'] for p in self._oath_patterns if oath_id in p['oaths']],
-            }
-            for oath_id in self._oaths_by_ayah.get(f'{surah}:{ayah}', [])
-        ]
+        return [self._oath(i) for i in self._oaths_by_ayah.get(f'{surah}:{ayah}', [])]
+
+    def all_oaths(self) -> dict:
+        """Every oath, and our notes that hold across several of them."""
+        self._ensure()
+        return {
+            'patterns': [p['text'] for p in self._oath_patterns],
+            'oaths': [self._oath(i) for i in self._oaths],
+        }
+
+    def _oath(self, oath_id: str) -> dict:
+        oath = self._oaths[oath_id]
+        return {
+            **oath,
+            'tafsir': self._titled(oath['tafsir']),
+            'patterns': [p['text'] for p in self._oath_patterns if oath_id in p['oaths']],
+        }
 
     def _titled(self, quotes: list[dict]) -> list[dict]:
         titles = {t['id']: t['title'] for t in self._tafsirs or []}

@@ -297,7 +297,7 @@ html, body {
 }
 
 .tab {
-  padding: 0.4rem 0.85rem;
+  padding: 0.4rem 0.6rem;
   border: 1px solid transparent;
   border-radius: 6px;
   background: none;
@@ -2633,6 +2633,7 @@ html, body {
 
 .study-tabs {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 0.4rem;
   margin-bottom: 0.9rem;
@@ -2743,4 +2744,36 @@ html, body {
 
 .study-ours > summary {
   cursor: pointer;
+}
+
+/* Oaths tab */
+.oaths-body {
+  max-width: 52rem;
+}
+
+.oath-group {
+  margin: 0.8rem 0 0;
+  font-size: 1rem;
+}
+
+.oath-row > summary {
+  display: flex;
+  gap: 0.75rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.oath-row > summary:hover {
+  background: var(--panel-2);
+}
+
+.oath-ref {
+  flex: 0 0 5rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.oath-statement {
+  display: block;
+  color: var(--muted);
 }

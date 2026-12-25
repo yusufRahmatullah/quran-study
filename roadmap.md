@@ -14,7 +14,7 @@ Status: `idea` → `in progress` → `done`.
 
 ## Done
 
-- **Map of oaths** — an `Oaths` panel in the Ayah view (also range cards, Export, CLI `findings`, MCP `get_findings`): who swears, by what, and the statement the oath supports. Data: `processed/oaths/`, method from the paper `sumpah-2021`. Not done: a page that lists all oaths by object or topic. Left out: oaths known only from the letter lam (3:186), and reports that someone swore (5:53, 9:42).
+- **Map of oaths** — an `Oaths` panel in the Ayah view (also range cards, Export, CLI `findings`, MCP `get_findings`): who swears, by what, and the statement the oath supports. Data: `processed/oaths/`, method from the paper `sumpah-2021`. The `Oaths` tab lists all of them, grouped by object, statement or speaker (`?view=oaths&by=topic`). Left out: oaths known only from the letter lam (3:186), and reports that someone swore (5:53, 9:42).
 
 - **Study panels** — the Ayah view has three collapsible panels: `Tafsir` (Jalalayn, Al-Muntakhab, Al-Mukhtashar, As-Sa'di), `Word switches` and `Paper findings`. The last two are hidden when the ayah has no data. Panels stay open while moving between ayahs. New endpoint `/api/ayah/{s}/{a}/study`. Range cards have the same panels, Export includes the data, and the CLI (`tafsir`, `findings`) and MCP (`get_tafsir`, `get_findings`) read the same store.
 
