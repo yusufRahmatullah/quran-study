@@ -15,6 +15,8 @@ Status: `idea` → `in progress` → `done`.
 
 ## Done
 
+- **Classical books in word switches** — the 13 switches the four tafsirs did not explain were looked up in four classical books on near-identical ayahs (al-Iskafi, al-Kirmani, Ibn Jama'ah, Zakariyya al-Ansari) and two papers. 12 now have a reason; `jalan-neraka` (4:137 / 4:168) is still open. The 22 `context` switches were not looked up.
+
 - **Map of oaths** — an `Oaths` panel in the Ayah view (also range cards, Export, CLI `findings`, MCP `get_findings`): who swears, by what, and the statement the oath supports. Data: `processed/oaths/`, method from the paper `sumpah-2021`. The `Oaths` tab lists all of them, grouped by object, statement or speaker (`?view=oaths&by=topic`). Left out: oaths known only from the letter lam (3:186), and reports that someone swore (5:53, 9:42).
 
 - **Study panels** — the Ayah view has three collapsible panels: `Tafsir` (Jalalayn, Al-Muntakhab, Al-Mukhtashar, As-Sa'di), `Word switches` and `Paper findings`. The last two are hidden when the ayah has no data. Panels stay open while moving between ayahs. New endpoint `/api/ayah/{s}/{a}/study`. Range cards have the same panels, Export includes the data, and the CLI (`tafsir`, `findings`) and MCP (`get_tafsir`, `get_findings`) read the same store.

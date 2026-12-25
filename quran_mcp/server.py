@@ -227,7 +227,7 @@ def get_tafsir(ref: str, source: TafsirSource = "all") -> dict[str, Any]:
 
 @mcp.tool()
 def get_findings(ref: str) -> dict[str, Any]:
-    """Paper findings, word switches (near-identical ayahs that differ in one word) and oaths (what is sworn by, and the statement it supports) for one ayah. Paper claims are the authors' opinions, not a consensus. review_notes, comparisons, reading, patterns and an oath's topic are this project's own notes: never present them as tafsir. Most ayahs have none."""
+    """Paper findings, word switches (near-identical ayahs that differ in one word) and oaths (what is sworn by, and the statement it supports) for one ayah. Paper claims are the authors' opinions, not a consensus. books holds our summaries of classical books, each with its Arabic quote. review_notes, comparisons, reading, patterns and an oath's topic are this project's own notes: never present them as tafsir. Most ayahs have none."""
     surah, ayah = _require_ayah(ref)
     return {"ref": f"{surah}:{ayah}", **_study_store().findings(surah, ayah)}
 

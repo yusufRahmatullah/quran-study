@@ -181,14 +181,17 @@ directory: `processed/switches/`
 Ayahs that share a phrase but differ in one word (`يَعْقِلُونَ` / `يَعْلَمُونَ` in 2:170 / 5:104), or swap the order of two. Method from the paper `iltifat-2020`. Candidates came from a root comparison over the whole corpus, then were picked by hand, so the list is not complete.
 
 files:
-- `switches.json` — source of truth, edit this one. `switches[]`:
+- `switches.json` — source of truth, edit this one
+- `books[]` — classical books on near-identical ayahs (*mutasyabih lafzhi*): al-Iskafi, al-Kirmani, Ibn Jama'ah, Zakariyya al-Ansari
+- `switches[]`:
   - `kind` — `word` (one word replaced) or `order` (two words swapped)
   - `ayahs[]` — `ref` and `words[]` (`pos` as in `wbw.json`, `text`, `root`)
   - `observation` — what the text shows, no reason given
   - `tafsir[]` — verbatim `quote` with tafsir `id` and `ayah`
+  - `books[]` — what a classical book says: `text` (own-words summary, Indonesian), `quote` (verbatim Arabic), `page` of the edition named in `books[]`. Only switches the tafsirs left unexplained were looked up. The books are not stored, so `build_switches.py` cannot check these quotes
   - `papers` — claim ids from `processed/papers/`
   - `reading` — our own reading of the evidence, not a tafsir
-  - `status` — `explained` (a tafsir gives a reason for the word), `context` (a tafsir shows what differs between the ayahs, not why the word changes), `open` (the four tafsirs do not explain it)
+  - `status` — `explained` (a tafsir or classical book gives a reason for the word), `context` (a tafsir shows what differs between the ayahs, not why the word changes), `open` (neither the tafsirs nor the books explain it)
 - `by_ayah.json` — `"surah:ayah"` → switch ids. Built by `scripts/build_switches.py`
 
 ## Oaths
@@ -320,7 +323,7 @@ Validate ayah refs and claim ids in `processed/papers/papers.json`, then produce
 Run after editing `papers.json`. Requires `ayah.json`.
 
 ## build_switches.py
-Check word positions, tafsir quotes and paper claim ids in `processed/switches/switches.json`, then produce `by_ayah.json`.
+Check word positions, tafsir quotes, and paper claim and book ids in `processed/switches/switches.json`, then produce `by_ayah.json`.
 Run after editing `switches.json`, or after `fetch_tafsir.py` or `build_papers.py` changes the data it quotes. Requires `corpus/tokens.json`, `processed/tafsir/` and `papers/papers.json`.
 
 ## build_oaths.py

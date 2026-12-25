@@ -136,7 +136,7 @@ The xref covers **explicit citations only** (`Qs. Al Baqarah: 187`, `surat Al-Ba
 |------|----------|
 | `tafsir/{jalalayn,muntakhab,mukhtashar,saadi}.json` | Tafsir text, read through `by_ayah` (~18 MB) |
 | `papers/papers.json`, `papers/by_ayah.json` | Paper claims, our notes and comparisons |
-| `switches/switches.json`, `switches/by_ayah.json` | Ayahs that share a phrase but differ in a word |
+| `switches/switches.json`, `switches/by_ayah.json` | Ayahs that share a phrase but differ in a word, with reasons from tafsirs, classical books and papers |
 | `oaths/oaths.json`, `oaths/by_ayah.json` | Every oath: what is sworn by, and the statement it supports |
 
 All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/build_papers.py`, `scripts/build_switches.py`, `scripts/build_oaths.py`. Text that is ours (`review_notes`, `comparisons`, `reading`, `patterns`) is always labelled "Our …" in the UI, apart from what a tafsir or paper says. Tafsir text is shown unchanged, with source and version (QuranEnc terms, see `NOTICE`).

@@ -1,4 +1,42 @@
 {
+ "books": [
+  {
+   "id": "iskafi",
+   "title": "Durrat al-Tanzil wa Ghurrat al-Ta'wil",
+   "title_ar": "درة التنزيل وغرة التأويل",
+   "author": "al-Khathib al-Iskafi",
+   "died": "420 H",
+   "edition": "ed. Muhammad Mustafa Aydin, Universitas Umm al-Qura, 1422 H / 2001",
+   "url": "https://shamela.ws/book/1340"
+  },
+  {
+   "id": "kirmani",
+   "title": "Asrar al-Tikrar fi al-Qur'an (al-Burhan)",
+   "title_ar": "أسرار التكرار في القرآن",
+   "author": "al-Kirmani",
+   "died": "± 505 H",
+   "edition": "ed. Abd al-Qadir Ahmad Atha, Dar al-Fadhilah",
+   "url": "https://shamela.ws/book/3580"
+  },
+  {
+   "id": "ibn-jamaah",
+   "title": "Kasyf al-Ma'ani fi al-Mutasyabih min al-Matsani",
+   "title_ar": "كشف المعانى فى المتشابه من المثانى",
+   "author": "Ibn Jama'ah",
+   "died": "733 H",
+   "edition": "ed. Abd al-Jawwad Khalaf, Dar al-Wafa', 1410 H / 1990",
+   "url": "https://shamela.ws/book/1403"
+  },
+  {
+   "id": "ansari",
+   "title": "Fath al-Rahman bi Kasyf Ma Yaltabis fi al-Qur'an",
+   "title_ar": "فتح الرحمن بكشف ما يلتبس في القرآن",
+   "author": "Zakariyya al-Ansari",
+   "died": "926 H",
+   "edition": "ed. Muhammad Ali al-Shabuni, Dar al-Qur'an al-Karim, 1403 H / 1983",
+   "url": "https://shamela.ws/book/9086"
+  }
+ ],
  "switches": [
   {
    "id": "malam-siang",
@@ -550,10 +588,18 @@
     }
    ],
    "observation": "Pertanyaan Maryam yang sama memakai ولد (anak) di 3:47 dan غلام (anak laki-laki) di 19:20. Di 19:19, tepat sebelumnya, utusan itu menyebut غلاما زكيا.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [],
    "papers": [],
-   "reading": "Di surah Maryam, ia mengulang kata yang baru saja ia dengar."
+   "books": [
+    {
+     "id": "kirmani",
+     "page": 89,
+     "quote": "لأن في هذه السورة تقدم ذكر المسيح وهو ولدها وفي مريم تقدم ذكر الغلام",
+     "text": "Di Ali 'Imran yang disebut lebih dulu adalah Al-Masih, dan ia anaknya, jadi katanya ولد. Di surah Maryam yang disebut lebih dulu adalah غلاما زكيا, jadi katanya غلام."
+    }
+   ],
+   "reading": "Kata Maryam mengikuti kabar yang baru ia dengar. Ibn Jama'ah dan al-Ansari memberi alasan yang sama untuk 19:20."
   },
   {
    "id": "nuh-hud",
@@ -674,7 +720,7 @@
     }
    ],
    "papers": [],
-   "reading": "Kata طريق menyambungkan 4:168 ke 4:169: tidak ada jalan, kecuali jalan ke Jahanam. Sambungan ini pengamatan kami."
+   "reading": "Kata طريق menyambungkan 4:168 ke 4:169: tidak ada jalan, kecuali jalan ke Jahanam. Sambungan ini pengamatan kami. Empat kitab mutasyabih yang kami cek juga tidak membahas pasangan ini."
   },
   {
    "id": "leluhur",
@@ -791,7 +837,7 @@
     }
    ],
    "observation": "Sumpah kelima suami memakai لعنت الله (laknat), sumpah kelima istri memakai غضب الله (murka). Terjemahan Indonesia menulis \"laknat\" di keduanya.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "mukhtashar",
@@ -805,7 +851,21 @@
     }
    ],
    "papers": [],
-   "reading": "Al-Mukhtashar dan As-Sa'di menjaga bedanya, Al-Muntakhab dan Jalalayn versi Indonesia tidak. Kenapa katanya berbeda belum dijelaskan."
+   "books": [
+    {
+     "id": "ibn-jamaah",
+     "page": 271,
+     "quote": "لأن الغضب أشد من اللعن لأنه مقدمة الانتقام، واللعن: الإبعاد المجرد",
+     "text": "Ada dua kemungkinan. Pertama, variasi supaya tidak berulang. Kedua, murka lebih berat daripada laknat: murka adalah awal pembalasan, sedangkan laknat hanya menjauhkan."
+    },
+    {
+     "id": "ibn-jamaah",
+     "page": 271,
+     "quote": "وخصها بذلك لاحتمال كذبها لقلة عقلها ودينها.",
+     "text": "Menurutnya kata yang lebih berat dipakai untuk istri karena istri mungkin berdusta, dengan alasan akal dan agamanya kurang."
+    }
+   ],
+   "reading": "Al-Mukhtashar dan As-Sa'di menjaga beda kata ini, tetapi tidak menjelaskan bobotnya. Alasan soal akal dan agama istri adalah penilaian Ibn Jama'ah, bukan isi ayat. Ayatnya memberi suami dan istri jumlah sumpah yang sama."
   },
   {
    "id": "jaga-salat",
@@ -1260,7 +1320,7 @@
     }
    ],
    "observation": "Leluhur mereka لا يعقلون شيئا di 2:170 dan لا يعلمون شيئا di 5:104. Terjemahan Indonesia menulis \"tidak mengetahui\" di keduanya.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "saadi",
@@ -1268,8 +1328,31 @@
      "quote": "artinya mereka tidak memiliki sedikit pun akal, ilmu, dan petunjuk."
     }
    ],
-   "papers": [],
-   "reading": "As-Sa'di di 5:104 menyebut akal dan ilmu sekaligus, jadi ia tidak memisahkan keduanya. Di 5:104 kaum itu bilang \"cukuplah bagi kami\", di 2:170 \"kami hanya mengikuti\"."
+   "papers": [
+    "mutasyabih-2020#5",
+    "mutasyabih-2020#6"
+   ],
+   "books": [
+    {
+     "id": "iskafi",
+     "page": 314,
+     "quote": "فنفى ما ادعوه بعينه وهو العلم",
+     "text": "Di 5:104 mereka berkata حسبنا (cukuplah bagi kami), artinya mengaku punya ilmu yang pasti. Karena itu yang dibantah persis pengakuan itu: ilmunya."
+    },
+    {
+     "id": "iskafi",
+     "page": 315,
+     "quote": "فاكتفى بنفي أدنى منازل العلم",
+     "text": "Di 2:170 mereka tidak mengaku begitu, jadi cukup tingkat yang lebih rendah yang dibantah, yaitu akal."
+    },
+    {
+     "id": "ibn-jamaah",
+     "page": 110,
+     "quote": "والتحليل والتحريم من باب العلم والنقل.",
+     "text": "2:170 datang setelah penyembahan berhala, yang ditolak akal sehat. 5:104 datang setelah urusan halal dan haram, yang harus berdasar ilmu."
+    }
+   ],
+   "reading": "Dua alasan ini tidak bertentangan. Yang satu melihat ucapan kaum itu, yang lain melihat topik ayat-ayat sebelumnya. Di dua-duanya, bantahan disesuaikan dengan apa yang sedang dibantah."
   },
   {
    "id": "mendapati-leluhur",
@@ -1297,10 +1380,26 @@
     }
    ],
    "observation": "Kalimat \"kami mengikuti apa yang kami dapati dari leluhur kami\" memakai ألفينا di 2:170 dan وجدنا di 31:21. Akar لفو hanya muncul tiga kali di Quran (2:170, 12:25, 37:69).",
-   "status": "open",
+   "status": "explained",
    "tafsir": [],
-   "papers": [],
-   "reading": "Keempat tafsir memberi arti yang sama untuk dua kata ini."
+   "papers": [
+    "mutasyabih-2020#4"
+   ],
+   "books": [
+    {
+     "id": "iskafi",
+     "page": 312,
+     "quote": "فكان في الموضع الأول استعمال اللفظ الأخص أولى",
+     "text": "ألفى hanya punya satu pemakaian: mendapati sesuatu dalam keadaan tertentu. وجد lebih umum, misalnya juga untuk menemukan barang hilang. Kata yang lebih khusus dipakai di tempat pertama."
+    },
+    {
+     "id": "ibn-jamaah",
+     "page": 109,
+     "quote": "فمعناهما واحد واختلاف لفظهما للتفنن فى الفصاحة والإعجاز",
+     "text": "Artinya sama. Katanya berbeda sebagai variasi gaya bahasa."
+    }
+   ],
+   "reading": "Para ulama tidak sepakat. Ibn Jama'ah melihat variasi saja, sama seperti keempat tafsir. Al-Iskafi dan Ibn al-Zubayr melihat beda makna, dengan alasan yang berlainan."
   },
   {
    "id": "sembelih-bunuh",
@@ -1328,7 +1427,7 @@
     }
    ],
    "observation": "Kekejaman Fir'aun kepada anak laki-laki disebut يذبحون (menyembelih) di 2:49 dan يقتلون (membunuh) di 7:141.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "saadi",
@@ -1337,7 +1436,21 @@
     }
    ],
    "papers": [],
-   "reading": "As-Sa'di menjelaskan \"membunuh\" di 7:141 dengan \"menyembelih\", jadi kejadiannya dianggap sama. Kenapa kata yang lebih umum dipakai di sana belum dijelaskan."
+   "books": [
+    {
+     "id": "ibn-jamaah",
+     "page": 95,
+     "quote": "وخص الذبح بالذكر لعظم وقعه عند الأبوين، ولأنه أشد على النفوس.",
+     "text": "Penyembelihan disebut khusus karena paling memukul orang tua dan paling berat bagi jiwa."
+    },
+    {
+     "id": "ibn-jamaah",
+     "page": 96,
+     "quote": "هو في تنوع الألفاظ",
+     "text": "يقتلون di 7:141 adalah variasi kata."
+    }
+   ],
+   "reading": "As-Sa'di menjelaskan \"membunuh\" di 7:141 dengan \"menyembelih\", jadi kejadiannya sama. Yang punya alasan makna adalah kata \"menyembelih\". Kata \"membunuh\" hanya dianggap variasi. Al-Iskafi, al-Kirmani, dan al-Ansari membahas hal lain di ayat ini, yaitu huruf و di 14:6."
   },
   {
    "id": "pasangan-adam",
@@ -1365,7 +1478,7 @@
     }
    ],
    "observation": "Pasangan dari jiwa yang satu itu خلق (diciptakan) di 4:1 dan جعل (dijadikan) di 7:189. 7:189 langsung menyebut tujuannya: ليسكن إليها. Terjemahan Indonesia menulis \"menciptakan\" di keduanya.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "jalalayn",
@@ -1374,7 +1487,15 @@
     }
    ],
    "papers": [],
-   "reading": "Jalalayn menyamakan keduanya. جعل di sini diikuti tujuan (agar tenang), sedangkan 4:1 diikuti kelanjutan penciptaan (menyebarkan laki-laki dan perempuan)."
+   "books": [
+    {
+     "id": "ibn-jamaah",
+     "page": 136,
+     "quote": "لأن الجعل لا يلزم منه الخلق، فمعناه: جعل من جنسها زوجها.",
+     "text": "4:1 bicara Adam dan Hawa, dan Hawa diciptakan dari Adam. 7:189, menurut satu pendapat, bicara Qushay atau orang musyrik lain, yang istrinya tidak diciptakan darinya. جعل tidak harus berarti menciptakan, jadi artinya: menjadikan pasangan dari jenisnya."
+    }
+   ],
+   "reading": "Alasan ini bergantung pada siapa yang dibicarakan 7:189. Jalalayn, Al-Mukhtashar, dan As-Sa'di membacanya sebagai Adam dan Hawa, jadi bagi mereka kedua kata itu semakna. Al-Muntakhab lebih dekat ke Ibn Jama'ah: istri dijadikan \"dari jenis\" jiwa itu."
   },
   {
    "id": "dusta-ingkar",
@@ -1402,7 +1523,7 @@
     }
    ],
    "observation": "Kebiasaan kaum Fir'aun terhadap ayat-ayat Allah: كذبوا (mendustakan) di 3:11 dan كفروا (mengingkari) di 8:52.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "saadi",
@@ -1411,7 +1532,21 @@
     }
    ],
    "papers": [],
-   "reading": "As-Sa'di menjelaskan 8:52 dengan kata \"mendustakan\" juga, jadi keduanya dianggap semakna."
+   "books": [
+    {
+     "id": "iskafi",
+     "page": 369,
+     "quote": "فأخبر عن أعظم ما ارتكبوه، وهو الكفر",
+     "text": "8:52 menyebut dosa mereka yang paling besar, yaitu kufur. Nama \"Allah\" di ayat itu berarti Yang berhak disembah, dan menyembah adalah lawan dari kufur."
+    },
+    {
+     "id": "ansari",
+     "page": 80,
+     "quote": "تفننا، جريا على عادة العرب في تفننهم",
+     "text": "Bedanya hanya variasi, seperti kebiasaan orang Arab dalam berbicara."
+    }
+   ],
+   "reading": "As-Sa'di menjelaskan 8:52 dengan \"mendustakan\" juga, jadi ia searah dengan al-Ansari. Al-Iskafi memasangkan kata kerja dengan nama Tuhan: كفروا dengan \"ayat-ayat Allah\" di 8:52, كذبوا dengan \"ayat-ayat Tuhan mereka\" di 8:54. Catatan: al-Ansari menulis كفروا ada di akhir Al-Anfal, padahal ada di 8:52, sebelum 8:54."
   },
   {
    "id": "timpa-kehendak",
@@ -1439,7 +1574,7 @@
     }
    ],
    "observation": "Bagian tentang mudarat sama persis. Bagian tentang kebaikan berbeda: يمسسك بخير (menyentuhmu) di 6:17 dan يردك بخير (menghendaki bagimu) di 10:107.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "jalalayn",
@@ -1448,7 +1583,27 @@
     }
    ],
    "papers": [],
-   "reading": "Di 10:107, kebaikan yang baru dikehendaki pun tidak bisa ditolak siapa pun. Bedanya dengan 6:17 belum dijelaskan."
+   "books": [
+    {
+     "id": "ibn-jamaah",
+     "page": 157,
+     "quote": "وآية يونس: حالة إرادة الخير قبل نيله",
+     "text": "6:17 bicara saat kebaikan sudah sampai, jadi memakai \"menyentuh\". 10:107 bicara saat kebaikan baru dikehendaki, jadi penutupnya: tidak ada yang bisa menolak karunia-Nya."
+    },
+    {
+     "id": "iskafi",
+     "page": 496,
+     "quote": "وأما الآية الثانية ففيها نفي أن يغالبه مغالب، ويمنعه عما يريد فعله مانع",
+     "text": "6:17 menyatakan bahwa Allah berkuasa atas mudarat dan manfaat. 10:107 naik satu tingkat: tidak ada yang bisa menghalangi kehendak-Nya."
+    },
+    {
+     "id": "ansari",
+     "page": 256,
+     "quote": "فأوجز الكلام بأن ذكر المس في أحدهما، والإرادة في الآخر، ليدل بما ذكر على ما لم يذكر",
+     "text": "10:107 meringkas. \"Menyentuh\" disebut untuk mudarat dan \"menghendaki\" untuk kebaikan, tetapi keduanya berlaku untuk dua-duanya."
+    }
+   ],
+   "reading": "Penutup ayat mendukung Ibn Jama'ah dan al-Iskafi: \"menyentuh\" berpasangan dengan \"Mahakuasa atas segala sesuatu\", \"menghendaki\" berpasangan dengan \"tidak ada yang bisa menolak\". Kalau digabung, kebaikan itu aman sejak dikehendaki sampai diterima."
   },
   {
    "id": "buruk-usaha-amal",
@@ -1476,7 +1631,7 @@
     }
    ],
    "observation": "Keburukan yang tampak di akhirat adalah akibat apa yang mereka كسبوا (usahakan) di 39:48 dan عملوا (kerjakan) di 45:33.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "saadi",
@@ -1490,7 +1645,15 @@
     }
    ],
    "papers": [],
-   "reading": "Tafsir memberi arti yang sama untuk kedua ayat."
+   "books": [
+    {
+     "id": "kirmani",
+     "page": 218,
+     "quote": "لأن ما كسبوا في هذه السورة وقع بين ألفاظ الكسب",
+     "text": "Setiap surah memakai kata yang sudah ada di sekitarnya: \"usaha\" di Az-Zumar dan \"amal\" di Al-Jatsiyah."
+    }
+   ],
+   "reading": "Corpus mendukung alasan ini. Akar كسب ada di 39:24, 39:50, dan 39:51, sedangkan akar عمل ada di 45:28, 45:29, dan 45:30. Al-Iskafi dan al-Ansari memberi alasan yang sama. Jadi bedanya soal keserasian surah, bukan beda arti."
   },
   {
    "id": "duga-kira",
@@ -1659,10 +1822,30 @@
     }
    ],
    "observation": "Urutannya terbalik: mengampuni lalu menyiksa di 2:284, menyiksa lalu mengampuni di 5:40. Dari enam ayat dengan pasangan \"siapa yang Dia kehendaki\" ini, empat mendahulukan ampunan (2:284, 3:129, 5:18, 48:14). Dua mendahulukan siksa (5:40, dan 29:21 yang memakai \"merahmati\"). 5:40 datang setelah hukuman pencuri di 5:38 dan tobatnya di 5:39.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [],
    "papers": [],
-   "reading": "Urutan di 5:40 sama dengan urutan dua ayat sebelumnya: hukuman dulu, baru tobat dan ampunan."
+   "books": [
+    {
+     "id": "kirmani",
+     "page": 87,
+     "quote": "لأنها نزلت بعدها في حق السارق والسارقة وعذابهما يقع في الدنيا",
+     "text": "5:40 mendahulukan siksa karena turun tentang pencuri, yang hukumannya terjadi di dunia."
+    },
+    {
+     "id": "ibn-jamaah",
+     "page": 123,
+     "quote": "جاءت ترغيبا في المسارعة إلى طلب المغفرة، وإشارة إلى سعة مغفرته ورحمته.",
+     "text": "2:284 dan ayat-ayat lain mendahulukan ampunan supaya orang bersegera meminta ampun, dan untuk menunjukkan luasnya rahmat Allah."
+    },
+    {
+     "id": "kirmani",
+     "page": 198,
+     "quote": "لأن إبراهيم خاطب به نمروذ وأصحابه وأن العذاب وقع بهم في الدنيا",
+     "text": "29:21 juga mendahulukan siksa, karena Ibrahim mengucapkannya kepada Namrud dan pengikutnya, yang disiksa di dunia."
+    }
+   ],
+   "reading": "Ampunan didahulukan sebagai urutan biasa. Dua pengecualiannya, 5:40 dan 29:21, sama-sama dijelaskan dengan hukuman yang terjadi di dunia. Ayat 29:21 sendiri tidak menyebut nama Namrud."
   },
   {
    "id": "syafaat-tebusan",
@@ -1700,7 +1883,7 @@
     }
    ],
    "observation": "Peringatan yang sama kepada Bani Israil, tetapi urutannya terbalik: syafaat lalu tebusan di 2:48, tebusan lalu syafaat di 2:123. Kata kerjanya juga berganti: di 2:48 syafaat tidak diterima, di 2:123 syafaat tidak bermanfaat.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "saadi",
@@ -1708,8 +1891,31 @@
      "quote": "Tafsir ayat telah dijelaskan di atas."
     }
    ],
-   "papers": [],
-   "reading": "Dengan dua urutan itu, syafaat dan tebusan sama-sama pernah disebut lebih dulu. Alasannya belum dijelaskan; As-Sa'di hanya merujuk ke penjelasan sebelumnya."
+   "papers": [
+    "mutasyabih-2023#5",
+    "mutasyabih-2023#6"
+   ],
+   "books": [
+    {
+     "id": "kirmani",
+     "page": 72,
+     "quote": "لطمع من زعم أن آباءهم تشفع لهم وأن الأصنام شفعاؤهم عند الله",
+     "text": "2:48 mendahulukan syafaat untuk memutus harapan orang yang mengira leluhur dan berhala akan memberi mereka syafaat."
+    },
+    {
+     "id": "ibn-jamaah",
+     "page": 95,
+     "quote": "لأن الشفاعة إنما تقبل من الشافع، وإنما تنفع المشفوع له.",
+     "text": "منها di 2:48 menunjuk jiwa yang menolong, jadi syafaatnya \"tidak diterima\". Di 2:123 منها menunjuk jiwa yang bersalah, jadi syafaat \"tidak bermanfaat\" baginya."
+    },
+    {
+     "id": "iskafi",
+     "page": 227,
+     "quote": "لم يبق بعدهما إلا فداء الشيء بمثله",
+     "text": "Urutan 2:48 mengikuti cara orang menyelamatkan kerabatnya: membela, lalu memohon, dan terakhir menebus."
+    }
+   ],
+   "reading": "Penjelasan Ibn Jama'ah paling lengkap, karena ia juga menjawab kenapa kata kerjanya berganti. Kalau dua ayat digabung, dua pihak sama-sama tertutup jalannya: yang mau menolong dan yang mau ditolong."
   },
   {
    "id": "mudarat-manfaat",
@@ -1747,7 +1953,7 @@
     }
    ],
    "observation": "Sembahan selain Allah \"tidak memberi mudarat dan tidak memberi manfaat\" di 10:18, dan urutan sebaliknya di 25:55. Di 17 ayat yang memuat kedua akar ini, sembilan mendahulukan mudarat dan delapan mendahulukan manfaat.",
-   "status": "open",
+   "status": "explained",
    "tafsir": [
     {
      "id": "jalalayn",
@@ -1756,7 +1962,27 @@
     }
    ],
    "papers": [],
-   "reading": "Tidak ada urutan yang baku di Quran, jadi pilihan urutan perlu dilihat per ayat. Tafsir belum membahasnya."
+   "books": [
+    {
+     "id": "iskafi",
+     "page": 733,
+     "quote": "لأن العبادة تقام للمعبود خوفا من العقاب أولا، ثم رجاء للثواب ثانيا",
+     "text": "Orang menyembah karena takut hukuman dulu, baru berharap pahala. Di 10:15 Nabi baru saja berkata \"aku takut azab\", jadi 10:18 mendahulukan mudarat."
+    },
+    {
+     "id": "iskafi",
+     "page": 734,
+     "quote": "وصلة النسب أفضل من صلة المصاهرة، كما أن العذب من الماء أفضل من الملح",
+     "text": "Ayat-ayat sebelum 25:55 menyebut yang lebih baik lebih dulu: air tawar lalu air asin, nasab lalu hubungan pernikahan. Karena itu manfaat juga disebut lebih dulu."
+    },
+    {
+     "id": "kirmani",
+     "page": 130,
+     "quote": "وحيث تقدم النفع على الضر تقدم لسابقة لفظ تضمن نفعا وذلك في ثمانية مواضع",
+     "text": "Mudarat lebih dulu adalah urutan asal. Manfaat didahulukan di delapan tempat, selalu karena ayat sebelumnya sudah menyebut hal yang bermanfaat."
+    }
+   ],
+   "reading": "Hitungan al-Kirmani cocok dengan corpus. Delapan tempatnya sama persis: 6:71, 7:188, 10:106, 13:16, 21:66, 25:55, 26:73, dan 34:42. Tetapi yang mendahulukan mudarat hanya sembilan ayat, jadi \"urutan asal\" bertumpu pada alasan makna, bukan pada jumlah."
   },
   {
    "id": "adil-karena-allah",

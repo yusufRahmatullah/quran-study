@@ -408,9 +408,9 @@ function renderStudyTafsir(box) {
 }
 
 const SWITCH_STATUS = {
-  explained: 'A tafsir explains the word',
+  explained: 'A tafsir or book explains the word',
   context: 'Tafsir gives context only',
-  open: 'Not explained by the four tafsirs',
+  open: 'Not explained by the tafsirs or books we checked',
 };
 
 function switchHtml(s) {
@@ -424,6 +424,7 @@ function switchHtml(s) {
   }).join('');
   const quotes = [
     ...s.tafsir.map(quoteHtml),
+    ...s.books.map(bookHtml),
     ...s.papers.map((c) => `<li>${studyText(c.text)} <span class="muted">— paper: ${paperLink(c.paper)}, PDF p. ${c.pdf_page}</span></li>`),
   ].join('');
   return `<article class="study-card">
@@ -437,6 +438,11 @@ function switchHtml(s) {
 
 function quoteHtml(t) {
   return `<li>“${studyText(t.quote)}” <span class="muted">— ${escapeHtml(t.title)}, ${t.ayah}</span></li>`;
+}
+
+function bookHtml(b) {
+  return `<li>${studyText(b.text)} <span class="muted">— classical book: <a href="${escapeHtml(b.book.url)}" target="_blank" rel="noopener">${escapeHtml(b.book.author)} (d. ${escapeHtml(b.book.died)})</a>, p. ${b.page}</span>
+    <p class="muted">“${studyText(b.quote)}”</p></li>`;
 }
 
 const OATH_SPEAKERS = { allah: 'Allah', prophet: 'The Prophet, told to by Allah,' };

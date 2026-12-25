@@ -244,6 +244,7 @@ def format_findings(surah: int, ayah: int, data: dict) -> str:
             lines.append(f"  {a['ref']}  {words}")
         lines.append(f"  {s['observation']}")
         lines += [f"  - \"{t['quote']}\" ({t['title']}, {t['ayah']})" for t in s['tafsir']]
+        lines += [f"  - {b['text']} \"{b['quote']}\" ({b['book']['author']}, {b['book']['title']}, p. {b['page']})" for b in s['books']]
         lines += [f"  - {c['text']} (paper {c['id']}, PDF p. {c['pdf_page']})" for c in s['papers']]
         lines.append(f"  Our reading, not a tafsir: {s['reading']}")
     for o in data['oaths']:

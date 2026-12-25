@@ -35,6 +35,7 @@ class StudyStore:
         self._comparisons: list[dict] = []
         self._switches: dict[str, dict] = {}
         self._switches_by_ayah: dict[str, list[str]] = {}
+        self._books: dict[str, dict] = {}
         self._oaths: dict[str, dict] = {}
         self._oaths_by_ayah: dict[str, list[str]] = {}
         self._oath_patterns: list[dict] = []
@@ -49,7 +50,9 @@ class StudyStore:
                 self._claims[claim['id']] = {**claim, 'paper': meta}
         self._comparisons = papers['comparisons']
         self._claims_by_ayah = _load('papers/by_ayah.json')
-        self._switches = {s['id']: s for s in _load('switches/switches.json')['switches']}
+        switches = _load('switches/switches.json')
+        self._switches = {s['id']: s for s in switches['switches']}
+        self._books = {b['id']: b for b in switches['books']}
         self._switches_by_ayah = _load('switches/by_ayah.json')
         oaths = _load('oaths/oaths.json')
         self._oaths = {o['id']: o for o in oaths['oaths']}
@@ -127,6 +130,7 @@ class StudyStore:
                 **s,
                 'ayahs': [self._excerpt(a) for a in s['ayahs']],
                 'tafsir': self._titled(s['tafsir']),
+                'books': [{**b, 'book': self._books[b['id']]} for b in s.get('books', [])],
                 'papers': [self._claims[c] for c in s['papers']],
             })
         return out

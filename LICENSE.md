@@ -11,6 +11,7 @@ have different licenses.
 | Al-Mukhtashar, Tafsir As-Sa'di (QuranEnc.com) | Free to re-publish unmodified, with source and version |
 | Morphology (Quranic Arabic Corpus) | GNU GPL |
 | Hadith | MIT |
+| Classical book quotations (OpenITI) | Own-words summaries with short quotations; source corpus is CC BY-NC-SA 4.0 |
 | Paper analyses | Own-words summaries with short quotations; each paper keeps its own license |
 
 The MIT license covers the code only. Because of the Tanzil translations and

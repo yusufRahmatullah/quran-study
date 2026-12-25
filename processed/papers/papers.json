@@ -1985,6 +1985,212 @@
     "Rujukan tentang nikmat pendengaran dan penglihatan (PDF p14, catatan 31) ditulis 32:19, seharusnya 32:9.",
     "Penomoran ayat kita mengikuti mushaf dengan basmalah sebagai ayat 1. Paper ini menyebut al-hamdu lillah sebagai ayat pertama."
    ]
+  },
+  {
+   "id": "mutasyabih-2020",
+   "title": "Lafzî Müteşâbih Âyetlerdeki Anlam Farklılığı",
+   "authors": [
+    "Haşim Özdaş"
+   ],
+   "year": 2020,
+   "journal": "Eskişehir Osmangazi Üniversitesi İlahiyat Fakültesi Dergisi",
+   "issue": "7(13)",
+   "doi": "10.5281/zenodo.4021450",
+   "url": "https://doi.org/10.5281/zenodo.4021450",
+   "license": null,
+   "lang": "tr",
+   "roots": [
+    "سحر",
+    "ءمن",
+    "لفو",
+    "وجد",
+    "عقل",
+    "علم"
+   ],
+   "method": "Perbandingan kitab-kitab mutasyabih lafzhi",
+   "question": "Apa beda makna di antara ayat-ayat yang redaksinya mirip?",
+   "claims": [
+    {
+     "id": "mutasyabih-2020#1",
+     "text": "Ucapan \"ini benar-benar tukang sihir yang pandai\" milik para pembesar di 7:109, tetapi milik Fir'aun di 26:34. Menurut penulis, Fir'aun mengatakannya lebih dulu, lalu para pembesar mengulangnya. Pertanyaan \"apa saran kalian?\" di kedua surah tetap ucapan Fir'aun.",
+     "pdf_page": 23,
+     "quote": "daha sonraları Firavun’un çevresindekiler tarafından da söylenmiştir",
+     "ayahs": [
+      "7:109-110",
+      "26:34-35"
+     ]
+    },
+    {
+     "id": "mutasyabih-2020#2",
+     "text": "Nama Fir'aun disebut di 7:123, tetapi tidak di 20:71 dan 26:49. Dalam kisah Al-A'raf yang banyak bicara adalah para pembesar, jadi namanya disebut supaya jelas siapa yang berkata.",
+     "pdf_page": 24,
+     "quote": "fail konumundaki",
+     "ayahs": [
+      "7:123",
+      "20:71",
+      "26:49"
+     ],
+     "attributed_to": "al-Iskafi dan Ibn al-Zubayr"
+    },
+    {
+     "id": "mutasyabih-2020#3",
+     "text": "آمنتم به di 7:123 berarti beriman kepada Allah, karena sebelumnya para penyihir berkata \"kami beriman kepada Tuhan semesta alam\". آمنتم له di 20:71 dan 26:49 menunjuk Musa.",
+     "pdf_page": 25,
+     "quote": "hâ zamiri Yüce Allah’a; diğer iki âyette ise Hz. Mûsâ’ya râcidir",
+     "ayahs": [
+      "7:121-123",
+      "20:71",
+      "26:49"
+     ],
+     "attributed_to": "al-Iskafi"
+    },
+    {
+     "id": "mutasyabih-2020#4",
+     "text": "Sebelum 2:170 ada larangan mengikuti setan, dan itu tidak berdasar pada ilmu. Karena itu dipakai ألفينا, yang hanya berarti \"mendapati\". Sebelum 31:21 ada kata علم, jadi dipakai وجدنا, yang juga bisa berarti \"mengetahui\".",
+     "pdf_page": 28,
+     "quote": "şeytana uyan insanların gerçeklere sırt çevirip atalarının izinden gitmeleri",
+     "ayahs": [
+      "2:168-170",
+      "31:20-21"
+     ],
+     "attributed_to": "Ibn al-Zubayr"
+    },
+    {
+     "id": "mutasyabih-2020#5",
+     "text": "Di 5:104 mereka berkata \"cukuplah bagi kami\", artinya merasa sangat yakin, dan keyakinan seperti itu butuh ilmu. Karena itu yang dibantah adalah ilmunya. Di 2:170 mereka tidak mengaku begitu, jadi yang dibantah akalnya.",
+     "pdf_page": 29,
+     "quote": "son derece emin olduklarını göstermektedir. Bu da ancak bilgiye dayalı olur",
+     "ayahs": [
+      "2:170",
+      "5:104"
+     ],
+     "attributed_to": "al-Iskafi"
+    },
+    {
+     "id": "mutasyabih-2020#6",
+     "text": "2:170 melanjutkan ayat tentang tandingan bagi Allah, yang ditolak akal. 5:104 melanjutkan ayat tentang halal dan haram, yang harus berdasar ilmu.",
+     "pdf_page": 29,
+     "quote": "bilgi ve nakle dayalı olması gereken helal ve haram kılmadır",
+     "ayahs": [
+      "2:165",
+      "2:170",
+      "5:87",
+      "5:103-104"
+     ],
+     "attributed_to": "Ibn Jama'ah"
+    }
+   ],
+   "review_notes": [
+    "Paper ini menulis \"Bütün hakları saklıdır\" (semua hak dilindungi). Kami hanya menyimpan ringkasan dan kutipan pendek.",
+    "Paper menyebut Fir'aun tidak dibicarakan di 7:109-122 kecuali di ayat 114 (PDF p24). Di corpus, nama Fir'aun ada di 7:109 dan 7:113. Alasannya tetap masuk akal kalau maksudnya \"tidak menjadi pembicara\".",
+    "Alasan untuk 2:170 dan 5:104 sudah kami cocokkan dengan teks al-Iskafi dan Ibn Jama'ah. Kitab Ibn al-Zubayr belum kami baca langsung.",
+    "Alasan untuk ألفينا dan وجدنا (klaim #4) lemah: akar علم juga ada di 2:169, tepat sebelum 2:170. Di 2:169 dan 31:20 ilmu itu sama-sama dinafikan."
+   ]
+  },
+  {
+   "id": "mutasyabih-2023",
+   "title": "Rekonstruksi Metode Penafsiran Ayat Mutasyâbih Lafẓî (Ayat Beredaksi Mirip) Berbasis Teori Munâsabah Al-Âyât",
+   "authors": [
+    "Agus Imam Kharomen"
+   ],
+   "year": 2023,
+   "journal": "Syariati: Jurnal Studi Al-Qur'an dan Hukum",
+   "issue": "9(2)",
+   "doi": "10.32699/syariati.v9i2.5266",
+   "url": "https://doi.org/10.32699/syariati.v9i2.5266",
+   "license": "CC BY 4.0",
+   "lang": "id",
+   "roots": [
+    "شقق",
+    "عجب",
+    "شفع",
+    "عدل"
+   ],
+   "method": "Munasabah dan perbandingan tafsir",
+   "question": "Bagaimana menafsirkan ayat yang redaksinya mirip secara utuh?",
+   "claims": [
+    {
+     "id": "mutasyabih-2023#1",
+     "text": "8:10 turun tentang Badar, saat kaum muslim lemah dan baru pertama berperang. Karena itu ada penegas إن. 3:126 turun tentang Uhud, saat mereka sudah lebih kuat, jadi penegas itu tidak ada.",
+     "pdf_page": 12,
+     "quote": "ketika itu kondisi kaum muslim masih lemah",
+     "ayahs": [
+      "3:126",
+      "8:10"
+     ],
+     "attributed_to": "Nashruddin Baidan"
+    },
+    {
+     "id": "mutasyabih-2023#2",
+     "text": "Bentuk rapat يشاق di 59:4 menunjuk permusuhan yang tersembunyi. Bentuk terurai يشاقق di 8:13 menunjuk permusuhan yang terang-terangan setelah hijrah.",
+     "pdf_page": 13,
+     "quote": "sikap permusuhan kaum musyrik kepada Nabi Muhammad sebelum hijrah",
+     "ayahs": [
+      "8:13",
+      "59:4"
+     ],
+     "attributed_to": "al-Biqa'i, lewat Baidan"
+    },
+    {
+     "id": "mutasyabih-2023#3",
+     "text": "9:55 dibuka dengan ف karena menjadi kesimpulan dari sifat munafik di 9:54. 9:85 dibuka dengan و karena meneruskan larangan di 9:84.",
+     "pdf_page": 17,
+     "quote": "mempunyai makna jawâb (maka)",
+     "ayahs": [
+      "9:54-55",
+      "9:84-85"
+     ],
+     "attributed_to": "Ibn al-Zubayr al-Gharnathi"
+    },
+    {
+     "id": "mutasyabih-2023#4",
+     "text": "Kata الحياة ada di 9:55 karena ayat itu bicara orang munafik yang masih hidup. Di 9:85 kata itu tidak ada, karena ayat sebelumnya bicara mereka yang sudah mati.",
+     "pdf_page": 18,
+     "quote": "untuk menunjukkan bahwa kehidupan orang munafik setelah meninggal tidak seperti kehidupan mereka di dunia",
+     "ayahs": [
+      "9:55",
+      "9:84-85"
+     ],
+     "attributed_to": "Ibn 'Asyur dan al-Alusi"
+    },
+    {
+     "id": "mutasyabih-2023#5",
+     "text": "2:44 menegur Bani Israil yang menyuruh orang lain berbuat baik tetapi melupakan diri sendiri. Mereka berharap ditolong oleh orang yang mereka nasihati. Karena itu 2:48 menolak syafaat lebih dulu.",
+     "pdf_page": 19,
+     "quote": "berharap kelak di akhirat mendapat pertolongan dari orang yang mereka perintahkan",
+     "ayahs": [
+      "2:44",
+      "2:48"
+     ],
+     "attributed_to": "Ibn al-Zubayr al-Gharnathi"
+    },
+    {
+     "id": "mutasyabih-2023#6",
+     "text": "Kedua ayat saling menutup celah. 2:48 menolak syafaat, lalu menolak tebusan. 2:123 menolak tebusan, lalu menegaskan bahwa syafaat pun tidak bermanfaat.",
+     "pdf_page": 20,
+     "quote": "hubungan saling melengkapi",
+     "ayahs": [
+      "2:48",
+      "2:123"
+     ],
+     "attributed_to": "Ibn 'Asyur"
+    },
+    {
+     "id": "mutasyabih-2023#7",
+     "text": "6:5 turun lebih dulu, jadi lebih rinci dan memakai سوف (masih lama). 26:6 turun kemudian, jadi lebih ringkas dan memakai س (sudah dekat).",
+     "pdf_page": 21,
+     "quote": "yang menunjukkan waktu akan datang dengan tempo lebih lama",
+     "ayahs": [
+      "6:5",
+      "26:6"
+     ]
+    }
+   ],
+   "review_notes": [
+    "Untuk 2:48, paper merujuk Ibn al-Zubayr dan al-Kirmani sekaligus (PDF p19). Teks al-Kirmani yang kami baca (p. 72) memberi alasan lain: mereka mengira leluhur dan berhala akan memberi syafaat. Jadi klaim #5 kami catat atas nama Ibn al-Zubayr saja.",
+    "Paper beberapa kali menulis \"ayat 132\" untuk 2:123 (PDF p18-19), dan \"al-Baqarah/2: 22\" untuk 2:228 (PDF p15).",
+    "Alasan yang bertumpu pada urutan turunnya ayat (klaim #1, #2, #7) bergantung pada riwayat urutan itu."
+   ]
   }
  ],
  "comparisons": [

@@ -87,6 +87,16 @@ Mushaf page map
 Source: https://api.alquran.cloud
 Files: processed/pages.json
 
+Classical books on near-identical ayahs
+---------------------------------------
+Source: OpenITI corpus — https://github.com/OpenITI (CC BY-NC-SA 4.0), texts
+        from al-Maktaba al-Shamela; title, author and edition of each book are
+        listed under "books" in processed/switches/switches.json
+Files: processed/switches/switches.json
+
+Summaries are written in our own words with short Arabic quotations. The books
+themselves are not redistributed.
+
 Paper analyses
 --------------
 Source: open-access journal papers; title, authors, DOI, and license of each

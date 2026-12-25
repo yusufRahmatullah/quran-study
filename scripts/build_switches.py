@@ -3,7 +3,7 @@
 `switches.json` is written by hand: ayahs that share a phrase but differ in one
 word, or swap the order of two. This script checks every word position against
 the corpus, every tafsir quote against `processed/tafsir/` and every paper claim
-id, then writes `processed/switches/by_ayah.json`: `"surah:ayah" -> [switch id, ...]`.
+and book id, then writes `processed/switches/by_ayah.json`: `"surah:ayah" -> [switch id, ...]`.
 
 Usage:
     python scripts/build_switches.py
@@ -27,7 +27,9 @@ def flat(text: str) -> str:
 
 
 def main() -> None:
-    switches = load('switches/switches.json')['switches']
+    data = load('switches/switches.json')
+    switches = data['switches']
+    books = {b['id'] for b in data['books']}
     tokens = load('corpus/tokens.json')
     tafsirs = {t: load(f'tafsir/{t}.json') for t in TAFSIRS}
     claims = {c['id'] for p in load('papers/papers.json')['papers'] for c in p['claims']}
@@ -50,6 +52,7 @@ def main() -> None:
             if not any(flat(t['quote']) in text for text in texts):
                 errors.append(f'{s["id"]}: quote not in {t["id"]} {t["ayah"]}: {t["quote"]}')
         errors += [f'{s["id"]}: unknown claim {c}' for c in s['papers'] if c not in claims]
+        errors += [f'{s["id"]}: unknown book {b["id"]}' for b in s.get('books', []) if b['id'] not in books]
     if errors:
         raise SystemExit('\n'.join(errors))
 
