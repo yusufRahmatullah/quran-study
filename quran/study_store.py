@@ -7,7 +7,7 @@ from typing import Any
 from quran.data import QuranStore
 
 _DIR = Path(__file__).resolve().parents[1] / 'processed'
-_TAFSIR_IDS = ('jalalayn', 'muntakhab', 'mukhtashar', 'saadi')
+TAFSIR_IDS = ('jalalayn', 'muntakhab', 'mukhtashar', 'saadi')
 _PAPER_FIELDS = ('id', 'title', 'authors', 'year', 'journal', 'issue', 'url', 'review_notes')
 # words shown around the switched word(s)
 _BEFORE, _AFTER = 10, 5
@@ -48,7 +48,7 @@ class StudyStore:
         self._claims_by_ayah = _load('papers/by_ayah.json')
         self._switches = {s['id']: s for s in _load('switches/switches.json')['switches']}
         self._switches_by_ayah = _load('switches/by_ayah.json')
-        self._tafsirs = [_load(f'tafsir/{t}.json') for t in _TAFSIR_IDS]
+        self._tafsirs = [_load(f'tafsir/{t}.json') for t in TAFSIR_IDS]
 
     def tafsirs(self, surah: int, ayah: int) -> list[dict]:
         self._ensure()
@@ -78,6 +78,10 @@ class StudyStore:
                 if any(_covers(ref, surah, ayah) for ref in c['ayahs'])
             ],
         }
+
+    def findings(self, surah: int, ayah: int) -> dict:
+        """Paper findings, our comparisons and word switches for the ayah."""
+        return {**self.papers(surah, ayah), 'switches': self.switches(surah, ayah)}
 
     def switches(self, surah: int, ayah: int) -> list[dict]:
         self._ensure()

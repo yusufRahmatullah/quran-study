@@ -15,7 +15,7 @@ Status: `idea` → `in progress` → `done`.
 
 ## Done
 
-- **Study panels** — the Ayah view has three collapsible panels: `Tafsir` (Jalalayn, Al-Muntakhab, Al-Mukhtashar, As-Sa'di), `Word switches` and `Paper findings`. The last two are hidden when the ayah has no data. Panels stay open while moving between ayahs. New endpoint `/api/ayah/{s}/{a}/study`. Not done: range view, Export, CLI/MCP.
+- **Study panels** — the Ayah view has three collapsible panels: `Tafsir` (Jalalayn, Al-Muntakhab, Al-Mukhtashar, As-Sa'di), `Word switches` and `Paper findings`. The last two are hidden when the ayah has no data. Panels stay open while moving between ayahs. New endpoint `/api/ayah/{s}/{a}/study`. Range cards have the same panels, Export includes the data, and the CLI (`tafsir`, `findings`) and MCP (`get_tafsir`, `get_findings`) read the same store.
 
 - **Mushaf lines** — the Page and Memorize tabs lay a page out on its printed 15 lines (Madani mushaf), with the surah title and basmalah lines. Data: `processed/page_lines.json` from `scripts/fetch_page_lines.py` (quran.com `line_number`). The Page tab now shows WBW Uthmani text instead of Tanzil. Lines never wrap: the font shrinks with the box.
 

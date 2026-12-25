@@ -40,6 +40,8 @@ Restart Cursor (or reload MCP) after editing.
 | `get_ayah` | `ref` (`2:255`) | Arabic, Indonesian, translit |
 | `get_wbw` | `ref` (`1:1`) | Word-by-word glosses |
 | `find_ayah` | `query`, optional `field` / `exact` / `limit` / `offset` | Search ID / translit / WBW |
+| `get_tafsir` | `ref`, optional `source` | Four Indonesian tafsirs, with source and version |
+| `get_findings` | `ref` | Paper findings + ayahs that switch one word |
 | `list_index_sources` | — | `v1` / `v2` index metadata |
 | `find_index_topics` | optional `query` / `source` / `exact` | Thematic topics (default `v2`) |
 | `list_index_subtopics` | `topic`, optional `source` | Sub-topics under a topic |

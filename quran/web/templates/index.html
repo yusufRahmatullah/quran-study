@@ -89,27 +89,7 @@
               <span class="label">Transliteration</span>
               <p id="ayah-en" class="mono"></p>
             </div>
-            <div id="ayah-study">
-              <details id="study-tafsir" class="study-panel hidden">
-                <summary>Tafsir</summary>
-                <div class="study-body">
-                  <div id="study-tafsir-tabs" class="study-tabs"></div>
-                  <div id="study-tafsir-text"></div>
-                </div>
-              </details>
-              <details id="study-switches" class="study-panel hidden">
-                <summary>Word switches <span class="study-count"></span></summary>
-                <div class="study-body">
-                  <p class="study-hint muted">Ayahs that share a phrase but use another word, or swap the word order. Hand-picked, not a complete list.</p>
-                  <div id="study-switches-list" class="study-list"></div>
-                </div>
-              </details>
-              <details id="study-papers" class="study-panel hidden">
-                <summary>Paper findings <span class="study-count"></span></summary>
-                <div class="study-body">
-                  <p class="study-hint muted">What each paper argues, in our own words. These are the authors' opinions, not a consensus of tafsir.</p>
-                  <div id="study-papers-list" class="study-list"></div>
-                </div>
+            <div id="ayah-study"></div>
               </details>
             </div>
             <div class="meta-block">
@@ -451,6 +431,27 @@
       <p id="error" class="error hidden" role="alert"></p>
     </main>
   </div>
+  <template id="study-template">
+      <details class="study-panel hidden" data-panel="tafsir">
+        <summary>Tafsir</summary>
+        <div class="study-body">
+          <div class="study-tabs"></div>
+          <div class="study-tafsir-text"></div>
+        </div>
+      </details>
+      <details class="study-panel hidden" data-panel="switches">
+        <summary>Word switches <span class="study-count"></span></summary>
+        <div class="study-body">
+          <p class="study-hint muted">Ayahs that share a phrase but use another word, or swap the word order. Hand-picked, not a complete list.</p>
+          <div class="study-list"></div>
+        </div>
+      </details>
+      <details class="study-panel hidden" data-panel="papers">
+        <summary>Paper findings <span class="study-count"></span></summary>
+        <div class="study-body">
+          <p class="study-hint muted">What each paper argues, in our own words. These are the authors' opinions, not a consensus of tafsir.</p>
+          <div class="study-list"></div>
+  </template>
   <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
   <script src="/static/app.js"></script>
 </body>

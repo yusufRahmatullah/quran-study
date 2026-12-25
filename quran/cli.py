@@ -5,6 +5,7 @@ from . import __version__
 from . import format
 from .commands import Commands
 from .data import QuranStore
+from .study_store import TAFSIR_IDS
 
 
 def _build_parser() -> argparse.ArgumentParser:
@@ -82,6 +83,13 @@ def _build_parser() -> argparse.ArgumentParser:
     p_tree = sub.add_parser('treebank', aliases=['t'], help='morphology segment tree for ayah')
     p_tree.add_argument('ref', help='surah:ayah (e.g. 1:1)')
 
+    p_tafsir = sub.add_parser('tafsir', help='Indonesian tafsir of an ayah')
+    p_tafsir.add_argument('ref', help='surah:ayah (e.g. 2:255)')
+    p_tafsir.add_argument('-s', '--source', choices=TAFSIR_IDS, default=TAFSIR_IDS[0])
+
+    p_findings = sub.add_parser('findings', help='paper findings and word switches of an ayah')
+    p_findings.add_argument('ref', help='surah:ayah (e.g. 2:60)')
+
     return parser
 
 
@@ -146,6 +154,10 @@ def _run_command(cmds: Commands, args: argparse.Namespace) -> int:
         print(cmds.roots(root_args))
     elif args.command in ('treebank', 't'):
         print(cmds.treebank([args.ref]))
+    elif args.command == 'tafsir':
+        print(cmds.tafsir([args.ref, '--source', args.source]))
+    elif args.command == 'findings':
+        print(cmds.findings([args.ref]))
     else:
         print(f'unknown command: {args.command}', file=sys.stderr)
         return 1

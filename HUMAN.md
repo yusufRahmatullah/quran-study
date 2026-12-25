@@ -87,6 +87,14 @@ quran-cli treebank 1:1
 
 Meanings reverse index (web only for now): Roots tab → **Meanings** → search or browse Indonesian gloss groups → see Arabic roots. URL: `?view=roots&meaning=sebelum`.
 
+### Tafsir and findings
+
+```bash
+quran-cli tafsir 2:60                  # Jalalayn (default)
+quran-cli tafsir 2:60 -s saadi         # muntakhab, mukhtashar, saadi
+quran-cli findings 2:60                # paper findings and word switches
+```
+
 ### Index
 
 Browse the thematic Quran index from the terminal. Default source is **v2** (Tunas63 groups); use `--source v1` for the older A–Z keyword index.

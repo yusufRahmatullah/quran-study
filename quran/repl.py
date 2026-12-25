@@ -12,6 +12,8 @@ commands:
   root <key> [--lemma L] [--gloss-group G] [--limit N]
   lemma <key> [--gloss-group G] [--limit N]
   treebank, t <surah:ayah>   morphology segment tree
+  tafsir <surah:ayah> [--source jalalayn|muntakhab|mukhtashar|saadi]
+  findings <surah:ayah>  paper findings and word switches
   next, n                next ayah (after ayah/wbw)
   prev, p                previous ayah
   help, h                this help
@@ -35,6 +37,8 @@ def run_repl(cmds) -> None:
         'lemma': cmds.lemma,
         'treebank': cmds.treebank,
         't': cmds.treebank,
+        'tafsir': cmds.tafsir,
+        'findings': cmds.findings,
         'next': cmds.next_ayah,
         'n': cmds.next_ayah,
         'prev': cmds.prev_ayah,

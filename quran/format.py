@@ -223,6 +223,40 @@ def format_treebank(data: dict) -> str:
     return '\n'.join(lines).rstrip()
 
 
+def format_tafsir(surah: int, ayah: int, tafsir: dict) -> str:
+    lines = [f"{ref_label(surah, ayah)}  {tafsir['title']}", '']
+    if tafsir['inferred']:
+        lines += ['(this tafsir does not name this ayah; closest passage shown)', '']
+    for e in tafsir['entries']:
+        if e['to'] > e['from']:
+            lines.append(f"[{e['surah']}:{e['from']}-{e['to']}]")
+        lines += [e['text'], '']
+    lines.append(f"{tafsir['author']} · {tafsir['source']} · version {tafsir['version']}")
+    return '\n'.join(lines)
+
+
+def format_findings(surah: int, ayah: int, data: dict) -> str:
+    lines = [ref_label(surah, ayah)]
+    for s in data['switches']:
+        lines += ['', f"Word switch ({s['status']})"]
+        for a in s['ayahs']:
+            words = ' '.join(f"[{w['ar']}]" if w['hit'] else w['ar'] for w in a['words'])
+            lines.append(f"  {a['ref']}  {words}")
+        lines.append(f"  {s['observation']}")
+        lines += [f"  - \"{t['quote']}\" ({t['title']}, {t['ayah']})" for t in s['tafsir']]
+        lines += [f"  - {c['text']} (paper {c['id']}, PDF p. {c['pdf_page']})" for c in s['papers']]
+        lines.append(f"  Our reading, not a tafsir: {s['reading']}")
+    for p in data['papers']:
+        lines += ['', f"Paper: {p['title']} ({p['year']})", f"  {p['url']}"]
+        lines += [f"  - {c['text']} (PDF p. {c['pdf_page']})" for c in p['claims']]
+        lines += [f'  Our note: {n}' for n in p['review_notes']]
+    for c in data['comparisons']:
+        lines += ['', f"Our comparison: {c['topic']}", f"  {c['note']}"]
+    if len(lines) == 1:
+        lines.append('no paper findings or word switches for this ayah')
+    return '\n'.join(lines)
+
+
 def format_find_results(
     matches: list[FindMatch],
     store,

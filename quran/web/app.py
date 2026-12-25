@@ -196,8 +196,7 @@ async def api_ayah_study(surah: int, ayah: int) -> JSONResponse:
         raise HTTPException(status_code=404, detail='ayah not found')
     return JSONResponse({
         'tafsirs': study_store.tafsirs(surah, ayah),
-        **study_store.papers(surah, ayah),
-        'switches': study_store.switches(surah, ayah),
+        **study_store.findings(surah, ayah),
     })
 
 

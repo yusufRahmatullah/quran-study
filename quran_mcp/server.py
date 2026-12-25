@@ -35,6 +35,7 @@ mcp = FastMCP("quran")
 
 SearchField = Literal["all", "ar", "my", "en", "wbw", "id", "wbw_id"]
 IndexSource = Literal["v1", "v2"]
+TafsirSource = Literal["all", "jalalayn", "muntakhab", "mukhtashar", "saadi"]
 
 
 # --- lazy stores ------------------------------------------------------------
@@ -78,6 +79,14 @@ def _hadith_store():
             "Run scripts/fetch_hadith.py first."
         )
     return store
+
+
+@lru_cache(maxsize=1)
+def _study_store():
+    from quran.study_store import StudyStore
+
+    log.info("loading StudyStore")
+    return StudyStore(_quran_store())
 
 
 def _clamp_limit(limit: int, *, default: int = 20, max_n: int = 50) -> int:
@@ -194,6 +203,33 @@ def find_ayah(
             for m in page
         ],
     }
+
+
+def _require_ayah(ref: str) -> tuple[int, int]:
+    from quran.data import parse_ref
+
+    surah, ayah = parse_ref(ref)
+    if not _quran_store().get_ayah(surah, ayah):
+        raise ValueError(f"ayah not found: {surah}:{ayah}")
+    return surah, ayah
+
+
+@mcp.tool()
+def get_tafsir(ref: str, source: TafsirSource = "all") -> dict[str, Any]:
+    """Indonesian tafsir of one ayah: Jalalayn, Al-Muntakhab, Al-Mukhtashar, As-Sa'di. An entry can cover a range (from/to). inferred=true: the tafsir does not name this ayah, the closest passage is returned. Quote unchanged, with source and version."""
+    surah, ayah = _require_ayah(ref)
+    tafsirs = _study_store().tafsirs(surah, ayah)
+    return {
+        "ref": f"{surah}:{ayah}",
+        "tafsirs": [t for t in tafsirs if source in ("all", t["id"])],
+    }
+
+
+@mcp.tool()
+def get_findings(ref: str) -> dict[str, Any]:
+    """Paper findings and word switches (near-identical ayahs that differ in one word) for one ayah. Paper claims are the authors' opinions, not a consensus. review_notes, comparisons and reading are this project's own notes: never present them as tafsir. Most ayahs have none."""
+    surah, ayah = _require_ayah(ref)
+    return {"ref": f"{surah}:{ayah}", **_study_store().findings(surah, ayah)}
 
 
 # --- Thematic index ---------------------------------------------------------

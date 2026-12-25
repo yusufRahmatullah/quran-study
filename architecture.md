@@ -162,7 +162,7 @@ All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/
 | `GET /api/treebank/{s}/{a}` | `TreebankStore` | Ayah syntax tree |
 | `GET /api/range/{s}/{start}/{end}` | `QuranStore` | Ayah range view (`ae`) |
 | `GET /api/ayah/{s}/{a}/hadith?end=` | `HadithStore` xref | "Hadith citing this ayah" |
-| `GET /api/ayah/{s}/{a}/study` | `StudyStore` | Tafsir, word switches, paper findings |
+| `GET /api/ayah/{s}/{a}/study` | `StudyStore` | Tafsir, word switches, paper findings (ayah view, range cards, Export) |
 | `GET /api/hadith/{book}/{n}` | `HadithStore` + xref | Hadith view, incl. `ayahs` it cites |
 
 ## Optional data (503 if missing)

@@ -3,6 +3,7 @@ from .corpus_store import CorpusStore, root_label
 from .data import QuranStore, parse_ref
 from .index_store import IndexStore
 from .search import search
+from .study_store import TAFSIR_IDS, StudyStore
 from .treebank_store import TreebankStore
 
 
@@ -97,6 +98,7 @@ class Commands:
         self.index_store = index_store or IndexStore()
         self._corpus: CorpusStore | None = None
         self._treebank: TreebankStore | None = None
+        self._study = StudyStore(store)
         self.last_ref: tuple[int, int] | None = None
 
     def _treebank_store(self) -> TreebankStore:
@@ -398,6 +400,31 @@ class Commands:
             return f'treebank not found: {format.ref_label(surah, ayah)}'
         self._remember(surah, ayah)
         return format.format_treebank(data)
+
+    def tafsir(self, args: list[str]) -> str:
+        usage = f'usage: tafsir <surah:ayah> [--source {"|".join(TAFSIR_IDS)}]'
+        try:
+            positional, opts = _parse_option_args(args, allowed={'source'}, short={'-s': 'source'})
+        except ValueError as exc:
+            return str(exc)
+        source = opts.get('source', TAFSIR_IDS[0])
+        if not positional or source not in TAFSIR_IDS:
+            return usage
+        surah, ayah = parse_ref(positional[0])
+        if not self.store.get_ayah(surah, ayah):
+            return f'ayah not found: {format.ref_label(surah, ayah)}'
+        self._remember(surah, ayah)
+        tafsir = next(t for t in self._study.tafsirs(surah, ayah) if t['id'] == source)
+        return format.format_tafsir(surah, ayah, tafsir)
+
+    def findings(self, args: list[str]) -> str:
+        if not args:
+            return 'usage: findings <surah:ayah>'
+        surah, ayah = parse_ref(args[0])
+        if not self.store.get_ayah(surah, ayah):
+            return f'ayah not found: {format.ref_label(surah, ayah)}'
+        self._remember(surah, ayah)
+        return format.format_findings(surah, ayah, self._study.findings(surah, ayah))
 
     def next_ayah(self, _args: list[str]) -> str:
         if not self.last_ref:

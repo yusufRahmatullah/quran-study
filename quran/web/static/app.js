@@ -61,7 +61,6 @@ const state = {
     posLabels: null,
   },
   study: {
-    data: null,
     tafsir: 'jalalayn',
   },
   hadith: {
@@ -234,7 +233,7 @@ async function loadAyah() {
   renderAyahIndexTags(data.index_tags || []);
   renderAyahRoots(data.roots);
   renderAyahRelated(data.related);
-  loadStudy(state.surah, state.ayah);
+  loadStudy($('#ayah-study'), state.surah, state.ayah);
   loadCitingHadith('ayah-hadith', state.surah, state.ayah, 0);
   resetTreebankPanel();
   const pageLink = $('#ayah-page-link');
@@ -327,26 +326,45 @@ async function loadCitingHadith(prefix, surah, ayah, end) {
   }
 }
 
-// Tafsir, word switches and paper findings. Panels keep their open state between ayahs.
-async function loadStudy(surah, ayah) {
-  ['tafsir', 'switches', 'papers'].forEach((p) => $(`#study-${p}`).classList.add('hidden'));
+// Tafsir, word switches and paper findings of one ayah, rendered into `box`.
+// `box` keeps its panels, so the ayah view remembers which ones are open.
+async function loadStudy(box, surah, ayah) {
+  if (!box.children.length) {
+    box.append($('#study-template').content.cloneNode(true));
+    box.addEventListener('click', onStudyClick);
+  }
+  box.querySelectorAll('.study-panel').forEach((p) => p.classList.add('hidden'));
+  const key = `${surah}:${ayah}`;
+  box.dataset.ref = key;
   const res = await fetch(`/api/ayah/${surah}/${ayah}/study`);
-  if (!res.ok || state.surah !== surah || state.ayah !== ayah) return;
+  if (!res.ok) return;
   const data = await res.json();
-  state.study.data = data;
-  renderStudyTafsir();
-  renderStudyList('switches', data.switches.map(switchHtml));
-  renderStudyList('papers', [
+  if (box.dataset.ref !== key) return;
+  box.studyData = data;
+  renderStudyTafsir(box);
+  renderStudyList(box, 'switches', data.switches.map(switchHtml));
+  renderStudyList(box, 'papers', [
     ...data.papers.map(paperHtml),
     ...data.comparisons.map(comparisonHtml),
   ], data.papers.reduce((n, p) => n + p.claims.length, 0));
 }
 
-function renderStudyList(name, cards, count = cards.length) {
-  const panel = $(`#study-${name}`);
+function onStudyClick(e) {
+  const tab = e.target.closest('[data-tafsir]');
+  if (tab) {
+    state.study.tafsir = tab.dataset.tafsir;
+    renderStudyTafsir(e.currentTarget);
+    return;
+  }
+  const ref = e.target.closest('[data-ayah]');
+  if (ref) goToAyah(...ref.dataset.ayah.split(':').map(Number));
+}
+
+function renderStudyList(box, name, cards, count = cards.length) {
+  const panel = box.querySelector(`[data-panel=${name}]`);
   panel.classList.toggle('hidden', !cards.length);
   panel.querySelector('.study-count').textContent = `(${count})`;
-  $(`#study-${name}-list`).innerHTML = cards.join('');
+  panel.querySelector('.study-list').innerHTML = cards.join('');
 }
 
 // Escapes `text` and gives its Arabic runs the Arabic font and direction.
@@ -361,11 +379,12 @@ function ayahButton(surah, ayah) {
   return `<button type="button" class="link-btn" data-ayah="${surah}:${ayah}">${surah}:${ayah}</button>`;
 }
 
-function renderStudyTafsir() {
-  const { tafsirs } = state.study.data;
+function renderStudyTafsir(box) {
+  const { tafsirs } = box.studyData;
   const current = tafsirs.find((t) => t.id === state.study.tafsir);
-  $('#study-tafsir').classList.remove('hidden');
-  $('#study-tafsir-tabs').innerHTML = tafsirs.map((t) => (
+  const panel = box.querySelector('[data-panel=tafsir]');
+  panel.classList.remove('hidden');
+  panel.querySelector('.study-tabs').innerHTML = tafsirs.map((t) => (
     `<button type="button" class="study-tab${t === current ? ' active' : ''}" data-tafsir="${t.id}"`
     + ` aria-pressed="${t === current}">${escapeHtml(t.title)}</button>`
   )).join('');
@@ -376,7 +395,7 @@ function renderStudyTafsir() {
   const inferred = current.inferred
     ? '<p class="study-hint muted">This tafsir does not name this ayah. Showing the closest passage.</p>'
     : '';
-  $('#study-tafsir-text').innerHTML = `${inferred}${entries}
+  panel.querySelector('.study-tafsir-text').innerHTML = `${inferred}${entries}
     <p class="study-source muted">${escapeHtml(current.author)} ·
       <a href="${escapeHtml(current.url)}" target="_blank" rel="noopener">${escapeHtml(current.source)}</a>
       · version ${escapeHtml(current.version)}</p>`;
@@ -530,7 +549,11 @@ function buildRangeCard(item) {
     if (updateSaved(key, { note: note.value })) paint();
   });
 
-  card.append(head, arabic, idText, details);
+  const study = document.createElement('div');
+  study.className = 'study-box';
+  loadStudy(study, item.surah, item.ayah);
+
+  card.append(head, arabic, idText, study, details);
   return card;
 }
 
@@ -3278,9 +3301,10 @@ async function exportCurrentAyah() {
   showError('');
   const exportBtn = $('#btn-export-ayah');
   try {
-    const [ayahRes, wbwRes] = await Promise.all([
+    const [ayahRes, wbwRes, studyRes] = await Promise.all([
       fetch(`/api/ayah/${state.surah}/${state.ayah}`),
       fetch(`/api/wbw/${state.surah}/${state.ayah}`),
+      fetch(`/api/ayah/${state.surah}/${state.ayah}/study`),
     ]);
     if (!ayahRes.ok) {
       showError('Failed to export ayah');
@@ -3288,6 +3312,7 @@ async function exportCurrentAyah() {
     }
     const ayah = await ayahRes.json();
     const wbw = wbwRes.ok ? await wbwRes.json() : null;
+    const study = studyRes.ok ? await studyRes.json() : {};
     const payload = {
       ref: ayah.ref,
       surah_name: ayah.surah_name,
@@ -3297,6 +3322,7 @@ async function exportCurrentAyah() {
       translit_my: ayah.translit_my,
       index_tags: ayah.index_tags,
       words: wbw?.words || [],
+      ...study,
       corpus_url:
         `https://corpus.quran.com/wordbyword.jsp?chapter=${state.surah}&verse=${state.ayah}`,
       exported_at: new Date().toISOString(),
@@ -3508,16 +3534,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   $('#btn-ayah-graph').addEventListener('click', () => openRelatedView(state.surah, state.ayah));
   $('#ayah-wbw-panel').addEventListener('toggle', () => {
     if ($('#ayah-wbw-panel').open) ensureWbwLoaded();
-  });
-  $('#ayah-study').addEventListener('click', (e) => {
-    const tab = e.target.closest('[data-tafsir]');
-    if (tab) {
-      state.study.tafsir = tab.dataset.tafsir;
-      renderStudyTafsir();
-      return;
-    }
-    const ref = e.target.closest('[data-ayah]');
-    if (ref) goToAyah(...ref.dataset.ayah.split(':').map(Number));
   });
   $('#ayah-treebank-panel').addEventListener('toggle', () => {
     if ($('#ayah-treebank-panel').open) ensureTreebankLoaded();
