@@ -1,0 +1,112 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+from quran.data import QuranStore
+
+_DIR = Path(__file__).resolve().parents[1] / 'processed'
+_TAFSIR_IDS = ('jalalayn', 'muntakhab', 'mukhtashar', 'saadi')
+_PAPER_FIELDS = ('id', 'title', 'authors', 'year', 'journal', 'issue', 'url', 'review_notes')
+# words shown around the switched word(s)
+_BEFORE, _AFTER = 10, 5
+
+
+def _load(name: str) -> Any:
+    return json.loads((_DIR / name).read_text(encoding='utf-8'))
+
+
+def _covers(ref: str, surah: int, ayah: int) -> bool:
+    """True when '24:35' or '3:190-191' includes surah:ayah."""
+    s, ayahs = ref.split(':')
+    first, _, last = ayahs.partition('-')
+    return int(s) == surah and int(first) <= ayah <= int(last or first)
+
+
+class StudyStore:
+    """What tafsirs, papers and near-identical ayahs say about one ayah."""
+
+    def __init__(self, quran: QuranStore) -> None:
+        self._quran = quran
+        self._tafsirs: list[dict] | None = None
+        self._claims: dict[str, dict] = {}
+        self._claims_by_ayah: dict[str, list[str]] = {}
+        self._comparisons: list[dict] = []
+        self._switches: dict[str, dict] = {}
+        self._switches_by_ayah: dict[str, list[str]] = {}
+
+    def _ensure(self) -> None:
+        if self._tafsirs is not None:
+            return
+        papers = _load('papers/papers.json')
+        for paper in papers['papers']:
+            meta = {k: paper[k] for k in _PAPER_FIELDS}
+            for claim in paper['claims']:
+                self._claims[claim['id']] = {**claim, 'paper': meta}
+        self._comparisons = papers['comparisons']
+        self._claims_by_ayah = _load('papers/by_ayah.json')
+        self._switches = {s['id']: s for s in _load('switches/switches.json')['switches']}
+        self._switches_by_ayah = _load('switches/by_ayah.json')
+        self._tafsirs = [_load(f'tafsir/{t}.json') for t in _TAFSIR_IDS]
+
+    def tafsirs(self, surah: int, ayah: int) -> list[dict]:
+        self._ensure()
+        key = f'{surah}:{ayah}'
+        return [
+            {
+                **{k: t[k] for k in ('id', 'title', 'author', 'source', 'url', 'version')},
+                'inferred': key in t['inferred'],
+                'entries': [t['entries'][i] for i in t['by_ayah'][key]],
+            }
+            for t in self._tafsirs or []
+        ]
+
+    def papers(self, surah: int, ayah: int) -> dict:
+        """Papers with their claims about the ayah, plus our comparisons that touch it."""
+        self._ensure()
+        papers: dict[str, dict] = {}
+        for claim_id in self._claims_by_ayah.get(f'{surah}:{ayah}', []):
+            claim = dict(self._claims[claim_id])
+            paper = claim.pop('paper')
+            papers.setdefault(paper['id'], {**paper, 'claims': []})['claims'].append(claim)
+        return {
+            'papers': list(papers.values()),
+            'comparisons': [
+                {'topic': c['topic'], 'note': c['note']}
+                for c in self._comparisons
+                if any(_covers(ref, surah, ayah) for ref in c['ayahs'])
+            ],
+        }
+
+    def switches(self, surah: int, ayah: int) -> list[dict]:
+        self._ensure()
+        titles = {t['id']: t['title'] for t in self._tafsirs or []}
+        out = []
+        for switch_id in self._switches_by_ayah.get(f'{surah}:{ayah}', []):
+            s = self._switches[switch_id]
+            out.append({
+                **s,
+                'ayahs': [self._excerpt(a) for a in s['ayahs']],
+                'tafsir': [{**t, 'title': titles[t['id']]} for t in s['tafsir']],
+                'papers': [self._claims[c] for c in s['papers']],
+            })
+        return out
+
+    def _excerpt(self, item: dict) -> dict:
+        """The part of the ayah around its switched words, as word-by-word text."""
+        surah, ayah = map(int, item['ref'].split(':'))
+        words = self._quran.get_wbw(surah, ayah) or []
+        hits = {w['pos'] for w in item['words']}
+        first, last = min(hits) - _BEFORE, max(hits) + _AFTER
+        return {
+            'surah': surah,
+            'ayah': ayah,
+            'ref': item['ref'],
+            'cut_start': first > 1,
+            'cut_end': last < len(words),
+            'words': [
+                {'ar': w['ar'], 'id': w['id'], 'hit': w['position'] in hits}
+                for w in words if first <= w['position'] <= last
+            ],
+        }

@@ -130,6 +130,16 @@ Build: `scripts/fetch_hadith.py`, then `scripts/build_hadith_xref.py` for `xref.
 
 The xref covers **explicit citations only** (`Qs. Al Baqarah: 187`, `surat Al-Baqarah ayat 255`). A hadith that quotes an ayah without naming the surah is not linked. The script resolves the surah **name**; a numeric prefix is only used to flag conflicts. Spelling variants live in `ALIASES`, and `OVERRIDES` fixes citations that are wrong in the source (each checked against the quoted ayah text). Re-run the script after editing either table; it prints unresolved names, invalid ayahs and prefix conflicts.
 
+### `StudyStore` (`quran/study_store.py`) — Tafsir, Word switches and Paper findings panels
+
+| File | Used for |
+|------|----------|
+| `tafsir/{jalalayn,muntakhab,mukhtashar,saadi}.json` | Tafsir text, read through `by_ayah` (~18 MB) |
+| `papers/papers.json`, `papers/by_ayah.json` | Paper claims, our notes and comparisons |
+| `switches/switches.json`, `switches/by_ayah.json` | Ayahs that share a phrase but differ in a word |
+
+All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/build_papers.py`, `scripts/build_switches.py`. Text that is ours (`review_notes`, `comparisons`, `reading`) is always labelled "Our …" in the UI, apart from what a tafsir or paper says. Tafsir text is shown unchanged, with source and version (QuranEnc terms, see `NOTICE`).
+
 ## Ayah URL: single ayah and range
 
 `/?s=5&a=44` shows one ayah. Add `ae` (ayah end) for a range: `/?s=5&a=44&ae=47` stacks ayahs 44–47 of that surah, each with Save and a note. The ref box accepts `5:44-47` too. The server caps a range at 50 ayahs and at the end of the surah. Cross-surah ranges are not supported. Every code path that calls `setRef()` without `end` gets a single ayah.
@@ -152,6 +162,7 @@ The xref covers **explicit citations only** (`Qs. Al Baqarah: 187`, `surat Al-Ba
 | `GET /api/treebank/{s}/{a}` | `TreebankStore` | Ayah syntax tree |
 | `GET /api/range/{s}/{start}/{end}` | `QuranStore` | Ayah range view (`ae`) |
 | `GET /api/ayah/{s}/{a}/hadith?end=` | `HadithStore` xref | "Hadith citing this ayah" |
+| `GET /api/ayah/{s}/{a}/study` | `StudyStore` | Tafsir, word switches, paper findings |
 | `GET /api/hadith/{book}/{n}` | `HadithStore` + xref | Hadith view, incl. `ayahs` it cites |
 
 ## Optional data (503 if missing)

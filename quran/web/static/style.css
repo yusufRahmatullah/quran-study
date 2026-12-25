@@ -2576,3 +2576,170 @@ html, body {
 .mem-revealed {
   color: var(--gold);
 }
+
+/* Study panels in the Ayah view: tafsir, word switches, papers */
+#ayah-study {
+  display: grid;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.study-panel {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel);
+  min-width: 0;
+}
+
+.study-panel > summary {
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--gold);
+}
+
+.study-count {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.study-body {
+  padding: 0.9rem;
+  border-top: 1px solid var(--border);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.study-body p,
+.study-body h4 {
+  margin: 0 0 0.6rem;
+}
+
+.study-body a {
+  color: var(--gold);
+}
+
+.study-hint,
+.study-source,
+.study-range {
+  font-size: 0.82rem;
+}
+
+.study-range {
+  color: var(--gold-dim);
+}
+
+.study-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.study-tab {
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.study-tab:hover,
+.study-tab.active {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.study-tab.active {
+  background: var(--panel-2);
+}
+
+.study-entry p {
+  white-space: pre-line;
+}
+
+.study-entry--note {
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--border);
+}
+
+.study-ar {
+  font-family: var(--arabic);
+  font-size: 1.2em;
+  line-height: 2;
+}
+
+.study-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.study-card {
+  min-width: 0;
+  padding: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.study-card > :last-child {
+  margin-bottom: 0;
+}
+
+.study-status {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.study-status--explained {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.switch-ayah {
+  margin-bottom: 0.6rem;
+}
+
+.switch-ayah-head {
+  font-size: 0.85rem;
+}
+
+.study-body .switch-ar {
+  margin: 0;
+  font-family: var(--arabic);
+  font-size: 1.5rem;
+  line-height: 1.9;
+}
+
+.switch-ar mark {
+  background: none;
+  color: var(--gold);
+}
+
+.study-quotes {
+  margin: 0 0 0.6rem;
+  padding-left: 1.1rem;
+}
+
+.study-quotes li {
+  margin-bottom: 0.45rem;
+}
+
+.study-ours {
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--gold-dim);
+  font-size: 0.92rem;
+}
+
+.study-ours > summary {
+  cursor: pointer;
+}

@@ -37,6 +37,7 @@ Point Cursor at this repo (use **your** clone path, not a username):
 ## Features
 
 - Ayah view — Arabic (RTL), Indonesian, transliteration, word-by-word
+- Study panels — four Indonesian tafsirs, paper findings, ayahs that switch one word
 - Search — Indonesian translation + transliterations (substring or exact)
 - Index — thematic topics (v2 groups / v1 A–Z)
 - Roots / corpus — Quranic Arabic Corpus morphology
@@ -67,13 +68,14 @@ quran.py           web entry (FastAPI / uvicorn, port 7421)
 quran/             app package (stores, CLI, web)
 quran_mcp/         stdio MCP server
 scripts/           fetch + rebuild
-processed/         runtime JSON (~242 MB)
+processed/         runtime JSON (~262 MB)
 raw/               rebuild sources (~34 MB)
 bin/               quran, quran-cli, quran-mcp
 ```
 
 ## License
 
-- **Code:** [MIT](LICENSE)
-- **Data:** upstream licenses — Tanzil CC-BY-3.0, Corpus GPL, Hadith MIT.
+- **Code:** [MIT](LICENSE.md)
+- **Data:** upstream licenses — Tanzil Quran text CC-BY-3.0, Tanzil translations
+  non-commercial, QuranEnc tafsirs (own terms), Corpus GPL, Hadith MIT.
   See [NOTICE](NOTICE).

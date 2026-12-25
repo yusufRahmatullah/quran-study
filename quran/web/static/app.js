@@ -60,6 +60,10 @@ const state = {
     letterLemmas: null,
     posLabels: null,
   },
+  study: {
+    data: null,
+    tafsir: 'jalalayn',
+  },
   hadith: {
     available: false,
     books: [],
@@ -230,6 +234,7 @@ async function loadAyah() {
   renderAyahIndexTags(data.index_tags || []);
   renderAyahRoots(data.roots);
   renderAyahRelated(data.related);
+  loadStudy(state.surah, state.ayah);
   loadCitingHadith('ayah-hadith', state.surah, state.ayah, 0);
   resetTreebankPanel();
   const pageLink = $('#ayah-page-link');
@@ -320,6 +325,115 @@ async function loadCitingHadith(prefix, surah, ayah, end) {
     more.appendChild(btn);
     ul.appendChild(more);
   }
+}
+
+// Tafsir, word switches and paper findings. Panels keep their open state between ayahs.
+async function loadStudy(surah, ayah) {
+  ['tafsir', 'switches', 'papers'].forEach((p) => $(`#study-${p}`).classList.add('hidden'));
+  const res = await fetch(`/api/ayah/${surah}/${ayah}/study`);
+  if (!res.ok || state.surah !== surah || state.ayah !== ayah) return;
+  const data = await res.json();
+  state.study.data = data;
+  renderStudyTafsir();
+  renderStudyList('switches', data.switches.map(switchHtml));
+  renderStudyList('papers', [
+    ...data.papers.map(paperHtml),
+    ...data.comparisons.map(comparisonHtml),
+  ], data.papers.reduce((n, p) => n + p.claims.length, 0));
+}
+
+function renderStudyList(name, cards, count = cards.length) {
+  const panel = $(`#study-${name}`);
+  panel.classList.toggle('hidden', !cards.length);
+  panel.querySelector('.study-count').textContent = `(${count})`;
+  $(`#study-${name}-list`).innerHTML = cards.join('');
+}
+
+// Escapes `text` and gives its Arabic runs the Arabic font and direction.
+function studyText(text) {
+  return escapeHtml(text).replace(
+    /[\u0600-\u06ff][\u0600-\u06ff\u200c-\u200f\s]*[\u0600-\u06ff]/g,
+    (run) => `<span class="study-ar" dir="rtl" lang="ar">${run}</span>`,
+  );
+}
+
+function ayahButton(surah, ayah) {
+  return `<button type="button" class="link-btn" data-ayah="${surah}:${ayah}">${surah}:${ayah}</button>`;
+}
+
+function renderStudyTafsir() {
+  const { tafsirs } = state.study.data;
+  const current = tafsirs.find((t) => t.id === state.study.tafsir);
+  $('#study-tafsir').classList.remove('hidden');
+  $('#study-tafsir-tabs').innerHTML = tafsirs.map((t) => (
+    `<button type="button" class="study-tab${t === current ? ' active' : ''}" data-tafsir="${t.id}"`
+    + ` aria-pressed="${t === current}">${escapeHtml(t.title)}</button>`
+  )).join('');
+  const entries = current.entries.map((e) => {
+    const range = e.to > e.from ? `<span class="study-range">Covers ${e.surah}:${e.from}–${e.to}</span>` : '';
+    return `<div class="study-entry${e.note ? ' study-entry--note' : ''}">${range}<p>${studyText(e.text)}</p></div>`;
+  }).join('');
+  const inferred = current.inferred
+    ? '<p class="study-hint muted">This tafsir does not name this ayah. Showing the closest passage.</p>'
+    : '';
+  $('#study-tafsir-text').innerHTML = `${inferred}${entries}
+    <p class="study-source muted">${escapeHtml(current.author)} ·
+      <a href="${escapeHtml(current.url)}" target="_blank" rel="noopener">${escapeHtml(current.source)}</a>
+      · version ${escapeHtml(current.version)}</p>`;
+}
+
+const SWITCH_STATUS = {
+  explained: 'A tafsir explains the word',
+  context: 'Tafsir gives context only',
+  open: 'Not explained by the four tafsirs',
+};
+
+function switchHtml(s) {
+  const ayahs = s.ayahs.map((a) => {
+    const words = a.words.map((w) => (w.hit ? `<mark>${escapeHtml(w.ar)}</mark>` : escapeHtml(w.ar))).join(' ');
+    const gloss = a.words.filter((w) => w.hit).map((w) => w.id).join(' … ');
+    return `<div class="switch-ayah">
+      <div class="switch-ayah-head">${ayahButton(a.surah, a.ayah)} <span class="muted">${escapeHtml(gloss)}</span></div>
+      <p class="switch-ar" dir="rtl" lang="ar">${a.cut_start ? '…&nbsp;' : ''}${words}${a.cut_end ? '&nbsp;…' : ''}</p>
+    </div>`;
+  }).join('');
+  const quotes = [
+    ...s.tafsir.map((t) => `<li>“${studyText(t.quote)}” <span class="muted">— ${escapeHtml(t.title)}, ${t.ayah}</span></li>`),
+    ...s.papers.map((c) => `<li>${studyText(c.text)} <span class="muted">— paper: ${paperLink(c.paper)}, PDF p. ${c.pdf_page}</span></li>`),
+  ].join('');
+  return `<article class="study-card">
+    <span class="study-status study-status--${s.status}">${SWITCH_STATUS[s.status]}</span>
+    ${ayahs}
+    <p>${studyText(s.observation)}</p>
+    ${quotes ? `<ul class="study-quotes">${quotes}</ul>` : ''}
+    <p class="study-ours"><strong>Our reading, not a tafsir:</strong> ${studyText(s.reading)}</p>
+  </article>`;
+}
+
+function paperLink(p) {
+  const by = p.authors.length > 2 ? `${p.authors[0]} et al.` : p.authors.join(' & ');
+  return `<a href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(by)} (${p.year})</a>`;
+}
+
+function paperHtml(p) {
+  const claims = p.claims.map((c) => `<li>
+    <p>${studyText(c.text)}</p>
+    <p class="muted">“${studyText(c.quote)}” — PDF p. ${c.pdf_page}${c.attributed_to ? ` · citing ${escapeHtml(c.attributed_to)}` : ''}</p>
+  </li>`).join('');
+  const notes = p.review_notes.map((n) => `<li>${studyText(n)}</li>`).join('');
+  return `<article class="study-card">
+    <h4>${studyText(p.title)}</h4>
+    <p class="muted">${paperLink(p)} · ${escapeHtml(p.journal)} ${escapeHtml(p.issue || '')}</p>
+    <ul class="study-quotes">${claims}</ul>
+    ${notes ? `<details class="study-ours"><summary>Our notes on this paper (${p.review_notes.length})</summary><ul>${notes}</ul></details>` : ''}
+  </article>`;
+}
+
+function comparisonHtml(c) {
+  return `<article class="study-card">
+    <h4>${studyText(c.topic)}</h4>
+    <p class="study-ours"><strong>Our comparison of the papers:</strong> ${studyText(c.note)}</p>
+  </article>`;
 }
 
 // Range view: ?s=5&a=44&ae=47 stacks ayahs 44..47 of surah 5.
@@ -3394,6 +3508,16 @@ document.addEventListener('DOMContentLoaded', async () => {
   $('#btn-ayah-graph').addEventListener('click', () => openRelatedView(state.surah, state.ayah));
   $('#ayah-wbw-panel').addEventListener('toggle', () => {
     if ($('#ayah-wbw-panel').open) ensureWbwLoaded();
+  });
+  $('#ayah-study').addEventListener('click', (e) => {
+    const tab = e.target.closest('[data-tafsir]');
+    if (tab) {
+      state.study.tafsir = tab.dataset.tafsir;
+      renderStudyTafsir();
+      return;
+    }
+    const ref = e.target.closest('[data-ayah]');
+    if (ref) goToAyah(...ref.dataset.ayah.split(':').map(Number));
   });
   $('#ayah-treebank-panel').addEventListener('toggle', () => {
     if ($('#ayah-treebank-panel').open) ensureTreebankLoaded();

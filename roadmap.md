@@ -9,11 +9,13 @@ Status: `idea` → `in progress` → `done`.
 | # | Idea | Status | Notes |
 |---|------|--------|-------|
 | 4 | Compare ayahs side by side | idea | Two or more ayahs next to each other. "Compare with top neighbor" button can reuse `graph/neighbors.json`. |
-| 6 | Tafsir | idea | Needs new data + license check. Not cheap. |
 | 7 | Memorize: self-rating per ayah | idea | `Hafal` / `Belum` buttons per ayah, with last-practiced timestamp. Left out of Memorization mode v1. Store in `localStorage` (e.g. `quran-study:memorize:v1`). |
 | 8 | Memorize: progress list | idea | List of ayahs marked `Hafal`, with Export/Import JSON like the Saved tab. Depends on #7. |
+| 11 | Map of oaths | idea | Every oath in the Quran: what is sworn by, and the statement it supports. Method from the paper `sumpah-2021`. No data yet. |
 
 ## Done
+
+- **Study panels** — the Ayah view has three collapsible panels: `Tafsir` (Jalalayn, Al-Muntakhab, Al-Mukhtashar, As-Sa'di), `Word switches` and `Paper findings`. The last two are hidden when the ayah has no data. Panels stay open while moving between ayahs. New endpoint `/api/ayah/{s}/{a}/study`. Not done: range view, Export, CLI/MCP.
 
 - **Mushaf lines** — the Page and Memorize tabs lay a page out on its printed 15 lines (Madani mushaf), with the surah title and basmalah lines. Data: `processed/page_lines.json` from `scripts/fetch_page_lines.py` (quran.com `line_number`). The Page tab now shows WBW Uthmani text instead of Tanzil. Lines never wrap: the font shrinks with the box.
 

@@ -22,6 +22,7 @@ Features:
 - **Index** tab — sidebar lists groups & topics (v2) or A–Z topics (v1); main panel shows sub-topics and ayahs
 - Ayah view — index tags + **related ayahs** panel + **roots in this ayah** chips
 - Ayah view — collapsible **syntax tree** (morphology segments) + corpus treebank link
+- Ayah view — collapsible **tafsir** (4 Indonesian tafsirs), **word switches** and **paper findings** panels; the last two show only when the ayah has data
 - **Words** tab — search WBW glosses / Arabic forms → list ayahs containing that word
 - **Roots** tab — corpus-style dictionary: Arabic letter index → root dropdown → lemmas + occurrences; **Meanings** browse (Indonesian gloss groups → roots); search by Arabic word or Indonesian meaning
 - **Stats** tab — ayah/word/char counts, top words, per-surah table

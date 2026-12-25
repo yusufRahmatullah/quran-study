@@ -11,6 +11,7 @@ from quran.data import QuranStore
 from quran.graph_store import GraphStore
 from quran.index_store import IndexStore
 from quran.search import search
+from quran.study_store import StudyStore
 from quran.surahs import name as surah_name
 from quran.corpus_store import CorpusStore
 from quran.treebank_store import TreebankStore
@@ -27,6 +28,7 @@ corpus_store = CorpusStore()
 treebank_store = TreebankStore()
 page_store = PageStore()
 hadith_store = HadithStore()
+study_store = StudyStore(store)
 
 app = FastAPI(title='Quran')
 app.mount('/static', StaticFiles(directory=APP_DIR / 'static'), name='static')
@@ -184,6 +186,18 @@ async def api_ayah_hadith(
         'end': last,
         'total': len(rows),
         'hadith': rows,
+    })
+
+
+@app.get('/api/ayah/{surah}/{ayah}/study')
+async def api_ayah_study(surah: int, ayah: int) -> JSONResponse:
+    """Tafsirs, paper findings and word switches for one ayah."""
+    if not store.get_ayah(surah, ayah):
+        raise HTTPException(status_code=404, detail='ayah not found')
+    return JSONResponse({
+        'tafsirs': study_store.tafsirs(surah, ayah),
+        **study_store.papers(surah, ayah),
+        'switches': study_store.switches(surah, ayah),
     })
 
 
