@@ -343,6 +343,7 @@ async function loadStudy(box, surah, ayah) {
   box.studyData = data;
   renderStudyTafsir(box);
   renderStudyList(box, 'switches', data.switches.map(switchHtml));
+  renderStudyList(box, 'oaths', data.oaths.map(oathHtml));
   renderStudyList(box, 'papers', [
     ...data.papers.map(paperHtml),
     ...data.comparisons.map(comparisonHtml),
@@ -417,7 +418,7 @@ function switchHtml(s) {
     </div>`;
   }).join('');
   const quotes = [
-    ...s.tafsir.map((t) => `<li>“${studyText(t.quote)}” <span class="muted">— ${escapeHtml(t.title)}, ${t.ayah}</span></li>`),
+    ...s.tafsir.map(quoteHtml),
     ...s.papers.map((c) => `<li>${studyText(c.text)} <span class="muted">— paper: ${paperLink(c.paper)}, PDF p. ${c.pdf_page}</span></li>`),
   ].join('');
   return `<article class="study-card">
@@ -426,6 +427,27 @@ function switchHtml(s) {
     <p>${studyText(s.observation)}</p>
     ${quotes ? `<ul class="study-quotes">${quotes}</ul>` : ''}
     <p class="study-ours"><strong>Our reading, not a tafsir:</strong> ${studyText(s.reading)}</p>
+  </article>`;
+}
+
+function quoteHtml(t) {
+  return `<li>“${studyText(t.quote)}” <span class="muted">— ${escapeHtml(t.title)}, ${t.ayah}</span></li>`;
+}
+
+const OATH_SPEAKERS = { allah: 'Allah', prophet: 'The Prophet, told to by Allah,' };
+const OATH_STATUS = { stated: 'Statement is in the text', unstated: 'Statement is not in the text' };
+
+function oathHtml(o) {
+  const refButton = (ref) => ayahButton(...ref.split(':').map(Number));
+  const objects = o.objects.map((x) => `<li>${refButton(x.ref)} <span class="study-ar" dir="rtl" lang="ar">${escapeHtml(x.text)}</span> ${escapeHtml(x.label)}</li>`).join('');
+  const ours = [o.reading, ...o.patterns].filter(Boolean).map((n) => `<p>${studyText(n)}</p>`).join('');
+  return `<article class="study-card">
+    <span class="study-status">${o.disputed ? 'Not every tafsir reads this as an oath' : OATH_STATUS[o.answer.status]}</span>
+    <p><strong>${escapeHtml(OATH_SPEAKERS[o.speaker] || o.speaker)}</strong> swears by:</p>
+    <ul class="study-quotes">${objects}</ul>
+    <p><strong>Statement:</strong> ${studyText(o.answer.text)} ${o.answer.ayahs.map(refButton).join(' ')}</p>
+    ${o.tafsir.length ? `<ul class="study-quotes">${o.tafsir.map(quoteHtml).join('')}</ul>` : ''}
+    ${ours ? `<div class="study-ours"><strong>Our reading, not a tafsir:</strong> ${ours}</div>` : ''}
   </article>`;
 }
 

@@ -1,0 +1,2419 @@
+{
+ "patterns": [
+  {
+   "text": "Frasa \"بلى وربّ\" (ya, demi Tuhan) hanya ada di empat ayat. Di 34:3 dan 64:7 Nabi disuruh mengucapkannya kepada orang yang mengingkari kebangkitan. Di 6:30 dan 46:34 para pengingkar itu sendiri yang mengucapkannya di akhirat, tentang hal yang dulu mereka ingkari.",
+   "oaths": [
+    "saba-3",
+    "taghabun-7",
+    "pengingkar-kebangkitan",
+    "orang-kafir-neraka"
+   ]
+  },
+  {
+   "text": "Allah bersumpah dengan diri-Nya di sepuluh ayat, dan tujuh di antaranya tentang hari pembalasan. Di tiga ayat Nabi yang disuruh mengucapkannya (10:53, 34:3, 64:7), dan ketiganya menjawab keraguan atau ingkaran yang disebut di ayat yang sama.",
+   "oaths": [
+    "tahkim",
+    "yunus-53",
+    "hijr-92",
+    "nahl-56",
+    "nahl-63",
+    "maryam-68",
+    "saba-3",
+    "dzariyat-23",
+    "taghabun-7",
+    "maarij-40"
+   ]
+  },
+  {
+   "text": "Lima sumpah hanya memakai Al-Quran sebagai objeknya. Isinya tentang Al-Quran sendiri (43:3, 44:3), tentang kerasulan (36:3), atau tidak disebut (38:1, 50:1).",
+   "oaths": [
+    "yasin",
+    "sad",
+    "zukhruf",
+    "dukhan",
+    "qaf"
+   ]
+  },
+  {
+   "text": "Sumpah dengan huruf ta (تالله) ada sembilan. Tujuh diucapkan manusia. Dua diucapkan Allah, dan keduanya ada di surah An-Nahl (16:56, 16:63).",
+   "oaths": [
+    "nahl-56",
+    "nahl-63",
+    "saudara-yusuf-73",
+    "saudara-yusuf-85",
+    "saudara-yusuf-91",
+    "keluarga-yaqub",
+    "ibrahim",
+    "penghuni-neraka-97",
+    "penghuni-surga"
+   ]
+  }
+ ],
+ "oaths": [
+  {
+   "id": "tahkim",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "4:65",
+     "pos": 2,
+     "text": "وَرَبِّكَ",
+     "root": "ربب",
+     "label": "Tuhanmu",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "4:65"
+    ],
+    "text": "Mereka tidak beriman sampai menjadikan Rasul hakim atas perselisihan mereka."
+   },
+   "topic": "other",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "4:65",
+     "quote": "bersumpah dengan DzatNya yang mulia bahwasanya mereka tidaklah beriman"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#3"
+   ]
+  },
+  {
+   "id": "yunus-53",
+   "speaker": "prophet",
+   "objects": [
+    {
+     "ref": "10:53",
+     "pos": 6,
+     "text": "وَرَبِّىٓ",
+     "root": "ربب",
+     "label": "Tuhanku",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "10:53"
+    ],
+    "text": "Azab yang dijanjikan itu benar."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "10:53",
+     "quote": "dengan bersumpah atas kebenarannya"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#3"
+   ]
+  },
+  {
+   "id": "umur-nabi",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "15:72",
+     "pos": 1,
+     "text": "لَعَمْرُكَ",
+     "root": "عمر",
+     "label": "umur Nabi",
+     "kind": "human"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "15:72"
+    ],
+    "text": "Kaum Lut terombang-ambing dalam kemabukan."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "15:72",
+     "quote": "artinya demi hidupmu"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#7"
+   ],
+   "reading": "Di daftar ini, inilah satu-satunya sumpah Allah dengan satu orang tertentu yang disapa langsung."
+  },
+  {
+   "id": "hijr-92",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "15:92",
+     "pos": 1,
+     "text": "فَوَرَبِّكَ",
+     "root": "ربب",
+     "label": "Tuhanmu",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "15:92",
+     "15:93"
+    ],
+    "text": "Mereka semua akan ditanya tentang perbuatan mereka."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "15:92",
+     "quote": "Kami pasti akan bertanya kepada orang-orang yang menjadikan Al-Qur`ān terbagi-bagi"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#3"
+   ]
+  },
+  {
+   "id": "nahl-56",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "16:56",
+     "pos": 8,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "16:56"
+    ],
+    "text": "Kalian akan ditanya tentang apa yang kalian ada-adakan."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "muntakhab",
+     "ayah": "16:56",
+     "quote": "Demi keperkasaan-Ku, hai orang-orang musyrik"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "nahl-63",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "16:63",
+     "pos": 1,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "16:63"
+    ],
+    "text": "Rasul-rasul sudah diutus kepada umat sebelum Nabi."
+   },
+   "topic": "messenger",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "16:63",
+     "quote": "bukanlah utusan Allah yang pertama kali yang didustakan"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "maryam-68",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "19:68",
+     "pos": 1,
+     "text": "فَوَرَبِّكَ",
+     "root": "ربب",
+     "label": "Tuhanmu",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "19:68"
+    ],
+    "text": "Orang yang mengingkari kebangkitan akan dikumpulkan bersama setan."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "19:68",
+     "quote": "dengan rububiyahNya, sungguh Kami akan menghimpun orang-orang yang mengingkari kebangkitan"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#3"
+   ]
+  },
+  {
+   "id": "saba-3",
+   "speaker": "prophet",
+   "objects": [
+    {
+     "ref": "34:3",
+     "pos": 9,
+     "text": "وَرَبِّى",
+     "root": "ربب",
+     "label": "Tuhanku",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "34:3"
+    ],
+    "text": "Kiamat pasti datang."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "34:3",
+     "quote": "bersumpah tentang kebangkitan"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#3"
+   ]
+  },
+  {
+   "id": "dzariyat-23",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "51:23",
+     "pos": 1,
+     "text": "فَوَرَبِّ",
+     "root": "ربب",
+     "label": "Tuhan langit dan bumi",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "51:23"
+    ],
+    "text": "Yang dijanjikan itu benar, seperti kalian bisa berbicara."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "51:23",
+     "quote": "bersumpah bahwa janji dan balasanNya adalah benar"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "taghabun-7",
+   "speaker": "prophet",
+   "objects": [
+    {
+     "ref": "64:7",
+     "pos": 9,
+     "text": "وَرَبِّى",
+     "root": "ربب",
+     "label": "Tuhanku",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "64:7"
+    ],
+    "text": "Kalian pasti dibangkitkan, lalu diberi tahu apa yang kalian kerjakan."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "64:7",
+     "quote": "bersumpah terhadap Rabbnya akan adanya Hari Kebangkitan"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#3"
+   ]
+  },
+  {
+   "id": "maarij-40",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "70:40",
+     "pos": 3,
+     "text": "بِرَبِّ",
+     "root": "ربب",
+     "label": "Tuhan segala timur dan barat",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "70:40",
+     "70:41"
+    ],
+    "text": "Kami mampu mengganti mereka dengan yang lebih baik."
+   },
+   "topic": "other",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "70:40",
+     "quote": "Allah bersumpah dengan zat-Nya sendiri"
+    },
+    {
+     "id": "saadi",
+     "ayah": "70:40",
+     "quote": "untuk mengganti orang-orang seperti mereka"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#3"
+   ]
+  },
+  {
+   "id": "yasin",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "36:2",
+     "pos": 1,
+     "text": "وَٱلْقُرْءَانِ",
+     "root": "قرأ",
+     "label": "Al-Quran",
+     "kind": "quran"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "36:3"
+    ],
+    "text": "Muhammad termasuk para rasul."
+   },
+   "topic": "messenger",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "36:3",
+     "quote": "Inilah yang disumpahkan, yaitu kerasulan Muhammad"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#9"
+   ]
+  },
+  {
+   "id": "saffat",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "37:1",
+     "pos": 1,
+     "text": "وَٱلصَّـٰٓفَّـٰتِ",
+     "root": "صفف",
+     "label": "yang berbaris",
+     "kind": "angel"
+    },
+    {
+     "ref": "37:2",
+     "pos": 1,
+     "text": "فَٱلزَّٰجِرَٰتِ",
+     "root": "زجر",
+     "label": "yang menggiring",
+     "kind": "angel"
+    },
+    {
+     "ref": "37:3",
+     "pos": 1,
+     "text": "فَٱلتَّـٰلِيَـٰتِ",
+     "root": "تلو",
+     "label": "yang membacakan",
+     "kind": "angel"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "37:4"
+    ],
+    "text": "Tuhan kalian Esa."
+   },
+   "topic": "tawhid",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "37:1",
+     "quote": "maka Allah bersumpah dengan mereka menegaskan UluhiyahNya"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "37:3",
+     "quote": "Allah bersumpah dengan malaikat-malaikat yang membaca"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "37:3",
+     "quote": "demi para qari yang membacakan peringatan atau Alquran"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#9"
+   ]
+  },
+  {
+   "id": "sad",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "38:1",
+     "pos": 2,
+     "text": "وَٱلْقُرْءَانِ",
+     "root": "قرأ",
+     "label": "Al-Quran",
+     "kind": "quran"
+    }
+   ],
+   "answer": {
+    "status": "unstated",
+    "ayahs": [],
+    "text": "Isi sumpah tidak disebut, dan tafsir mengisinya dengan cara berbeda."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "38:1",
+     "quote": "Jawab dari qasamnya tidak disebutkan"
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "38:1",
+     "quote": "bahwa al-Qur'ân itu adalah benar dan tidak ada keraguan di dalamnya"
+    },
+    {
+     "id": "saadi",
+     "ayah": "38:1",
+     "quote": "pada hakikatnya yang digunakan bersumpah dan yang disumpahkan adalah satu (sama)"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "zukhruf",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "43:2",
+     "pos": 1,
+     "text": "وَٱلْكِتَـٰبِ",
+     "root": "كتب",
+     "label": "Kitab",
+     "kind": "quran"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "43:3"
+    ],
+    "text": "Al-Quran dijadikan berbahasa Arab supaya dipahami."
+   },
+   "topic": "quran",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "43:2",
+     "quote": "Inilah yang disumpahkan, al-Qur`an dijadikan dengan bahasa yang paling fasih"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "dukhan",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "44:2",
+     "pos": 1,
+     "text": "وَٱلْكِتَـٰبِ",
+     "root": "كتب",
+     "label": "Kitab",
+     "kind": "quran"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "44:3"
+    ],
+    "text": "Al-Quran diturunkan pada malam yang diberkahi."
+   },
+   "topic": "quran",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "44:2",
+     "quote": "Ini adalah sumpah dengan al-Qur`an atas al-Qur`an sendiri"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "qaf",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "50:1",
+     "pos": 2,
+     "text": "وَٱلْقُرْءَانِ",
+     "root": "قرأ",
+     "label": "Al-Quran",
+     "kind": "quran"
+    }
+   ],
+   "answer": {
+    "status": "unstated",
+    "ayahs": [],
+    "text": "Isi sumpah tidak disebut. Al-Mukhtashar mengisinya dengan kebangkitan, Al-Muntakhab dengan kerasulan."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "50:1",
+     "quote": "bahwa kalian pasti akan dibangkitkan pada hari Kiamat"
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "50:1",
+     "quote": "bahwa sesungguhnya Kami telah mengutusmu, wahai Muhammad"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "dzariyat",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "51:1",
+     "pos": 1,
+     "text": "وَٱلذَّٰرِيَـٰتِ",
+     "root": "ذرو",
+     "label": "angin yang menerbangkan",
+     "kind": "nature"
+    },
+    {
+     "ref": "51:2",
+     "pos": 1,
+     "text": "فَٱلْحَـٰمِلَـٰتِ",
+     "root": "حمل",
+     "label": "awan yang mengandung air",
+     "kind": "nature"
+    },
+    {
+     "ref": "51:3",
+     "pos": 1,
+     "text": "فَٱلْجَـٰرِيَـٰتِ",
+     "root": "جري",
+     "label": "kapal yang berlayar",
+     "kind": "nature"
+    },
+    {
+     "ref": "51:4",
+     "pos": 1,
+     "text": "فَٱلْمُقَسِّمَـٰتِ",
+     "root": "قسم",
+     "label": "malaikat yang membagi urusan",
+     "kind": "angel"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "51:5",
+     "51:6"
+    ],
+    "text": "Yang dijanjikan itu benar, dan pembalasan pasti terjadi."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "51:1",
+     "quote": "bersumpah atas Hari Pembalasan"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#9"
+   ]
+  },
+  {
+   "id": "dzariyat-langit",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "51:7",
+     "pos": 1,
+     "text": "وَٱلسَّمَآءِ",
+     "root": "سمو",
+     "label": "langit yang punya jalan-jalan",
+     "kind": "sky"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "51:8"
+    ],
+    "text": "Ucapan kalian saling bertentangan."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "muntakhab",
+     "ayah": "51:7",
+     "quote": "bahwa apa yang kalian katakan itu rancu"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "tur",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "52:1",
+     "pos": 1,
+     "text": "وَٱلطُّورِ",
+     "root": "طور",
+     "label": "bukit Tur",
+     "kind": "place"
+    },
+    {
+     "ref": "52:2",
+     "pos": 1,
+     "text": "وَكِتَـٰبٍۢ",
+     "root": "كتب",
+     "label": "kitab yang ditulis",
+     "kind": "quran"
+    },
+    {
+     "ref": "52:4",
+     "pos": 1,
+     "text": "وَٱلْبَيْتِ",
+     "root": "بيت",
+     "label": "Baitulmakmur",
+     "kind": "place"
+    },
+    {
+     "ref": "52:5",
+     "pos": 1,
+     "text": "وَٱلسَّقْفِ",
+     "root": "سقف",
+     "label": "atap yang ditinggikan (langit)",
+     "kind": "sky"
+    },
+    {
+     "ref": "52:6",
+     "pos": 1,
+     "text": "وَٱلْبَحْرِ",
+     "root": "بحر",
+     "label": "laut",
+     "kind": "nature"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "52:7",
+     "52:8"
+    ],
+    "text": "Azab Tuhanmu pasti terjadi."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "52:1",
+     "quote": "atas adanya hari kebangkitan"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "52:2",
+     "quote": "Dia juga bersumpah dengan Al-Qur`ān"
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "52:1",
+     "quote": "demi kitab suci yang turun dari Allah"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "najm",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "53:1",
+     "pos": 1,
+     "text": "وَٱلنَّجْمِ",
+     "root": "نجم",
+     "label": "bintang",
+     "kind": "sky"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "53:2",
+     "53:3",
+     "53:4"
+    ],
+    "text": "Nabi tidak sesat, dan ucapannya adalah wahyu."
+   },
+   "topic": "messenger",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "53:2",
+     "quote": "Tujuan sumpah pada ayat ini adalah penyucian untuk Rasulullah"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "waqiah",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "56:75",
+     "pos": 3,
+     "text": "بِمَوَٰقِعِ",
+     "root": "وقع",
+     "label": "tempat beredarnya bintang",
+     "kind": "sky"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "56:77",
+     "56:78"
+    ],
+    "text": "Ini Al-Quran yang mulia, di kitab yang terpelihara."
+   },
+   "topic": "quran",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "56:77",
+     "quote": "Adapun yang disumpahkan atasnya adalah penetapan al-Qur`an"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#9"
+   ]
+  },
+  {
+   "id": "qalam",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "68:1",
+     "pos": 2,
+     "text": "وَٱلْقَلَمِ",
+     "root": "قلم",
+     "label": "pena",
+     "kind": "other"
+    },
+    {
+     "ref": "68:1",
+     "pos": 4,
+     "text": "يَسْطُرُونَ",
+     "root": "سطر",
+     "label": "apa yang mereka tulis",
+     "kind": "other"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "68:2",
+     "68:3",
+     "68:4"
+    ],
+    "text": "Nabi tidak gila, pahalanya tidak putus, dan akhlaknya agung."
+   },
+   "topic": "messenger",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "68:1",
+     "quote": "ini menafikan sifat gila yang dituduhkan itu"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "haqqah",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "69:38",
+     "pos": 4,
+     "text": "تُبْصِرُونَ",
+     "root": "بصر",
+     "label": "yang kalian lihat",
+     "kind": "other"
+    },
+    {
+     "ref": "69:39",
+     "pos": 3,
+     "text": "تُبْصِرُونَ",
+     "root": "بصر",
+     "label": "yang tidak kalian lihat",
+     "kind": "other"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "69:40",
+     "69:41",
+     "69:42",
+     "69:43"
+    ],
+    "text": "Al-Quran dibawa utusan yang mulia, bukan ucapan penyair atau dukun."
+   },
+   "topic": "quran",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "69:38",
+     "quote": "hal itu mencakup seluruh makhluk, bahkan juga mencakup DzatNya Yang Mahasuci"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "muddatstsir",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "74:32",
+     "pos": 2,
+     "text": "وَٱلْقَمَرِ",
+     "root": "قمر",
+     "label": "bulan",
+     "kind": "sky"
+    },
+    {
+     "ref": "74:33",
+     "pos": 1,
+     "text": "وَٱلَّيْلِ",
+     "root": "ليل",
+     "label": "malam ketika berlalu",
+     "kind": "time"
+    },
+    {
+     "ref": "74:34",
+     "pos": 1,
+     "text": "وَٱلصُّبْحِ",
+     "root": "صبح",
+     "label": "subuh ketika terang",
+     "kind": "time"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "74:35"
+    ],
+    "text": "Saqar adalah salah satu bencana terbesar."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "74:35",
+     "quote": "Obyek yang disumpahkan Allah"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "qiyamah",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "75:1",
+     "pos": 4,
+     "text": "ٱلْقِيَـٰمَةِ",
+     "root": "قوم",
+     "label": "hari kiamat",
+     "kind": "time"
+    },
+    {
+     "ref": "75:2",
+     "pos": 3,
+     "text": "بِٱلنَّفْسِ",
+     "root": "نفس",
+     "label": "jiwa yang menyesali diri",
+     "kind": "human"
+    }
+   ],
+   "answer": {
+    "status": "unstated",
+    "ayahs": [
+     "75:3",
+     "75:4"
+    ],
+    "text": "Isi sumpah tidak disebut. Tafsir mengambilnya dari ayat 3: manusia akan dibangkitkan."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "75:2",
+     "quote": "Jawab Qasam tidak disebutkan"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "75:2",
+     "quote": "Allah bersumpah dengan dua hal ini bahwa Allah akan membangkitkan"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#4"
+   ]
+  },
+  {
+   "id": "mursalat",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "77:1",
+     "pos": 1,
+     "text": "وَٱلْمُرْسَلَـٰتِ",
+     "root": "رسل",
+     "label": "yang diutus",
+     "kind": "angel"
+    },
+    {
+     "ref": "77:2",
+     "pos": 1,
+     "text": "فَٱلْعَـٰصِفَـٰتِ",
+     "root": "عصف",
+     "label": "yang bertiup kencang",
+     "kind": "nature"
+    },
+    {
+     "ref": "77:3",
+     "pos": 1,
+     "text": "وَٱلنَّـٰشِرَٰتِ",
+     "root": "نشر",
+     "label": "yang menyebarkan",
+     "kind": "nature"
+    },
+    {
+     "ref": "77:4",
+     "pos": 1,
+     "text": "فَٱلْفَـٰرِقَـٰتِ",
+     "root": "فرق",
+     "label": "yang membedakan",
+     "kind": "angel"
+    },
+    {
+     "ref": "77:5",
+     "pos": 1,
+     "text": "فَٱلْمُلْقِيَـٰتِ",
+     "root": "لقي",
+     "label": "yang menyampaikan peringatan",
+     "kind": "angel"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "77:7"
+    ],
+    "text": "Yang dijanjikan kepada kalian pasti terjadi."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "77:1",
+     "quote": "bersumpah atas kebangkitan dan pembalasan terhadap amal-amal."
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "77:1",
+     "quote": "Allah bersumpah dengan angin yang beriringan seperti barisan kuda."
+    },
+    {
+     "id": "muntakhab",
+     "ayah": "77:1",
+     "quote": "Aku bersumpah demi ayat-ayat yang dikirim melalui Jibril kepada Muhammad"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "naziat",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "79:1",
+     "pos": 1,
+     "text": "وَٱلنَّـٰزِعَـٰتِ",
+     "root": "نزع",
+     "label": "yang mencabut",
+     "kind": "angel"
+    },
+    {
+     "ref": "79:2",
+     "pos": 1,
+     "text": "وَٱلنَّـٰشِطَـٰتِ",
+     "root": "نشط",
+     "label": "yang mencabut dengan lembut",
+     "kind": "angel"
+    },
+    {
+     "ref": "79:3",
+     "pos": 1,
+     "text": "وَٱلسَّـٰبِحَـٰتِ",
+     "root": "سبح",
+     "label": "yang turun dengan cepat",
+     "kind": "angel"
+    },
+    {
+     "ref": "79:4",
+     "pos": 1,
+     "text": "فَٱلسَّـٰبِقَـٰتِ",
+     "root": "سبق",
+     "label": "yang mendahului",
+     "kind": "angel"
+    },
+    {
+     "ref": "79:5",
+     "pos": 1,
+     "text": "فَٱلْمُدَبِّرَٰتِ",
+     "root": "دبر",
+     "label": "yang mengatur urusan",
+     "kind": "angel"
+    }
+   ],
+   "answer": {
+    "status": "unstated",
+    "ayahs": [
+     "79:6"
+    ],
+    "text": "Isi sumpah tidak disebut. Tafsir mengisinya dengan kebangkitan."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "79:5",
+     "quote": "Jawab daripada semua qasam yang telah disebutkan di atas tidak disebutkan"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "79:5",
+     "quote": "bahwa Dia pasti akan membangkitkan mereka"
+    },
+    {
+     "id": "saadi",
+     "ayah": "79:1",
+     "quote": "Kemungkinan yang menjadi obyek sumpah adalah pembalasan dan kebangkitan"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "takwir",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "81:15",
+     "pos": 3,
+     "text": "بِٱلْخُنَّسِ",
+     "root": "خنس",
+     "label": "bintang yang tersembunyi",
+     "kind": "sky"
+    },
+    {
+     "ref": "81:17",
+     "pos": 1,
+     "text": "وَٱلَّيْلِ",
+     "root": "ليل",
+     "label": "malam",
+     "kind": "time"
+    },
+    {
+     "ref": "81:18",
+     "pos": 1,
+     "text": "وَٱلصُّبْحِ",
+     "root": "صبح",
+     "label": "subuh ketika menyingsing",
+     "kind": "time"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "81:19",
+     "81:20",
+     "81:21"
+    ],
+    "text": "Al-Quran dibawa utusan yang mulia dan tepercaya."
+   },
+   "topic": "quran",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "81:19",
+     "quote": "karena kuatnya sanad al-Qur`an, keluhurannya, dan terjaga dari setiap setan yang terkutuk"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "insyiqaq",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "84:16",
+     "pos": 3,
+     "text": "بِٱلشَّفَقِ",
+     "root": "شفق",
+     "label": "cahaya merah senja",
+     "kind": "time"
+    },
+    {
+     "ref": "84:17",
+     "pos": 1,
+     "text": "وَٱلَّيْلِ",
+     "root": "ليل",
+     "label": "malam",
+     "kind": "time"
+    },
+    {
+     "ref": "84:18",
+     "pos": 1,
+     "text": "وَٱلْقَمَرِ",
+     "root": "قمر",
+     "label": "bulan purnama",
+     "kind": "sky"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "84:19"
+    ],
+    "text": "Kalian akan melewati tingkat demi tingkat."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "84:19",
+     "quote": "pasti melewati tahapan demi tahapan"
+    }
+   ],
+   "papers": [],
+   "reading": "Tiga objeknya juga bertahap: senja, malam, lalu bulan yang menjadi purnama. Isinya pun tentang tahapan."
+  },
+  {
+   "id": "buruj",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "85:1",
+     "pos": 1,
+     "text": "وَٱلسَّمَآءِ",
+     "root": "سمو",
+     "label": "langit yang punya gugusan bintang",
+     "kind": "sky"
+    },
+    {
+     "ref": "85:2",
+     "pos": 1,
+     "text": "وَٱلْيَوْمِ",
+     "root": "يوم",
+     "label": "hari yang dijanjikan",
+     "kind": "time"
+    },
+    {
+     "ref": "85:3",
+     "pos": 1,
+     "text": "وَشَاهِدٍۢ",
+     "root": "شهد",
+     "label": "yang menyaksikan",
+     "kind": "other"
+    },
+    {
+     "ref": "85:3",
+     "pos": 2,
+     "text": "وَمَشْهُودٍۢ",
+     "root": "شهد",
+     "label": "yang disaksikan",
+     "kind": "other"
+    }
+   ],
+   "answer": {
+    "status": "unstated",
+    "ayahs": [],
+    "text": "Isi sumpah diperselisihkan. As-Sa'di menyebut dua pendapat: tanda-tanda kebesaran itu sendiri, atau firman sesudahnya (ayat 4)."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "85:1",
+     "quote": "Obyek sumpahnya adalah tanda-tanda kebesaran Allah"
+    },
+    {
+     "id": "saadi",
+     "ayah": "85:1",
+     "quote": "bahwa obyek sumpah adalah FirmanNya"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "tariq",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "86:1",
+     "pos": 1,
+     "text": "وَٱلسَّمَآءِ",
+     "root": "سمو",
+     "label": "langit",
+     "kind": "sky"
+    },
+    {
+     "ref": "86:1",
+     "pos": 2,
+     "text": "وَٱلطَّارِقِ",
+     "root": "طرق",
+     "label": "bintang yang datang malam hari",
+     "kind": "sky"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "86:4"
+    ],
+    "text": "Setiap jiwa ada penjaganya."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "86:3",
+     "quote": "Yang menjadi Jawab Qasam ialah"
+    },
+    {
+     "id": "saadi",
+     "ayah": "86:4",
+     "quote": "dan amal yang dijaganya akan dibalas"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "tariq-hujan",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "86:11",
+     "pos": 1,
+     "text": "وَٱلسَّمَآءِ",
+     "root": "سمو",
+     "label": "langit yang menurunkan hujan",
+     "kind": "sky"
+    },
+    {
+     "ref": "86:12",
+     "pos": 1,
+     "text": "وَٱلْأَرْضِ",
+     "root": "أرض",
+     "label": "bumi yang merekah",
+     "kind": "nature"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "86:13",
+     "86:14"
+    ],
+    "text": "Al-Quran adalah ucapan yang memisahkan benar dan salah."
+   },
+   "topic": "quran",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "86:13",
+     "quote": "adalah ucapan yang membedakan antara yang benar dan yang bathil"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "fajr",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "89:1",
+     "pos": 1,
+     "text": "وَٱلْفَجْرِ",
+     "root": "فجر",
+     "label": "fajar",
+     "kind": "time"
+    },
+    {
+     "ref": "89:2",
+     "pos": 1,
+     "text": "وَلَيَالٍ",
+     "root": "ليل",
+     "label": "sepuluh malam",
+     "kind": "time"
+    },
+    {
+     "ref": "89:3",
+     "pos": 1,
+     "text": "وَٱلشَّفْعِ",
+     "root": "شفع",
+     "label": "yang genap",
+     "kind": "other"
+    },
+    {
+     "ref": "89:3",
+     "pos": 2,
+     "text": "وَٱلْوَتْرِ",
+     "root": "وتر",
+     "label": "yang ganjil",
+     "kind": "other"
+    },
+    {
+     "ref": "89:4",
+     "pos": 1,
+     "text": "وَٱلَّيْلِ",
+     "root": "ليل",
+     "label": "malam ketika berlalu",
+     "kind": "time"
+    }
+   ],
+   "answer": {
+    "status": "unstated",
+    "ayahs": [],
+    "text": "Isi sumpah tidak disebut. Dua tafsir menyebut pembalasan."
+   },
+   "topic": "reckoning",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "89:5",
+     "quote": "Jawab dari Qasam tidak disebutkan"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "89:4",
+     "quote": "kalian akan dibalas atas perbuatan kalian"
+    },
+    {
+     "id": "saadi",
+     "ayah": "89:1",
+     "quote": "apa yang disumpahkan itulah yang men-jadi obyek sumpah"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#6"
+   ]
+  },
+  {
+   "id": "balad",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "90:1",
+     "pos": 4,
+     "text": "ٱلْبَلَدِ",
+     "root": "بلد",
+     "label": "kota Makkah",
+     "kind": "place"
+    },
+    {
+     "ref": "90:3",
+     "pos": 1,
+     "text": "وَوَالِدٍۢ",
+     "root": "ولد",
+     "label": "bapak",
+     "kind": "human"
+    },
+    {
+     "ref": "90:3",
+     "pos": 3,
+     "text": "وَلَدَ",
+     "root": "ولد",
+     "label": "anaknya",
+     "kind": "human"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "90:4"
+    ],
+    "text": "Manusia diciptakan dalam susah payah."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "90:4",
+     "quote": "Yang menjadi obyek sumpah adalah Firman Allah"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "syams",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "91:1",
+     "pos": 1,
+     "text": "وَٱلشَّمْسِ",
+     "root": "شمس",
+     "label": "matahari",
+     "kind": "sky"
+    },
+    {
+     "ref": "91:1",
+     "pos": 2,
+     "text": "وَضُحَىٰهَا",
+     "root": "ضحو",
+     "label": "cahaya paginya",
+     "kind": "time"
+    },
+    {
+     "ref": "91:2",
+     "pos": 1,
+     "text": "وَٱلْقَمَرِ",
+     "root": "قمر",
+     "label": "bulan",
+     "kind": "sky"
+    },
+    {
+     "ref": "91:3",
+     "pos": 1,
+     "text": "وَٱلنَّهَارِ",
+     "root": "نهر",
+     "label": "siang",
+     "kind": "time"
+    },
+    {
+     "ref": "91:4",
+     "pos": 1,
+     "text": "وَٱلَّيْلِ",
+     "root": "ليل",
+     "label": "malam",
+     "kind": "time"
+    },
+    {
+     "ref": "91:5",
+     "pos": 1,
+     "text": "وَٱلسَّمَآءِ",
+     "root": "سمو",
+     "label": "langit",
+     "kind": "sky"
+    },
+    {
+     "ref": "91:6",
+     "pos": 1,
+     "text": "وَٱلْأَرْضِ",
+     "root": "أرض",
+     "label": "bumi",
+     "kind": "nature"
+    },
+    {
+     "ref": "91:7",
+     "pos": 1,
+     "text": "وَنَفْسٍۢ",
+     "root": "نفس",
+     "label": "jiwa",
+     "kind": "human"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "91:9",
+     "91:10"
+    ],
+    "text": "Beruntung orang yang menyucikan jiwanya, rugi orang yang mengotorinya."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "91:9",
+     "quote": "sengaja tidak disebutkan huruf Lam Taukidnya"
+    },
+    {
+     "id": "saadi",
+     "ayah": "91:1",
+     "quote": "atas jiwa yang beruntung dan jiwa-jiwa lain yang keji"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#6",
+    "syams-2025#1",
+    "syams-2025#3",
+    "syams-2025#6",
+    "syams-2025#8"
+   ],
+   "reading": "Objek terakhir (jiwa) langsung menjadi pokok isi sumpahnya."
+  },
+  {
+   "id": "lail",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "92:1",
+     "pos": 1,
+     "text": "وَٱلَّيْلِ",
+     "root": "ليل",
+     "label": "malam",
+     "kind": "time"
+    },
+    {
+     "ref": "92:2",
+     "pos": 1,
+     "text": "وَٱلنَّهَارِ",
+     "root": "نهر",
+     "label": "siang",
+     "kind": "time"
+    },
+    {
+     "ref": "92:3",
+     "pos": 2,
+     "text": "خَلَقَ",
+     "root": "خلق",
+     "label": "penciptaan laki-laki dan perempuan",
+     "kind": "human"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "92:4"
+    ],
+    "text": "Usaha kalian berbeda-beda."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "92:4",
+     "quote": "Inilah yang disumpahkan Allah"
+    },
+    {
+     "id": "saadi",
+     "ayah": "92:3",
+     "quote": "sumpah dalam ayat ini adalah dengan DiriNya Yang Mahamulia"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#6",
+    "sumpah-2021#9"
+   ],
+   "reading": "Objeknya berpasangan dan berlawanan (malam dan siang, laki-laki dan perempuan). Isinya juga tentang perbedaan."
+  },
+  {
+   "id": "duha",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "93:1",
+     "pos": 1,
+     "text": "وَٱلضُّحَىٰ",
+     "root": "ضحو",
+     "label": "waktu duha",
+     "kind": "time"
+    },
+    {
+     "ref": "93:2",
+     "pos": 1,
+     "text": "وَٱلَّيْلِ",
+     "root": "ليل",
+     "label": "malam ketika sunyi",
+     "kind": "time"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "93:3",
+     "93:4",
+     "93:5"
+    ],
+    "text": "Tuhanmu tidak meninggalkanmu dan tidak membencimu."
+   },
+   "topic": "messenger",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "93:1",
+     "quote": "atas perhatian Allah"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "93:5",
+     "quote": "Sampai di sini selesailah Jawab Qasam"
+    }
+   ],
+   "papers": [
+    "duha-1991#1",
+    "duha-1991#2",
+    "duha-1991#4"
+   ]
+  },
+  {
+   "id": "tin",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "95:1",
+     "pos": 1,
+     "text": "وَٱلتِّينِ",
+     "root": "تين",
+     "label": "tin",
+     "kind": "nature"
+    },
+    {
+     "ref": "95:1",
+     "pos": 2,
+     "text": "وَٱلزَّيْتُونِ",
+     "root": "زيت",
+     "label": "zaitun",
+     "kind": "nature"
+    },
+    {
+     "ref": "95:2",
+     "pos": 1,
+     "text": "وَطُورِ",
+     "root": "طور",
+     "label": "bukit Sinai",
+     "kind": "place"
+    },
+    {
+     "ref": "95:3",
+     "pos": 2,
+     "text": "ٱلْبَلَدِ",
+     "root": "بلد",
+     "label": "kota Makkah",
+     "kind": "place"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "95:4",
+     "95:5",
+     "95:6"
+    ],
+    "text": "Manusia diciptakan dalam bentuk terbaik, lalu bisa jatuh ke yang terendah."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "95:4",
+     "quote": "Yang disumpahkan adalah FirmanNya"
+    }
+   ],
+   "papers": [
+    "sumpah-2021#6",
+    "sumpah-2021#8"
+   ]
+  },
+  {
+   "id": "adiyat",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "100:1",
+     "pos": 1,
+     "text": "وَٱلْعَـٰدِيَـٰتِ",
+     "root": "عدو",
+     "label": "kuda yang berlari",
+     "kind": "nature"
+    },
+    {
+     "ref": "100:2",
+     "pos": 1,
+     "text": "فَٱلْمُورِيَـٰتِ",
+     "root": "وري",
+     "label": "kuda yang memercikkan api",
+     "kind": "nature"
+    },
+    {
+     "ref": "100:3",
+     "pos": 1,
+     "text": "فَٱلْمُغِيرَٰتِ",
+     "root": "غير",
+     "label": "kuda yang menyerang di pagi hari",
+     "kind": "nature"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "100:6",
+     "100:7",
+     "100:8"
+    ],
+    "text": "Manusia sangat ingkar kepada Tuhannya."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "100:6",
+     "quote": "Dan yang disumpahkan adalah Firman Allah"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "asr",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "103:1",
+     "pos": 1,
+     "text": "وَٱلْعَصْرِ",
+     "root": "عصر",
+     "label": "masa",
+     "kind": "time"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "103:2",
+     "103:3"
+    ],
+    "text": "Manusia rugi, kecuali yang beriman, beramal saleh, dan saling menasihati."
+   },
+   "topic": "human",
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "103:1",
+     "quote": "bahwa manusia itu rugi"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "103:1",
+     "quote": "bersumpah dengan waktu asar"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "musyrik-akhirat",
+   "speaker": "Orang musyrik di akhirat",
+   "objects": [
+    {
+     "ref": "6:23",
+     "pos": 8,
+     "text": "وَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "6:23"
+    ],
+    "text": "Kami tidak pernah menyekutukan Allah."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "6:23",
+     "quote": "mereka berani bersumpah bahwa mereka tidak menyekutukan Allah"
+    }
+   ],
+   "papers": [],
+   "reading": "Ayat berikutnya (6:24) menyebut sumpah ini dusta."
+  },
+  {
+   "id": "pengingkar-kebangkitan",
+   "speaker": "Pengingkar kebangkitan di akhirat",
+   "objects": [
+    {
+     "ref": "6:30",
+     "pos": 13,
+     "text": "وَرَبِّنَا ۚ",
+     "root": "ربب",
+     "label": "Tuhan kami",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "6:30"
+    ],
+    "text": "Ya, kebangkitan ini benar."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [],
+   "papers": []
+  },
+  {
+   "id": "saudara-yusuf-73",
+   "speaker": "Saudara-saudara Yusuf",
+   "objects": [
+    {
+     "ref": "12:73",
+     "pos": 2,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "12:73"
+    ],
+    "text": "Kami tidak datang untuk merusak, dan kami bukan pencuri."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "12:73",
+     "quote": "sumpah yang di dalamnya terkandung makna takjub"
+    },
+    {
+     "id": "saadi",
+     "ayah": "12:73",
+     "quote": "bersumpah berdasarkan keyakinan mereka"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "saudara-yusuf-85",
+   "speaker": "Saudara-saudara Yusuf",
+   "objects": [
+    {
+     "ref": "12:85",
+     "pos": 2,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "12:85"
+    ],
+    "text": "Ayah akan terus mengingat Yusuf sampai sakit atau binasa."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [],
+   "papers": []
+  },
+  {
+   "id": "saudara-yusuf-91",
+   "speaker": "Saudara-saudara Yusuf",
+   "objects": [
+    {
+     "ref": "12:91",
+     "pos": 2,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "12:91"
+    ],
+    "text": "Allah melebihkan kamu atas kami, dan kami bersalah."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [],
+   "papers": []
+  },
+  {
+   "id": "keluarga-yaqub",
+   "speaker": "Keluarga Yakub",
+   "objects": [
+    {
+     "ref": "12:95",
+     "pos": 2,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "12:95"
+    ],
+    "text": "Ayah masih dalam kekeliruan yang lama."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [],
+   "papers": []
+  },
+  {
+   "id": "ibrahim",
+   "speaker": "Ibrahim",
+   "objects": [
+    {
+     "ref": "21:57",
+     "pos": 1,
+     "text": "وَتَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "21:57"
+    ],
+    "text": "Aku akan melakukan tipu daya terhadap berhala kalian."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "mukhtashar",
+     "ayah": "21:57",
+     "quote": "berkata kepada dirinya sendiri tanpa didengar oleh kaumnya"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "penyihir-firaun",
+   "speaker": "Para penyihir Fir'aun",
+   "objects": [
+    {
+     "ref": "26:44",
+     "pos": 5,
+     "text": "بِعِزَّةِ",
+     "root": "عزز",
+     "label": "kekuasaan Fir'aun",
+     "kind": "human"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "26:44"
+    ],
+    "text": "Kami pasti menang."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "26:44",
+     "quote": "sumpah mereka atas nama keperkasaan Fir'aun"
+    }
+   ],
+   "papers": [],
+   "reading": "Kata yang dipakai sama dengan sumpah Iblis di 38:82, yaitu 'izzah. Iblis memakai 'izzah Allah, para penyihir memakai 'izzah Fir'aun, dan mereka kalah di ayat berikutnya."
+  },
+  {
+   "id": "penghuni-neraka-97",
+   "speaker": "Penghuni neraka",
+   "objects": [
+    {
+     "ref": "26:97",
+     "pos": 1,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "26:97"
+    ],
+    "text": "Kami dulu di kesesatan yang nyata."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [],
+   "papers": []
+  },
+  {
+   "id": "penghuni-surga",
+   "speaker": "Penghuni surga",
+   "objects": [
+    {
+     "ref": "37:56",
+     "pos": 2,
+     "text": "تَٱللَّهِ",
+     "root": "أله",
+     "label": "Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "37:56"
+    ],
+    "text": "Kamu hampir mencelakakan aku."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "37:56",
+     "quote": "dengan nada mengejek"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "iblis",
+   "speaker": "Iblis",
+   "objects": [
+    {
+     "ref": "38:82",
+     "pos": 2,
+     "text": "فَبِعِزَّتِكَ",
+     "root": "عزز",
+     "label": "kekuasaan Allah",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "38:82"
+    ],
+    "text": "Aku akan menyesatkan mereka semua."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [
+    {
+     "id": "saadi",
+     "ayah": "38:82",
+     "quote": "bermakna sumpah"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "orang-kafir-neraka",
+   "speaker": "Orang kafir di depan neraka",
+   "objects": [
+    {
+     "ref": "46:34",
+     "pos": 12,
+     "text": "وَرَبِّنَا ۚ",
+     "root": "ربب",
+     "label": "Tuhan kami",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "46:34"
+    ],
+    "text": "Ya, azab ini benar."
+   },
+   "topic": null,
+   "disputed": false,
+   "tafsir": [],
+   "papers": []
+  },
+  {
+   "id": "iblis-araf",
+   "speaker": "Iblis",
+   "objects": [
+    {
+     "ref": "7:16",
+     "pos": 3,
+     "text": "أَغْوَيْتَنِى",
+     "root": "غوي",
+     "label": "penyesatan dari Allah",
+     "kind": "other"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "7:16"
+    ],
+    "text": "Aku akan menghalangi mereka dari jalan-Mu."
+   },
+   "topic": null,
+   "disputed": true,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "7:16",
+     "quote": "huruf ba mengandung makna qasam/sumpah"
+    },
+    {
+     "id": "mukhtashar",
+     "ayah": "7:16",
+     "quote": "Karena Engkau telah menyesatkanku"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "iblis-hijr",
+   "speaker": "Iblis",
+   "objects": [
+    {
+     "ref": "15:39",
+     "pos": 4,
+     "text": "أَغْوَيْتَنِى",
+     "root": "غوي",
+     "label": "penyesatan dari Allah",
+     "kind": "other"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "15:39"
+    ],
+    "text": "Aku akan menghias kejahatan dan menyesatkan mereka semua."
+   },
+   "topic": null,
+   "disputed": true,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "15:39",
+     "quote": "huruf ba pada lafal bimaa adalah bermakna qasam"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "penyihir-beriman",
+   "speaker": "Para penyihir setelah beriman",
+   "objects": [
+    {
+     "ref": "20:72",
+     "pos": 10,
+     "text": "فَطَرَنَا ۖ",
+     "root": "فطر",
+     "label": "Yang menciptakan kami",
+     "kind": "allah"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "20:72"
+    ],
+    "text": "Kami tidak akan memilih kamu di atas bukti yang datang kepada kami."
+   },
+   "topic": null,
+   "disputed": true,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "20:72",
+     "quote": "Kalimat ini dapat diartikan sebagai Qasam atau sumpah"
+    }
+   ],
+   "papers": [],
+   "reading": "Kalau dibaca sebagai sumpah, sumpah para penyihir berubah: dari kekuasaan Fir'aun (26:44) ke Yang menciptakan mereka."
+  },
+  {
+   "id": "musa",
+   "speaker": "Musa",
+   "objects": [
+    {
+     "ref": "28:17",
+     "pos": 4,
+     "text": "أَنْعَمْتَ",
+     "root": "نعم",
+     "label": "nikmat dari Allah",
+     "kind": "other"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "28:17"
+    ],
+    "text": "Aku tidak akan menjadi penolong orang yang berdosa."
+   },
+   "topic": null,
+   "disputed": true,
+   "tafsir": [
+    {
+     "id": "jalalayn",
+     "ayah": "28:17",
+     "quote": "Demi nikmat yang telah Engkau limpahkan"
+    }
+   ],
+   "papers": []
+  },
+  {
+   "id": "ucapan-nabi",
+   "speaker": "allah",
+   "objects": [
+    {
+     "ref": "43:88",
+     "pos": 1,
+     "text": "وَقِيلِهِۦ",
+     "root": "قول",
+     "label": "ucapan Nabi",
+     "kind": "other"
+    }
+   ],
+   "answer": {
+    "status": "stated",
+    "ayahs": [
+     "43:88"
+    ],
+    "text": "Mereka kaum yang tidak beriman."
+   },
+   "topic": "human",
+   "disputed": true,
+   "tafsir": [
+    {
+     "id": "muntakhab",
+     "ayah": "43:88",
+     "quote": "Aku bersumpah dengan ucapan Muhammad"
+    },
+    {
+     "id": "jalalayn",
+     "ayah": "43:88",
+     "quote": "dan berkatalah dia"
+    }
+   ],
+   "papers": []
+  }
+ ]
+}

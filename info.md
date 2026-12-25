@@ -191,6 +191,26 @@ files:
   - `status` — `explained` (a tafsir gives a reason for the word), `context` (a tafsir shows what differs between the ayahs, not why the word changes), `open` (the four tafsirs do not explain it)
 - `by_ayah.json` — `"surah:ayah"` → switch ids. Built by `scripts/build_switches.py`
 
+## Oaths
+directory: `processed/oaths/`
+
+Every oath in the Quran that has an oath letter (`و`, `ت`, `ب`), `أقسم` or `لعمرك`: what is sworn by, and the statement it supports. Method from the paper `sumpah-2021`. Not included: oaths known only from the letter lam (3:186), and reports that someone swore (5:53, 9:42).
+
+files:
+- `oaths.json` — source of truth, edit this one
+  - `patterns[]` — our own notes that hold across several oaths (`text`, `oaths` = ids)
+  - `oaths[]`:
+    - `speaker` — `allah`, `prophet` (Allah tells the Prophet to swear), or a name in Indonesian
+    - `objects[]` — `ref`, `pos` (as in `wbw.json`), `text`, `root`, `label`, `kind` (`allah`, `quran`, `angel`, `sky`, `time`, `place`, `nature`, `human`, `other`)
+    - `answer` — the statement: `status` (`stated` or `unstated` in the text), `ayahs`, `text` (our summary)
+    - `topic` — what the statement is about: `tawhid`, `messenger`, `quran`, `reckoning`, `human` (the five in `sumpah-2021#9`) or `other`. We assigned it. `null` for oaths by others, or when the tafsirs differ
+    - `disputed` — `true` when only some of the four tafsirs read it as an oath
+    - `tafsir[]`, `papers`, `reading` — as in Word switches
+- `by_ayah.json` — `"surah:ayah"` → oath ids. Built by `scripts/build_oaths.py`
+
+notes:
+- tafsirs differ on what some objects are (77:1-5: angels, winds, or ayahs); `label` and `kind` follow one of them, and `tafsir[]` quotes the others
+
 ## Tafsir (Indonesian)
 directory: `processed/tafsir/`
 built by: `scripts/fetch_tafsir.py`
@@ -302,6 +322,10 @@ Run after editing `papers.json`. Requires `ayah.json`.
 ## build_switches.py
 Check word positions, tafsir quotes and paper claim ids in `processed/switches/switches.json`, then produce `by_ayah.json`.
 Run after editing `switches.json`, or after `fetch_tafsir.py` or `build_papers.py` changes the data it quotes. Requires `corpus/tokens.json`, `processed/tafsir/` and `papers/papers.json`.
+
+## build_oaths.py
+Check words, tafsir quotes and paper claim ids in `processed/oaths/oaths.json`, and that every oath letter in the corpus is listed, then produce `by_ayah.json`.
+Run after editing `oaths.json`, or after `fetch_tafsir.py` or `build_papers.py` changes the data it quotes. Requires `raw/corpus/quran-morphology.txt`, `corpus/tokens.json`, `processed/tafsir/` and `papers/papers.json`.
 
 ## fetch_tafsir.py
 Produce `processed/tafsir/*.json`. Downloads Al-Mukhtashar and As-Sa'di again on every run, so rerun it to pick up a new QuranEnc version (then update the version in the script and `NOTICE`).

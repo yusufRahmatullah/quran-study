@@ -87,7 +87,7 @@ def _build_parser() -> argparse.ArgumentParser:
     p_tafsir.add_argument('ref', help='surah:ayah (e.g. 2:255)')
     p_tafsir.add_argument('-s', '--source', choices=TAFSIR_IDS, default=TAFSIR_IDS[0])
 
-    p_findings = sub.add_parser('findings', help='paper findings and word switches of an ayah')
+    p_findings = sub.add_parser('findings', help='paper findings, word switches and oaths of an ayah')
     p_findings.add_argument('ref', help='surah:ayah (e.g. 2:60)')
 
     return parser

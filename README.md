@@ -37,7 +37,7 @@ Point Cursor at this repo (use **your** clone path, not a username):
 ## Features
 
 - Ayah view — Arabic (RTL), Indonesian, transliteration, word-by-word
-- Study panels — four Indonesian tafsirs, paper findings, ayahs that switch one word
+- Study panels — four Indonesian tafsirs, paper findings, ayahs that switch one word, oaths
 - Search — Indonesian translation + transliterations (substring or exact)
 - Index — thematic topics (v2 groups / v1 A–Z)
 - Roots / corpus — Quranic Arabic Corpus morphology

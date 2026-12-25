@@ -13,7 +13,7 @@ commands:
   lemma <key> [--gloss-group G] [--limit N]
   treebank, t <surah:ayah>   morphology segment tree
   tafsir <surah:ayah> [--source jalalayn|muntakhab|mukhtashar|saadi]
-  findings <surah:ayah>  paper findings and word switches
+  findings <surah:ayah>  paper findings, word switches, oaths
   next, n                next ayah (after ayah/wbw)
   prev, p                previous ayah
   help, h                this help

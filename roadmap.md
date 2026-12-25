@@ -11,9 +11,10 @@ Status: `idea` → `in progress` → `done`.
 | 4 | Compare ayahs side by side | idea | Two or more ayahs next to each other. "Compare with top neighbor" button can reuse `graph/neighbors.json`. |
 | 7 | Memorize: self-rating per ayah | idea | `Hafal` / `Belum` buttons per ayah, with last-practiced timestamp. Left out of Memorization mode v1. Store in `localStorage` (e.g. `quran-study:memorize:v1`). |
 | 8 | Memorize: progress list | idea | List of ayahs marked `Hafal`, with Export/Import JSON like the Saved tab. Depends on #7. |
-| 11 | Map of oaths | idea | Every oath in the Quran: what is sworn by, and the statement it supports. Method from the paper `sumpah-2021`. No data yet. |
 
 ## Done
+
+- **Map of oaths** — an `Oaths` panel in the Ayah view (also range cards, Export, CLI `findings`, MCP `get_findings`): who swears, by what, and the statement the oath supports. Data: `processed/oaths/`, method from the paper `sumpah-2021`. Not done: a page that lists all oaths by object or topic. Left out: oaths known only from the letter lam (3:186), and reports that someone swore (5:53, 9:42).
 
 - **Study panels** — the Ayah view has three collapsible panels: `Tafsir` (Jalalayn, Al-Muntakhab, Al-Mukhtashar, As-Sa'di), `Word switches` and `Paper findings`. The last two are hidden when the ayah has no data. Panels stay open while moving between ayahs. New endpoint `/api/ayah/{s}/{a}/study`. Range cards have the same panels, Export includes the data, and the CLI (`tafsir`, `findings`) and MCP (`get_tafsir`, `get_findings`) read the same store.
 

@@ -246,6 +246,15 @@ def format_findings(surah: int, ayah: int, data: dict) -> str:
         lines += [f"  - \"{t['quote']}\" ({t['title']}, {t['ayah']})" for t in s['tafsir']]
         lines += [f"  - {c['text']} (paper {c['id']}, PDF p. {c['pdf_page']})" for c in s['papers']]
         lines.append(f"  Our reading, not a tafsir: {s['reading']}")
+    for o in data['oaths']:
+        lines += ['', 'Oath' + (' (not every tafsir reads it as one)' if o['disputed'] else '')]
+        speaker = {'allah': 'Allah', 'prophet': 'The Prophet, told to by Allah,'}.get(o['speaker'], o['speaker'])
+        lines.append(f'  {speaker} swears by:')
+        lines += [f"  - {x['ref']}  {x['text']}  {x['label']}" for x in o['objects']]
+        lines.append(f"  Statement ({' '.join(o['answer']['ayahs']) or 'not in the text'}): {o['answer']['text']}")
+        lines += [f"  - \"{t['quote']}\" ({t['title']}, {t['ayah']})" for t in o['tafsir']]
+        ours = [o['reading']] if 'reading' in o else []
+        lines += [f'  Our reading, not a tafsir: {n}' for n in ours + o['patterns']]
     for p in data['papers']:
         lines += ['', f"Paper: {p['title']} ({p['year']})", f"  {p['url']}"]
         lines += [f"  - {c['text']} (PDF p. {c['pdf_page']})" for c in p['claims']]
@@ -253,7 +262,7 @@ def format_findings(surah: int, ayah: int, data: dict) -> str:
     for c in data['comparisons']:
         lines += ['', f"Our comparison: {c['topic']}", f"  {c['note']}"]
     if len(lines) == 1:
-        lines.append('no paper findings or word switches for this ayah')
+        lines.append('no paper findings, word switches or oaths for this ayah')
     return '\n'.join(lines)
 
 

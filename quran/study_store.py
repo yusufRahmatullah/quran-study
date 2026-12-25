@@ -35,6 +35,9 @@ class StudyStore:
         self._comparisons: list[dict] = []
         self._switches: dict[str, dict] = {}
         self._switches_by_ayah: dict[str, list[str]] = {}
+        self._oaths: dict[str, dict] = {}
+        self._oaths_by_ayah: dict[str, list[str]] = {}
+        self._oath_patterns: list[dict] = []
 
     def _ensure(self) -> None:
         if self._tafsirs is not None:
@@ -48,6 +51,10 @@ class StudyStore:
         self._claims_by_ayah = _load('papers/by_ayah.json')
         self._switches = {s['id']: s for s in _load('switches/switches.json')['switches']}
         self._switches_by_ayah = _load('switches/by_ayah.json')
+        oaths = _load('oaths/oaths.json')
+        self._oaths = {o['id']: o for o in oaths['oaths']}
+        self._oath_patterns = oaths['patterns']
+        self._oaths_by_ayah = _load('oaths/by_ayah.json')
         self._tafsirs = [_load(f'tafsir/{t}.json') for t in TAFSIR_IDS]
 
     def tafsirs(self, surah: int, ayah: int) -> list[dict]:
@@ -80,19 +87,37 @@ class StudyStore:
         }
 
     def findings(self, surah: int, ayah: int) -> dict:
-        """Paper findings, our comparisons and word switches for the ayah."""
-        return {**self.papers(surah, ayah), 'switches': self.switches(surah, ayah)}
+        """Paper findings, our comparisons, word switches and oaths for the ayah."""
+        return {
+            **self.papers(surah, ayah),
+            'switches': self.switches(surah, ayah),
+            'oaths': self.oaths(surah, ayah),
+        }
+
+    def oaths(self, surah: int, ayah: int) -> list[dict]:
+        self._ensure()
+        return [
+            {
+                **self._oaths[oath_id],
+                'tafsir': self._titled(self._oaths[oath_id]['tafsir']),
+                'patterns': [p['text'] for p in self._oath_patterns if oath_id in p['oaths']],
+            }
+            for oath_id in self._oaths_by_ayah.get(f'{surah}:{ayah}', [])
+        ]
+
+    def _titled(self, quotes: list[dict]) -> list[dict]:
+        titles = {t['id']: t['title'] for t in self._tafsirs or []}
+        return [{**q, 'title': titles[q['id']]} for q in quotes]
 
     def switches(self, surah: int, ayah: int) -> list[dict]:
         self._ensure()
-        titles = {t['id']: t['title'] for t in self._tafsirs or []}
         out = []
         for switch_id in self._switches_by_ayah.get(f'{surah}:{ayah}', []):
             s = self._switches[switch_id]
             out.append({
                 **s,
                 'ayahs': [self._excerpt(a) for a in s['ayahs']],
-                'tafsir': [{**t, 'title': titles[t['id']]} for t in s['tafsir']],
+                'tafsir': self._titled(s['tafsir']),
                 'papers': [self._claims[c] for c in s['papers']],
             })
         return out
