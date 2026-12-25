@@ -258,7 +258,10 @@ def format_findings(surah: int, ayah: int, data: dict) -> str:
         lines += [f'  Our reading, not a tafsir: {n}' for n in ours + o['patterns']]
     for p in data['papers']:
         lines += ['', f"Paper: {p['title']} ({p['year']})", f"  {p['url']}"]
-        lines += [f"  - {c['text']} (PDF p. {c['pdf_page']})" for c in p['claims']]
+        for c in p['claims']:
+            lines.append(f"  - {c['text']} (PDF p. {c['pdf_page']})")
+            if c['check']:
+                lines.append(f"    Our count ({c['check']['verdict'].replace('_', ' ')}): {c['check']['text']}")
         lines += [f'  Our note: {n}' for n in p['review_notes']]
     for c in data['comparisons']:
         lines += ['', f"Our comparison: {c['topic']}", f"  {c['note']}"]

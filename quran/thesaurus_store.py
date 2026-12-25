@@ -19,6 +19,8 @@ class ThesaurusStore:
         self._by_root: dict[str, list[str]] = {}
         self._differences: dict[frozenset, dict] = {}  # two roots -> what the book says
         self._root_notes: dict[str, dict] = {}
+        self._fields: dict[str, dict] = {}
+        self.field_meta: dict = {}
 
     def _ensure(self) -> None:
         if self._words is not None:
@@ -35,6 +37,9 @@ class ThesaurusStore:
             notes = json.load(f)
         for entry in notes['entries']:
             self._root_notes[entry['root']] = {**entry, 'book': notes['book']}
+        with open(os.path.join(_DIR, '..', 'fields', 'words.json'), encoding='utf-8') as f:
+            fields = json.load(f)
+        self._fields, self.field_meta = fields['words'], fields['meta']
         for link in data['links']:
             a, b = link['words']
             self._links.setdefault(a, []).append((b, link))
@@ -92,7 +97,32 @@ class ThesaurusStore:
             **self._brief(word),
             'root_note': self._root_notes.get(entry['root']),
             'meanings': meanings,
+            'field': self.field(word),
             'family': [self._brief(w) for w in family if w != word],
+        }
+
+    def field(self, word: str) -> dict | None:
+        """The words that keep this word company, and its neighbours by grammatical pattern."""
+        self._ensure()
+        entry = self._fields.get(word)
+        if not entry:
+            return None
+
+        def other(row: dict) -> dict:
+            known = self._words.get(row['word'])  # names such as Musa are not in the thesaurus
+            return {**row, 'meanings': [m['id'] for m in known['meanings'][:2]] if known else None}
+
+        return {
+            'ayahs': entry['ayahs'],
+            'companion_count': entry['companion_count'],
+            'companions': [
+                {**other(c), 'refs': [excerpt(self._quran, ref, {a, b}) for ref, a, b in c['refs'][:_EXAMPLES]]}
+                for c in entry['companions']
+            ],
+            'phrases': {
+                relation: [{**other(p), 'refs': [ref for ref, _ in p['refs']]} for p in rows]
+                for relation, rows in entry['phrases'].items()
+            },
         }
 
     def root_note(self, root: str) -> dict | None:

@@ -64,7 +64,10 @@ class StudyStore:
             return
         papers = _load('papers/papers.json')
         self._papers = {p['id']: p for p in papers['papers']}
+        checks = _load('papers/checks.json')
         for paper in papers['papers']:
+            for claim in paper['claims']:
+                claim['check'] = checks.get(claim['id'])
             meta = {k: paper[k] for k in _PAPER_FIELDS}
             for claim in paper['claims']:
                 self._claims[claim['id']] = {**claim, 'paper': meta}

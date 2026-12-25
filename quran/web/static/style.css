@@ -2862,6 +2862,64 @@ html, body {
   font-size: 0.92rem;
 }
 
+.field-rows {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.field-row > summary {
+  overflow-wrap: anywhere;
+}
+
+.field-row > summary span:not(.thes-ar, .muted) {
+  color: var(--text);
+}
+
+.field-phrases {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.field-label {
+  display: block;
+  color: var(--muted);
+}
+
+.field-words {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1.2rem;
+}
+
+.claim-check {
+  margin: 0.3rem 0 0.6rem;
+  padding: 0.3rem 0.7rem;
+  border-left: 3px solid var(--border);
+}
+
+.claim-check--supported {
+  border-color: var(--accent);
+}
+
+.claim-check--partly {
+  border-color: var(--gold);
+}
+
+.claim-check--not_supported {
+  border-color: #c0705a;
+}
+
+.check-ayahs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.7rem;
+}
+
 .thes-difference a {
   color: var(--gold);
 }

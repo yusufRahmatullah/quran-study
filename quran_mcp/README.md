@@ -34,7 +34,7 @@ Restart Cursor (or reload MCP) after editing.
 
 ## Tools
 
-53 tools. Lists take `limit` and `offset`, and report `total`.
+55 tools. Lists take `limit` and `offset`, and report `total`.
 
 **Where to start:** `study_ayah` for one ayah, `find_thesaurus_words` or
 `get_root` for a word, `find_index_topics` for a theme.
@@ -83,6 +83,7 @@ Restart Cursor (or reload MCP) after editing.
 |------|------|---------|
 | `find_thesaurus_words` | `query` (`takut`, `قلب`) | Words by meaning, form or root |
 | `get_thesaurus_word` | `word`, optional `examples` | Meanings, near-synonyms, words of the same root |
+| `get_word_field` | `word`, optional `examples` | Words that share its ayahs more than chance, and its neighbours by grammatical pattern |
 | `compare_words` | `word_a`, `word_b` | How two words differ, and ayahs with both |
 | `find_classical_notes` | optional `query` | al-Askari on pairs, al-Raghib on roots, with Arabic quote and page |
 | `rank_thesaurus_words` | optional `by` | Words with the most near-synonyms, same-root words or branches |
@@ -113,6 +114,7 @@ default of `top_words`).
 | `list_papers` | optional `query` / `root` | 20 papers |
 | `get_paper` | `id` | All claims of one paper, with quotes and PDF pages |
 | `find_paper_claims` | `query` | Search all claims |
+| `list_claim_checks` | optional `verdict` | The 28 claims we tested by counting, with the result |
 | `list_paper_comparisons` | — | Our notes that put papers side by side |
 | `list_oaths` | optional `query` / `speaker` / `object_kind` / `topic` | All 58 oaths and what they support |
 
@@ -134,7 +136,7 @@ Answers mix four voices. The tool descriptions name them; keep them apart when y
 - the text itself: ayah, tafsir, hadith — quote unchanged, with ref and source
 - a paper's claim — its author's opinion
 - a classical book — the Arabic quote is verbatim, the Indonesian text is our summary
-- this project's own notes — `review_notes`, `comparisons`, `patterns`, `reading`, an oath's `topic`
+- this project's own notes — a claim's `check`, `review_notes`, `comparisons`, `patterns`, `reading`, an oath's `topic`
 
 ## Test
 

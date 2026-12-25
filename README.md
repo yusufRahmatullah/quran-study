@@ -37,11 +37,11 @@ Point Cursor at this repo (use **your** clone path, not a username):
 ## Features
 
 - Ayah view — Arabic (RTL), Indonesian, transliteration, word-by-word
-- Study panels — four Indonesian tafsirs, paper findings, ayahs that switch one word, oaths
+- Study panels — four Indonesian tafsirs, paper findings (with our own count where a claim can be counted), ayahs that switch one word, oaths
 - Search — Indonesian translation + transliterations (substring or exact)
 - Index — thematic topics (v2 groups / v1 A–Z)
 - Roots / corpus — Quranic Arabic Corpus morphology
-- Thesaurus — Arabic words with the same Indonesian meaning, and how one root spreads over several
+- Thesaurus — Arabic words with the same Indonesian meaning, the words that keep a word company, and how one root spreads over several
 - Hadith — Bukhari, Muslim, and other books (ID + AR)
 - Mushaf pages, related-ayah graph, syntax tree panel
 

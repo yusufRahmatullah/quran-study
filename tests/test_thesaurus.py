@@ -55,6 +55,24 @@ class ThesaurusTest(unittest.TestCase):
         self.assertLessEqual(self.store._root_notes.keys(), self.store._by_root.keys())
         self.assertEqual(self.near('قَلْب')['فُؤاد']['root_note']['page'], 646)
 
+    def test_field(self) -> None:
+        field = self.store.word('قَلْب')['field']
+        sick = next(c for c in field['companions'] if c['word'] == 'مَرَض')
+        self.assertEqual(sick['together'], 12)
+        self.assertGreater(sick['times_chance'], 20)
+        self.assertEqual(self.store.word('إِنفاق')['field']['companions'], [])  # occurs once
+
+    def test_field_words_are_real(self) -> None:
+        from quran.corpus_store import CorpusStore
+
+        self.store._ensure()
+        corpus = CorpusStore()
+        for word in ('قَلْب', 'بَحْر', 'إِنس'):
+            for c in self.store._fields[word]['companions']:
+                shared = {f'{s}:{a}' for s, a in corpus.ayahs_with([], [word, c['word']])}
+                self.assertLessEqual({ref for ref, _, _ in c['refs']}, shared)
+                self.assertGreaterEqual(len(shared), c['together'])
+
     def test_counts_match_the_graph(self) -> None:
         self.store._ensure()
         with open(COUNTS, encoding='utf-8') as f:

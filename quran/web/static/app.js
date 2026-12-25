@@ -517,6 +517,33 @@ function excerptHtml(a) {
   </div>`;
 }
 
+const PHRASES = {
+  described_as: 'Described as', describes: 'Describes', of: 'Of whom or what', has: 'What belongs to it', and: 'Named together with',
+  does: 'What it does', undergoes: 'What is done to it', done_by: 'Who does it', done_to: 'To whom or what',
+};
+
+// Words that share its ayahs more than chance, and its neighbours by grammatical pattern.
+function fieldHtml(field) {
+  if (!field) return '';
+  const name = (w) => `<span class="thes-ar" dir="rtl" lang="ar">${escapeHtml(w.word)}</span>`;
+  const gloss = (w) => (w.meanings ? escapeHtml(w.meanings.join(', ')) : '');
+  const link = (w) => (w.meanings ? `<button type="button" class="link-btn" data-word="${escapeHtml(w.word)}">Open this word</button>` : '');
+  const companions = field.companions.map((c) => `<details class="field-row">
+    <summary>${name(c)} <span>${gloss(c)}</span> <span class="muted">${c.together} of ${field.ayahs} ayahs · ${Math.round(c.times_chance)}× what chance gives</span></summary>
+    ${c.refs.map(excerptHtml).join('')}${link(c)}
+  </details>`).join('');
+  const phrases = Object.entries(PHRASES).filter(([key]) => field.phrases[key]).map(([key, title]) => `<li>
+    <span class="field-label">${title}</span>
+    <span class="field-words">${field.phrases[key].map((p) => `<span class="field-word">${name(p)} ${gloss(p)} <button type="button" class="link-btn" data-ayah="${p.refs[0]}">${p.count > 1 ? `${p.count}×, ` : ''}${p.refs[0]}</button></span>`).join('')}</span></li>`).join('');
+  const more = field.companion_count > field.companions.length ? ` Showing the ${field.companions.length} strongest of ${field.companion_count}.` : '';
+  return `${companions ? `<h3 class="oath-group">Words that keep it company</h3>
+    <p class="study-hint muted">Words that share its ayahs far more often than chance. This shows what the Quran mentions together, not why.${more}</p>
+    <div class="field-rows">${companions}</div>` : ''}
+    ${phrases ? `<h3 class="oath-group">How it is used</h3>
+    <p class="study-hint muted">Read from the order of neighbouring words, so a few can be wrong.</p>
+    <ul class="field-phrases">${phrases}</ul>` : ''}`;
+}
+
 function renderThesaurusWord(data) {
   $('#thes-head').innerHTML = `<span class="thes-ar" dir="rtl" lang="ar">${escapeHtml(data.word)}</span>
     <button type="button" class="root-chip" data-root="${escapeHtml(data.root)}" dir="rtl" title="All words of this root">${escapeHtml(data.root.split('').join('·'))}</button>
@@ -556,6 +583,7 @@ function renderThesaurusWord(data) {
     <p class="study-hint muted">Matched by the word-by-word translation. The same translation does not make two words equal: open "Both in one ayah" to see them side by side.</p>
     ${sections || '<p class="muted">No other word shares a meaning with this one.</p>'}
     ${others.length ? `<p class="study-hint muted">Other translations of this word: ${others.join(', ')}</p>` : ''}
+    ${fieldHtml(data.field)}
     <h3 class="oath-group">Same root, other words</h3>
     <div class="thes-words">${data.family.map(thesButton).join('') || '<p class="muted">This is the only word of its root.</p>'}</div>`;
   requestAnimationFrame(() => renderThesaurusGraph(data, linked));
@@ -699,10 +727,22 @@ function paperLink(p) {
   return `<a href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(by)} (${p.year})</a>`;
 }
 
+const CHECK_VERDICTS = { supported: 'The numbers fit', partly: 'The numbers fit in part', not_supported: 'The numbers do not fit', too_few: 'Too few cases to test' };
+
+// Our own count of a paper's claim against the whole Quran.
+function checkHtml(check) {
+  if (!check) return '';
+  const ayahs = check.ayahs.length
+    ? `<details><summary>Ayahs counted (${check.ayahs.length})</summary><div class="check-ayahs">${check.ayahs.map((ref) => `<button type="button" class="link-btn" data-ayah="${ref}">${ref}</button>`).join('')}</div></details>`
+    : '';
+  return `<div class="claim-check claim-check--${check.verdict}"><p><strong>We counted: ${CHECK_VERDICTS[check.verdict].toLowerCase()}.</strong> ${studyText(check.text)}</p>${ayahs}</div>`;
+}
+
 function paperHtml(p) {
   const claims = p.claims.map((c) => `<li>
     <p>${studyText(c.text)}</p>
     <p class="muted">“${studyText(c.quote)}” — PDF p. ${c.pdf_page}${c.attributed_to ? ` · citing ${escapeHtml(c.attributed_to)}` : ''}</p>
+    ${checkHtml(c.check)}
   </li>`).join('');
   const notes = p.review_notes.map((n) => `<li>${studyText(n)}</li>`).join('');
   return `<article class="study-card">

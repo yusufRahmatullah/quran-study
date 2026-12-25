@@ -135,7 +135,7 @@ The xref covers **explicit citations only** (`Qs. Al Baqarah: 187`, `surat Al-Ba
 | File | Used for |
 |------|----------|
 | `tafsir/{jalalayn,muntakhab,mukhtashar,saadi}.json` | Tafsir text, read through `by_ayah` (~18 MB) |
-| `papers/papers.json`, `papers/by_ayah.json` | Paper claims, our notes and comparisons |
+| `papers/papers.json`, `papers/by_ayah.json`, `papers/checks.json` | Paper claims, our notes and comparisons, and our counts of the claims |
 | `switches/switches.json`, `switches/by_ayah.json` | Ayahs that share a phrase but differ in a word, with reasons from tafsirs, classical books and papers |
 | `oaths/oaths.json`, `oaths/by_ayah.json` | Every oath: what is sworn by, and the statement it supports |
 
@@ -148,8 +148,9 @@ All files load on the first request. Build: `scripts/fetch_tafsir.py`, `scripts/
 | `thesaurus/words.json` | `words`: meanings and example positions per lemma; `links`: near-synonym pairs |
 | `thesaurus/differences.json` | How two roots differ, from a classical book; attached to every linked pair of those roots |
 | `thesaurus/roots.json` | What one root means at its origin, from a classical book |
+| `fields/words.json` | Words that share a word's ayahs more than chance, and its neighbours by pattern |
 
-Build: `scripts/build_thesaurus.py`. Root families are not stored: the store groups lemmas by root on load.
+Build: `scripts/build_thesaurus.py`, `scripts/build_fields.py`. Root families are not stored: the store groups lemmas by root on load.
 
 ## Ayah URL: single ayah and range
 
@@ -186,7 +187,7 @@ Build: `scripts/build_thesaurus.py`. Root families are not stored: the store gro
 | Words / Stats | `wbw/stats.json`, `wbw/catalog.json`, indexes |
 | Roots / Meanings | `corpus/*` (see above) |
 | Related graph | `graph/meta.json`, `graph/neighbors.json` |
-| Thesaurus tab | `thesaurus/words.json`, `thesaurus/differences.json`, `thesaurus/roots.json` |
+| Thesaurus tab | `thesaurus/words.json`, `thesaurus/differences.json`, `thesaurus/roots.json`, `fields/words.json` |
 | Syntax tree panel | `treebank/ayahs.json` |
 | Hadith ↔ ayah links | `hadith/xref.json` (the panels stay hidden if missing) |
 
@@ -204,6 +205,8 @@ wbw.json             → build_wbw_stats.py          → wbw/
 corpus morphology    → fetch + build_corpus.py     → corpus/
 corpus + wbw         → build_thesaurus.py         → thesaurus/
 corpus + wbw         → build_treebank.py           → treebank/
+treebank             → build_fields.py             → fields/
+papers + treebank …  → check_claims.py             → papers/checks.json
 hadith books         → build_hadith_xref.py        → hadith/xref.json
 ```
 

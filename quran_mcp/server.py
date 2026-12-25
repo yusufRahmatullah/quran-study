@@ -46,6 +46,7 @@ SearchField = Literal["all", "ar", "my", "en", "wbw", "id", "wbw_id"]
 IndexSource = Literal["v1", "v2"]
 WordField = Literal["ar", "ar_norm", "id", "en"]
 OathObject = Literal["", "allah", "time", "sky", "nature", "angel", "human", "quran", "place", "other"]
+ClaimVerdict = Literal["", "supported", "partly", "not_supported", "too_few"]
 TafsirSource = Literal["all", "jalalayn", "muntakhab", "mukhtashar", "saadi"]
 
 
@@ -782,7 +783,7 @@ def list_papers(query: str = "", root: str = "") -> list[dict[str, Any]]:
 
 @mcp.tool()
 def get_paper(id: str) -> dict[str, Any]:
-    """One paper with every claim (text in our words, a verbatim quote, its PDF page, its ayahs). review_notes and comparisons are this project's own remarks, not the paper's."""
+    """One paper with every claim (text in our words, a verbatim quote, its PDF page, its ayahs). check (our own count of the claim), review_notes and comparisons are this project's remarks, not the paper's."""
     for paper in _study_store().all_papers():
         if paper["id"] == id:
             claims = {c["id"] for c in paper["claims"]}
@@ -801,6 +802,18 @@ def find_paper_claims(query: str, limit: int = 20, offset: int = 0) -> dict[str,
         if q in f"{c['text']} {c['quote']}".casefold()
     ]
     return _paged("claims", hits, limit, offset, query=query)
+
+
+@mcp.tool()
+def list_claim_checks(verdict: ClaimVerdict = "", limit: int = 20, offset: int = 0) -> dict[str, Any]:
+    """Paper claims that this project tested by counting in the whole Quran, with the result. The count tests the pattern, not the paper's explanation of it. Claims without a check cannot be settled by counting."""
+    hits = [
+        {"paper": p["id"], "year": p["year"], **{k: c[k] for k in ("id", "text", "check")}}
+        for p in _study_store().all_papers()
+        for c in p["claims"]
+        if c["check"] and verdict in ("", c["check"]["verdict"])
+    ]
+    return _paged("checks", hits, limit, offset)
 
 
 @mcp.tool()
@@ -985,6 +998,7 @@ def get_thesaurus_word(word: str, examples: bool = False) -> dict[str, Any]:
     """One Quranic word with its meanings, near-synonyms from other roots, and other words of its root. difference (al-Askari) and root_note (al-Raghib) are our summaries of classical books, each with its Arabic quote and page. strong=true: the English gloss agrees too. Near-synonyms come from equal translations, so never call two words identical. Diacritics may be left out; when several words fit, the error lists them."""
     word = _thesaurus_key(word)
     data = _thesaurus_store().word(word)
+    del data["field"]  # get_word_field
     for meaning in data["meanings"]:
         shown = meaning.pop("examples")
         if examples:
@@ -995,6 +1009,16 @@ def get_thesaurus_word(word: str, examples: bool = False) -> dict[str, Any]:
             near["root_note"] = near["root_note"] and near["root_note"]["text"]
             near["difference"] = near["difference"] and near["difference"]["text"]
     return data
+
+
+@mcp.tool()
+def get_word_field(word: str, examples: bool = False) -> dict[str, Any]:
+    """The semantic field of one Quranic word. companions: words that share its ayahs more than chance (together = ayahs with both, times_chance = how many times more than expected). phrases: neighbours by grammatical pattern (described_as, describes, of, has, and, does, undergoes, done_by, done_to), read from word order and case, so a few can be wrong. These are counts, a lead for study: they show what is mentioned together, not why. Rare words (under 4 ayahs) have no companions. meanings=null: not in the thesaurus, such as a name."""
+    word = _thesaurus_key(word)
+    field = _thesaurus_store().field(word)
+    for row in field["companions"] if field else []:
+        row["refs"] = [_excerpt_text(e) if examples else e["ref"] for e in row["refs"]]
+    return {"word": word, "field": field}
 
 
 @mcp.tool()

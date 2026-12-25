@@ -171,6 +171,7 @@ files:
   - `review_notes[]` — our own remarks, not the paper's: weak evidence, wrong refs, counts checked against `processed/corpus/`
   - `comparisons[]` — our own reading of where papers agree or differ, linked by claim id
 - `by_ayah.json` — `"surah:ayah"` → claim ids. Built by `scripts/build_papers.py`
+- `checks.json` — claim id → our own count of that claim in the whole Quran: `verdict` (`supported`, `partly`, `not_supported`, `too_few`), `text` (Indonesian), `ayahs`. Built by `scripts/check_claims.py`. Only claims that can be counted have one; a count tests the pattern, not the paper's explanation
 
 notes:
 - a claim is what the paper says, not a verified fact or a consensus of tafsir
@@ -216,6 +217,21 @@ notes:
 - a shared translation is a lead, not proof that two words mean the same
 - cleaning drops grammar words and suffixes, and merges passive into active (`diciptakan` → `menciptakan`). "tidak" is kept, so `يَجْهَلُ` is "tidak mengetahui"
 - links without English agreement are dropped when they rest on one occurrence or on a rare use
+
+## Fields
+directory: `processed/fields/`
+
+The words around a word, per lemma, after the syntagmatic analysis of Izutsu used in several papers. Counted, not written by hand.
+
+- `words.json` — built by `scripts/build_fields.py`, do not edit
+  - `meta` — thresholds, `links` found, and `links_by_chance`: how many the same thresholds give when the words are shuffled
+  - `words` — lemma → `root`, `ayahs`, `companions[]`, `companion_count`, `phrases`
+    - `companions[]` — `word`, `together` (ayahs with both), `times_chance` (against what the length of the ayahs predicts), `score` (log-likelihood), up to 5 `refs` as `["s:a", position, position of the companion]`
+    - `phrases` — relation → `word`, `count`, `refs`. Relations: `described_as`, `describes`, `of`, `has`, `and`, `does`, `undergoes`, `done_by`, `done_to`. Read from word order and case, not a full parse, so a few are wrong
+
+notes:
+- a companion shows what is mentioned together, not why. Opposites and near-synonyms are not told apart
+- ayahs with the same text (the refrain of surah 55) count once
 
 ## Oaths
 directory: `processed/oaths/`
@@ -351,6 +367,13 @@ Run after editing `switches.json`, or after `fetch_tafsir.py` or `build_papers.p
 
 ## build_thesaurus.py
 Produce `processed/thesaurus/words.json` and `counts.csv`. Requires `wbw.json` and `corpus/tokens.json`.
+
+## build_fields.py
+Produce `processed/fields/words.json`. Requires `treebank/ayahs.json`.
+
+## check_claims.py
+Count the testable paper claims and produce `processed/papers/checks.json`. It stops when the data no longer fits a sentence it writes.
+Run after `build_fields.py`, `build_oaths.py`, or a change of claim ids in `papers.json`. Requires `treebank/ayahs.json`, `tafsir/muntakhab.json` and those files.
 
 ## build_oaths.py
 Check words, tafsir quotes and paper claim ids in `processed/oaths/oaths.json`, and that every oath letter in the corpus is listed, then produce `by_ayah.json`.

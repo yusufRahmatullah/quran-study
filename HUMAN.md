@@ -22,10 +22,10 @@ Features:
 - **Index** tab — sidebar lists groups & topics (v2) or A–Z topics (v1); main panel shows sub-topics and ayahs
 - Ayah view — index tags + **related ayahs** panel + **roots in this ayah** chips
 - Ayah view — collapsible **syntax tree** (morphology segments) + corpus treebank link
-- Ayah view — collapsible **tafsir** (4 Indonesian tafsirs), **word switches**, **oaths** and **paper findings** panels; the last three show only when the ayah has data
+- Ayah view — collapsible **tafsir** (4 Indonesian tafsirs), **word switches**, **oaths** and **paper findings** panels; the last three show only when the ayah has data. A paper claim that can be counted shows our count ("We counted: …")
 - **Words** tab — search WBW glosses / Arabic forms → list ayahs containing that word
 - **Roots** tab — corpus-style dictionary: Arabic letter index → root dropdown → lemmas + occurrences; **Meanings** browse (Indonesian gloss groups → roots); search by Arabic word or Indonesian meaning
-- **Thesaurus** tab — for one Arabic word: words of another root that Indonesian translates the same way, ayahs that use both, how they differ (al-Askari, when he covers the pair), what the root means (al-Raghib), and the other words of its root; search by Arabic, root or Indonesian meaning
+- **Thesaurus** tab — for one Arabic word: words of another root that Indonesian translates the same way, ayahs that use both, how they differ (al-Askari, when he covers the pair), what the root means (al-Raghib), which words keep it company far more than chance, how it is used (described as, done by, …), and the other words of its root; search by Arabic, root or Indonesian meaning
 - **Stats** tab — ayah/word/char counts, top words, per-surah table
 - **Page** tab — mushaf page on its printed 15 lines (Madani mushaf), with surah title and basmalah lines and verse markers; Indonesian translation below; `x:y` buttons open ayah detail; ayah view links back to page
 - **Related** tab — interactive ego-network graph; click nodes to explore
@@ -125,6 +125,8 @@ quran-cli index-ayahs "Ibadah - Shalat" "Waktu shalat"
 | `thesaurus/words.json` | Near-synonyms and root families |
 | `thesaurus/differences.json` | How near-synonyms differ, from a classical book |
 | `thesaurus/roots.json` | What each root means at its origin, from a classical book |
+| `fields/words.json` | Words that keep a word company, and its neighbours by grammatical pattern |
+| `papers/checks.json` | Our counts of paper claims |
 | `thesaurus/counts.csv` | Number of branches per word |
 | `treebank/` | Per-ayah morphology segment trees |
 | `pages.json` | Mushaf page → ayah mapping (604 pages) |

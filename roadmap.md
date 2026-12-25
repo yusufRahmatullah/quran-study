@@ -16,7 +16,9 @@ Status: `idea` → `in progress` → `done`.
 
 ## Done
 
-- **MCP for all data** — 53 tools: thesaurus, papers, oaths, word switches, tafsir search, related and similar ayahs, mushaf pages, grammar, word stats, hadith links. See `quran_mcp/README.md`.
+- **Words that keep a word company** — in the `Thesaurus` tab: which words share its ayahs far more than chance, and how it is used (described as, done by, …). Data: `processed/fields/`. Substitutes and opposites were tried by comparing companion lists and dropped: the result was mostly fixed formulas.
+- **Paper claims counted** — 28 of the 160 claims can be tested by counting; each shows our result on the paper card. Data: `processed/papers/checks.json`.
+- **MCP for all data** — 55 tools: thesaurus, papers, oaths, word switches, tafsir search, related and similar ayahs, mushaf pages, grammar, word stats, hadith links. See `quran_mcp/README.md`.
 - **Word graph (Quran thesaurus)** — the `Thesaurus` tab, also opened with `≈` in the word-by-word panel: words of another root with the same Indonesian meaning, ayahs that use both, how they differ according to al-Askari's *al-Furuq al-Lughawiyya* (150 root pairs), what the root means according to al-Raghib's *Mufradat* (214 roots), and the other words of the root. Data: `processed/thesaurus/`, with branch counts per word in `counts.csv`.
 
 - **Classical books in word switches** — the 13 switches the four tafsirs did not explain were looked up in four classical books on near-identical ayahs (al-Iskafi, al-Kirmani, Ibn Jama'ah, Zakariyya al-Ansari) and two papers. 12 now have a reason; `jalan-neraka` (4:137 / 4:168) is still open. The 22 `context` switches were not looked up.
